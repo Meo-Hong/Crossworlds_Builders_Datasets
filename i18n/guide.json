@@ -144,6 +144,11 @@
         "jp": "参考資料",
         "kr": "참고 자료"
       },
+      "inputGuideTitle": {
+        "en": "Input guide",
+        "jp": "操作ガイド",
+        "kr": "조작법 가이드"
+      },
       "advancedComingSoon": {
         "en": "Advanced drift content is coming soon.",
         "jp": "応用ドリフトのコンテンツは準備中です。",
