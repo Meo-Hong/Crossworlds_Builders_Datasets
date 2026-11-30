@@ -149,6 +149,11 @@
         "jp": "操作ガイド",
         "kr": "조작법 가이드"
       },
+      "descriptionTab": {
+        "en": "Description",
+        "jp": "説明",
+        "kr": "설명"
+      },
       "advancedComingSoon": {
         "en": "Advanced drift content is coming soon.",
         "jp": "応用ドリフトのコンテンツは準備中です。",

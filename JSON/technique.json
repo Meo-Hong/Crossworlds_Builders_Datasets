@@ -9,21 +9,24 @@
             "description": {
                 "en": [
                     "A technique used at the start of the race to quickly reach top speed through a 'Start Boost'.",
-                    "If the marker lands within the designated range within 3 seconds, the boost level is determined accordingly.",
+                    "Hold the accelerator during the countdown to fill the gauge; letting go lowers it. You succeed if the gauge is in the green zone when the race starts, and its position sets the Start Boost level. The brighter the green, the stronger the boost. (Official manual · atwiki)",
                     "The ideal Start Boost is achieved by pressing the accelerate key right after the 2-second countdown sounds.",
-                    "If the marker lands in the red area, the Start Boost fails, and you will be temporarily unable to control the machine. Please be careful."
+                    "If the marker lands in the red area, the Start Boost fails, and you will be temporarily unable to control the machine. Please be careful.",
+                    "Equipping 'Starting Boost Bounty' gives you 30 rings when your Start Boost succeeds."
                 ],
                 "jp": [
                     "ゲーム開始時に、「スタートダッシュ」によって素早く最高速度に到達できるようにするテクニックです。",
-                    "3秒以内に指定された範囲内に目盛りが合うと、それに応じてブーストの段階が決まります。",
+                    "カウントダウン中にアクセルを押し続けるとゲージが溜まり、離すと減ります。スタートの瞬間にゲージが緑の範囲にあれば成功で、位置によってスタートダッシュの段階が決まります。明るい緑ほど強くなります。(公式マニュアル · atwiki)",
                     "理想的なスタートダッシュは、残り2秒のカウントが鳴った直後にアクセルキーを押すことです。",
-                    "もし赤いエリアに目盛りが合ってしまうと、スタートダッシュに失敗し、しばらくの間操作不能になります。ご注意ください。"
+                    "もし赤いエリアに目盛りが合ってしまうと、スタートダッシュに失敗し、しばらくの間操作不能になります。ご注意ください。",
+                    "「スタート成功ボーナス」を装備すると、スタートダッシュ成功時にリングを30個獲得します。"
                 ],
                 "kr": [
                     "게임을 시작하기 앞서, 「스타트 대시」를 통해 빠르게 최고속도에 도달할 수 있도록 하는 테크닉입니다.",
-                    "3초 내에 지정된 범위 내에 눈금이 맞으면 그에 따라 부스트의 단계가 맞춰집니다.",
+                    "카운트다운 중 액셀을 누르고 있으면 게이지가 차고, 떼면 줄어듭니다. 출발 순간 게이지가 초록 영역에 있으면 성공이고, 위치에 따라 스타트 대시의 단계가 정해집니다. 밝은 초록일수록 강합니다. (공식 매뉴얼 · atwiki)",
                     "이상적인 스타트 대시는 2초 카운트가 울리고나서 바로 액셀 키를 누르는 것입니다.",
-                    "만약 빨간색 영역에 눈금이 맞으면 스타트 대시가 실패하여 잠시동안 조작 불능이 됩니다. 유의하기 바랍니다."
+                    "만약 빨간색 영역에 눈금이 맞으면 스타트 대시가 실패하여 잠시동안 조작 불능이 됩니다. 유의하기 바랍니다.",
+                    "「스타트 성공 보너스」를 장착하면 스타트 대시 성공 시 링 30개를 얻습니다."
                 ]
             },
             "example":{
@@ -39,7 +42,11 @@
                 "failure" : {
                     "video" : "start_boost_failure.mp4"
                 }
-            }
+            },
+            "note_links": [
+                "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=4",
+                "https://w.atwiki.jp/sonicracingcw/pages/35.html"
+            ]
         },
         "drift_level":{
             "title": {
@@ -50,30 +57,36 @@
             "description": {
                 "en": [
                     "When you drift, you start charging. Filling the charge gauge and releasing the drift key activates the 'Drift Boost'.",
+                    "The deeper you steer into the drift, the faster the charge builds. Steering the other way (counter-steer) slows it down. (atwiki · Fandom)",
                     "There are a total of 4 levels of Drift Boost: Lv1, Lv2, Lv3, and Lv4. The length and speed of the Drift Boost vary slightly depending on the level.",
                     "Lv1 'Drift Boost' adds +20km/h, Lv2~Lv4 'Drift Boost' adds +25km/h speed increase effect.",
                     "The top speed is held for 0.12 seconds at Lv1, 1.75 seconds at Lv2, 3.5 seconds at Lv3, and 4 seconds at Lv4. (Based on the Speed Document by Yoshister)",
                     "Lv4 Drift Boost can be used by equipping the 'Ultimate Charge', 'Boundless Charge' or 'Lv4 Quick Charge' gadget or during Crossworlds Frenzy Time (Drift Charge Frenzy Time).",
                     "The boost colors are distinguished as orange for Lv1, purple for Lv2, blue for Lv3, and rainbow for Lv4.",
-                    "In the air, when you perform a Drift Charge Boost, 'Barrel Roll' effect occurs, but this rolling has the effect of pulling the rings."
+                    "In Air Mode, a Drift Charge Boost triggers a 'Ring Cyclone' (a roll) that draws in nearby rings. (Official manual)",
+                    "Entering a run-off area drops your held charge by one level, and it keeps dropping the longer you stay. (Fandom)"
                 ],
                 "jp": [
                     "ドリフトを行うと「チャージ」を開始します。チャージゲージを溜めてドリフトキーを離すと、「ドリフトブースト」が発動します。",
+                    "ドリフト方向へ深く曲げるほどチャージが早く溜まり、逆に曲げる（カウンターステア）と遅くなります。(atwiki · Fandom)",
                     "ドリフトブーストのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、ドリフトブーストの長さと速度がわずかに変化します。",
                     "Lv1のドリフトブーストは+20km/h、Lv2～Lv4のドリフトブーストは+25km/hの速度増加効果があります。",
                     "最高速度はLv1で0.12秒、Lv2で1.75秒、Lv3で3.5秒、Lv4で4秒間維持されます。（Speed Document by Yoshister 基準）",
                     "Lv4のドリフトブーストは、ガジェット「アルティメットチャージ」・「サイクロンチャージダッシュ」・「フォースファストチャージ」を装備するか、クロスワールドフィーバータイム（ドリフトチャージフィーバータイム）中に使用可能です。",
                     "ブーストの色は、Lv1がオレンジ色、Lv2が紫色、Lv3が青色、Lv4が虹色に区別されます。",
-                    "空中ではドリフトチャージダッシュを行うと、回転する効果が発生しますが、この回転はリングを引き寄せる効果があります。"
+                    "空中モードでドリフトチャージダッシュを行うと「リングサイクロン」（回転）が発生し、周囲のリングを引き寄せます。（公式マニュアル）",
+                    "ランオフエリアに入ると溜めたチャージが1段階ずつ下がり、長くいるほど下がり続けます。(Fandom)"
                 ],
                 "kr": [
                     "드리프트를 하게 되면 「차지」를 시작합니다. 차지 게이지를 채우고 드리프트 키를 해제하면 「드리프트 부스트」가 발동됩니다.",
+                    "드리프트 방향으로 깊게 꺾을수록 차지가 빨리 쌓이고, 반대로 꺾으면(카운터 스티어) 느려집니다. (atwiki · Fandom)",
                     "드리프트 부스트의 레벨은 총 4가지, Lv1, Lv2, Lv3, Lv4 가 있습니다. 레벨에 따라 드리프트 부스트의 길이와 속도가 살짝 달라집니다.",
                     "Lv1 드리프트 부스트는 +20km/h, Lv2~Lv4 드리프트는 +25km/h 속도 증가 효과가 있습니다.",
                     "최고 속도는 Lv1은 0.12초, Lv2는 1.75초, Lv3는 3.5초, Lv4는 4초 동안 유지됩니다. (스피드 문서 · Speed Document by Yoshister 기준)",
                     "Lv4 드리프트 부스트는 가젯 「얼티밋 차지」·「사이클론 차지 대시」·「포스 패스트 차지」를 장착하거나, 「크로스월드 피버 타임」(드리프트 차지 피버 타임)에서 사용 가능합니다.",
                     "Lv1은 주황색, Lv2는 자주색, Lv3는 파란색, Lv4는 무지개색으로 부스트의 색상이 구분됩니다.",
-                    "공중에서는 드리프트 차지 대시 시, 회전하는 효과가 발생하는데 이 회전은 링을 끌어당기는 효과가 있습니다."
+                    "비행 모드에서 드리프트 차지 대시를 하면 「링 사이클론」(회전)이 발생해 주변의 링을 끌어당깁니다. (공식 매뉴얼)",
+                    "런오프 구역에 들어가면 모아 둔 차지가 한 단계씩 떨어지고, 오래 머물수록 계속 떨어집니다. (Fandom)"
                 ]
             },
             "example":{
@@ -93,7 +106,11 @@
                     "picture" : "drift_boost_lv4_cap.jpg",
                     "video" : "drift_boost_lv4.mp4"
                 }
-            }
+            },
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/35.html",
+                "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
+            ]
         },
         "air_trick_boost":{
             "title": {
@@ -104,27 +121,36 @@
             "description": {
                 "en": [
                     "The 'Air Trick Boost' is a boost that activates when you perform an Air Trick.",
+                    "Tilt the stick up, down, left or right in the air to perform a trick. Each trick raises the level by one, and 3 tricks give Lv3. Either stick works, and you can just roll the stick around instead of returning it to neutral each time. (atwiki · Fandom)",
+                    "The input buffer is long, so inputting several times right after a jump makes the machine spin several times automatically. Left and right tricks also shift you slightly sideways. (atwiki)",
                     "There are a total of 4 levels of Air Trick Boost: Lv1, Lv2, Lv3, and Lv4. The speed and duration of the Air Trick Boost vary slightly depending on the level. Lv4 requires an additional gadget to activate.",
                     "The Lv1 Air Trick Boost provides a +20km/h speed increase effect, while Lv2 to Lv4 Air Trick Boosts provide a +25km/h speed increase effect.",
                     "The top speed of the Air Trick Boost is held for 0.12 seconds at Lv1, 0.5 seconds at Lv2, 2 seconds at Lv3, and 4 seconds at Lv4. (Based on the Speed Document by Yoshister)",
                     "It only goes up to a maximum of Lv4, and performing more Air Tricks beyond that will not increase the boost duration.",
-                    "Equipping 'Ultimate Air Trick' replaces Lv3 Air Tricks with Lv4 Air Tricks. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing."
+                    "Equipping 'Ultimate Air Trick' replaces Lv3 Air Tricks with Lv4 Air Tricks. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing.",
+                    "You cannot trick during Air Mode, but you can when passing through a Transform Gate, within a short window. (atwiki · Fandom)"
                 ],
                 "jp": [
                     "「エアトリックブースト」は エアトリックを行うと発動するブーストです。",
+                    "空中でスティックを上下左右に入れるとトリックを行い、1回ごとに1段階上がって3回でLv3になります。左右どちらのスティックでも入力でき、毎回ニュートラルに戻さずスティックを回すだけでもOKです。(atwiki · Fandom)",
+                    "先行入力の猶予が長いため、ジャンプ直後に続けて入力しておけば自動で複数回回転します。左右のトリックはわずかに左右へ移動もします。(atwiki)",
                     "エアトリックブーストのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、エアトリックブーストの速度と持続時間がわずかに変化します。Lv4は追加のガジェットが必要です。",
                     "Lv1のエアトリックブーストは+20km/h、Lv2～Lv4のエアトリックブーストは+25km/hの速度増加効果があります。",
                     "エアトリックブーストの最高速度は、Lv1で0.12秒、Lv2で0.5秒、Lv3で2秒、Lv4で4秒間維持されます。（Speed Document by Yoshister 基準）",
                     "最大Lv4までしか上がらず、それ以上エアトリックを行ってもブーストの持続時間は増加しません。",
-                    "「アルティメットエアトリック」を装着すると、Lv3エアトリックがLv4エアトリックに置き換わります。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。"
+                    "「アルティメットエアトリック」を装着すると、Lv3エアトリックがLv4エアトリックに置き換わります。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。",
+                    "空中モード中は使えませんが、変形ゲートを通過する時は短いタイミング内で行えます。(atwiki · Fandom)"
                 ],
                 "kr": [
                     "「에어 트릭 부스트」는 에어 트릭을 하게 되면 발동하는 부스트입니다.",
+                    "점프 중 스틱을 상하좌우로 넣으면 트릭을 하고, 1회마다 1단계씩 올라 3회면 Lv3가 됩니다. 왼쪽·오른쪽 스틱 모두 쓸 수 있고, 매번 중립으로 돌릴 필요 없이 스틱을 돌려도 됩니다. (atwiki · Fandom)",
+                    "선입력 유예가 길어서 점프 직후 연달아 입력해 두면 자동으로 여러 번 돕니다. 좌우 트릭은 좌우로 살짝 이동도 합니다. (atwiki)",
                     "에어 트릭 부스트의 레벨은 총 4가지, Lv1, Lv2, Lv3, Lv4 가 있습니다. 레벨에 따라 에어 트릭 부스트의 속도와 지속 시간이 살짝 달라집니다. Lv4는 추가 가젯을 착용해야 발동할 수 있습니다.",
                     "Lv1 에어 트릭 부스트는 +20km/h, Lv2~Lv4 에어 트릭 부스트는 +25km/h 속도 증가 효과가 있습니다.",
                     "에어 트릭 부스트의 최고 속도는 Lv1은 0.12초, Lv2는 0.5초, Lv3는 2초, Lv4는 4초 동안 유지됩니다. (스피드 문서 · Speed Document by Yoshister 기준)",
                     "최대 Lv4 까지만 올라가고, 그 이상은 에어 트릭을 해도 부스트의 지속 시간이 올라가지 않습니다.",
-                    "「얼티밋 에어 트릭」을 착용하면 Lv3 에어 트릭이 Lv4 에어 트릭으로 대체됩니다. 3번 이상 에어 트릭을 성공하면 2초동안 무적 상태가 되며, 착지 시 Lv4 에어 트릭 부스트가 발동됩니다."
+                    "「얼티밋 에어 트릭」을 착용하면 Lv3 에어 트릭이 Lv4 에어 트릭으로 대체됩니다. 3번 이상 에어 트릭을 성공하면 2초동안 무적 상태가 되며, 착지 시 Lv4 에어 트릭 부스트가 발동됩니다.",
+                    "비행 모드 중에는 쓸 수 없지만, 변신 게이트를 지날 때는 짧은 타이밍 안에 할 수 있습니다. (atwiki · Fandom)"
                 ]
             },
             "example":{
@@ -140,7 +166,11 @@
                 "level4" : {
                     "video" : "air_trick_boost_lv4.mp4"
                 }
-            }
+            },
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/35.html",
+                "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
+            ]
         },
         "charge_jump":{
             "title": {
@@ -153,19 +183,31 @@
                     "'Charge Jump' is a technique used in 'Water Mode' where you charge by holding the drift key and jump by releasing it.",
                     "Filling the charge gauge to increase your jump level will increase your jump height.",
                     "The boost generated by a Charge Jump grants an acceleration effect equivalent to Lv1, regardless of the level. However, the duration increases depending on the level.",
-                    "While charging, a slight deceleration may occur, similar to when drifting."
+                    "While charging, a slight deceleration may occur, similar to when drifting.",
+                    "Entering a run-off area in Water Mode stops charging immediately. (Fandom)",
+                    "Charge Jumps have long air time, so jumping high is not always better. On sections where you ride the current downhill, like 'Golden Temple', each Charge Jump slows you down, so hold the charge until you reach flat water. (ParTwo)",
+                    "If you drop off a ledge while charging and release the charge in the air, you get the boost without being launched higher. This is useful at spots like the waterfall early in 'Dinosaur Jungle'. (atwiki)",
+                    "See also 'ShortHop Jump', which lowers your jump so you land sooner."
                 ],
                 "jp": [ 
                     "「チャージジャンプ」は、水上モードでドリフトキーを押しながらチャージを行い、ドリフトキーを離してジャンプするテクニックです。",
                     "チャージゲージを溜めてジャンプレベルを上げると、ジャンプの高さが増加します。",
                     "チャージジャンプで発生するブーストは、レベルに関係なくLv1程度の加速効果を得ます。ただし、持続時間はレベルに応じて長くなります。",
-                    "チャージ中はドリフトと同様に、若干の減速が生じる場合があります。"
+                    "チャージ中はドリフトと同様に、若干の減速が生じる場合があります。",
+                    "水上モードのランオフエリアに入ると、チャージがすぐに止まります。(Fandom)",
+                    "チャージジャンプは滞空時間が長いため、高く跳べばいいとは限りません。「ゴールドテンプル」のように流れに乗って下る区間では、チャージジャンプをするほど遅くなるので、平らな水面までチャージを溜めておくのがおすすめです。(ParTwo)",
+                    "チャージを溜めたまま段差から飛び出し、着地前にチャージを解放すると、高く跳ばずに加速だけを得られます。「ダイナソージャングル」序盤の滝などで有効です。(atwiki)",
+                    "ジャンプを低くして早く着地する「ショートホップジャンプ」も参考にしてください。"
                 ],
                 "kr": [
                     "「차지 점프」는, 수상 모드에서 드리프트 키를 누르면서 차지를 하고, 드리프트 키를 해제하여 점프하는 테크닉입니다.",
                     "차지 게이지를 채워 점프 레벨을 올리면 점프하는 높이가 증가합니다.",
-                    "차지 점프로 나오는 부스트는 레벨과 상관없이 lv1 정도의 가속 효과를 얻습니다. 다만, 지속시간은 레벨에 따라 길어집니다.",
-                    "차지 중에서는 드리프트와 마찬가지로 약간의 감속이 들어갈 수 있습니다."
+                    "차지 점프로 나오는 부스트는 레벨과 상관없이 Lv1 정도의 가속 효과를 얻습니다. 다만, 지속시간은 레벨에 따라 길어집니다.",
+                    "차지 중에서는 드리프트와 마찬가지로 약간의 감속이 들어갈 수 있습니다.",
+                    "수상 모드의 런오프 구역에 들어가면 차지가 바로 멈춥니다. (Fandom)",
+                    "차지 점프는 체공 시간이 길어서 무조건 높이 뛰는 게 좋지는 않습니다. 「골든 템플」처럼 물살을 타고 내려가는 구간에서는 차지 점프를 할수록 느려지니, 평평한 수면까지 차지를 모아 두었다 쓰는 것이 좋습니다. (ParTwo)",
+                    "차지를 모은 채 턱에서 떨어진 뒤 공중에서 차지를 풀면, 높이 뜨지 않고 가속만 얻을 수 있습니다. 「다이너소어 정글」 초반 폭포 등에서 유용합니다. (atwiki)",
+                    "점프를 낮춰 더 빨리 착지하는 「숏 홉 점프」도 참고하세요."
                 ]
             },
             "example":{
@@ -181,7 +223,14 @@
                 "level4" : {
                     "video" : "charge_jump_lv4.mp4"
                 }
-            }
+            },
+            "youtube": [
+                "https://youtu.be/Zuy8VilwIZs?t=404"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html",
+                "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
+            ]
         },
         "slipstream":{
             "title": {
@@ -195,6 +244,7 @@
                     "Unlike the 'Mario Kart' series' instant acceleration system—where you 'charge power behind an opponent for a set time to get a sudden burst of speed'—this is a sustained acceleration system where you 'continuously gain extra speed as long as you stay within a certain range behind the opponent.'",
                     "This effect can be seen as a reinterpretation of real-world slipstreaming (a phenomenon where following behind an opponent lowers the aerodynamic pressure on the trailing driver. By utilizing this, the trailing car experiences less air resistance and can accelerate more easily).",
                     "In the game, following behind a machine gives you an 'Extra Speed +20km/h' effect.",
+                    "If you hit the machine ahead with an attack, you lose its slipstream too. The machine ahead is what gives you +20km/h, so staying on its tail is often better than attacking it. (オーステン on note)",
                     "This can stack with the extra speed from collecting rings and the acceleration from ring-collection dashes, but there is a cap. For more details, please refer to 'Additional Speed Increase' and 'Type Speed Cap' in the 'Speed' tab.",
                     "Equipping the 'Slipstream Bounty' gadget allows you to continuously gain 1 ring every 0.6 seconds while in a slipstream state. (Every 0.5 seconds in the Super Slot; changed from 0.5 to 0.6 seconds in v2.0.0)",
                     "'Extended Slipstream' is a gadget that 'extends the horizontal width of the slipstream activation range by 100%.' Please note that it does not 'extend the longitudinal distance (vertical length) by 100%.'",
@@ -205,6 +255,7 @@
                     "「マリオカート」シリーズのような「一定時間相手の後ろでパワーをチャージし、一度に爆発的な加速をする」瞬間加速システムとは異なり、「相手マシンの後方の一定範囲内に入ると、その間持続的に追加速度を得る」維持型の加速システムです。",
                     "この効果は、現実のスリップストリーム（相手の後ろにつくと、空気力学により後続車の受ける空気圧が下がる現象。これを利用することで、後続車は空気抵抗を減らし、加速しやすくなる）を再解釈したものと言えます。",
                     "ゲーム内では、マシンの後ろを走ると「追加速度+20km/h」の効果を得られます。",
+                    "前のマシンに攻撃を当てると、そのスリップストリームも失います。前のマシンは自分の速度を+20km/hしてくれる存在なので、攻撃するより後ろにつく方が有利なことが多いです。(note · オーステン)",
                     "リング獲得時の追加速度や、リング獲得ダッシュによる加速と重複可能ですが、上限が存在します。詳細は「速度」タブの「追加速度上昇の表」および「タイプ別追加速度上限」をご参照ください。",
                     "ガジェット「スリップストリームボーナス」を装備すると、スリップストリーム状態で0.6秒ごとにリングを1個ずつ継続的に獲得できるようになります。（スーパースロットでは0.5秒ごと、v2.0.0で0.5秒 → 0.6秒）",
                     "「ロングスリップストリーム」は、「スリップストリームの発動横幅（横方向の範囲）を100%延長」するガジェットです。「縦方向（距離）の範囲が100%延長されるわけではない」ので、この点にご注意ください。",
@@ -215,6 +266,7 @@
                     "「마리오 카트」 시리즈의 '일정 시간 동안 상대 뒤에서 파워를 충전하여 한번에 폭발적인 가속을 하는' 순간 가속 시스템과 달리, '상대 머신 뒤의 일정 범위 내에 들어오면 잠깐동안 추가 속도를 지속적으로 얻는' 유지형 가속 시스템입니다.",
                     "이러한 효과는 현실의 슬립스트림(상대 뒤에 있으면 공기역학에 의해 뒷 선수의 공기압력이 낮아지는 현상. 이를 이용해 뒷차는 공기 저항을 덜 받고 가속을 하기 쉬워진다.)을 재해석한 것으로 볼 수 있습니다.",
                     "게임 내에서는 머신 뒤를 따라가면 '추가속도 +20km/h'의 효과를 얻습니다.",
+                    "앞 머신을 공격해 맞히면 그 슬립스트림도 같이 잃습니다. 앞 머신은 내 속도를 +20km/h 올려 주는 존재라서, 공격보다 따라붙는 편이 유리할 때가 많습니다. (note · オーステン)",
                     "링 획득 시 추가속도, 링 획득 대시로 얻는 가속도와 중첩할 수 있지만 상한선이 존재합니다. 자세한 것은 「속도」 탭의 「추가 속도 증가 표」와 「타입별 추가 속도 상한」을 참고하세요.",
                     "「슬립스트림 보너스」를 착용하면 슬립스트림 상태에서 0.6초마다 링을 1개씩 지속적으로 획득할 수 있습니다. (슈퍼 슬롯은 0.5초마다, v2.0.0에서 0.5초 → 0.6초)",
                     "「롱 슬립스트림」은 '슬립스트림 발동 너비 범위를 100% 연장'하는 가젯입니다. '수직 방향 범위 100% 연장'이 아니므로, 이 점을 유의하기 바랍니다.",
@@ -227,6 +279,9 @@
                 "normal_slipstream.mp4",
                 "extended_slipstream.mp4",
                 "extended_slipstream_farther.mp4"
+            ],
+            "note_links": [
+                "https://note.com/austen_knight/n/n778211cb4b49"
             ]
         },
         "item_defense": {
@@ -240,36 +295,50 @@
                     "'Item Defense' is a technique where you use an item backwards to defend against incoming item attacks.",
                     "It refers to the technique of defending by utilizing 'attack items' or 'trap items', rather than just using standard defensive items.",
                     "The execution is to 'use the item while pulling the L-stick down at the right timing'.",
-                    "Pressing a specific button (varies depending on your control layout) allows you to 'look behind the racer', and it is crucial to use this to assess the situation behind you and defend accordingly.",
+                    "Pressing the Rear View button (□ on PS, △ depending on the control type) allows you to 'look behind the racer', and it is crucial to use this to assess the situation behind you and defend accordingly.",
                     "Defending while drifting is especially difficult. This is because, when you fire an item, it is launched in the opposite direction of your car during the drift.",
                     "In addition, items travel along the course's center line, but while drifting your car almost never faces toward the center, instead it faces toward the drift corner's direction.",
+                    "v1.2.0 improved an issue where items used while drifting sometimes flew in an unexpected direction. (Official patch notes)",
                     "Because items are incredibly powerful in this game, item defense is one of the most critical techniques to learn.",
+                    "Single-target attacks can be blocked with an item thrown backwards, and attacks that hit everyone with 'Boost' or defense and invincibility items. It is better to keep attack items for defense than to throw them all forward. (オーステン on note)",
+                    "A homing attack fired from right behind you can hit before the warning even appears, so it is very hard to block. (atwiki)",
                     "The video below shows an example of 'defending by utilizing items' (performed)."
                 ],
                 "jp": [
                     "「アイテム防御」は、アイテム攻撃を防ぐためにアイテムを後方へ使用するテクニックです。",
                     "防御アイテムを使用して防ぐこと以外の、「攻撃アイテム」や「設置アイテム」を活用して防御するテクニックを指します。",
                     "やり方は、「適切なタイミングに合わせてLスティックを下に倒しながらアイテムを使用する」というものです。",
-                    "特定のボタン（使用しているボタン配置によって異なります）を押すと「レーサーの後方」を見ることができるので、これを活用して後ろの状況を把握し、防御することが重要です。",
+                    "後方確認ボタン（PS基準で□、操作タイプによっては△）を押すと「レーサーの後方」を見ることができるので、これを活用して後ろの状況を把握し、防御することが重要です。",
                     "ドリフト中は防御がかなり難しくなります。その理由は、アイテムを発射する際に、ドリフト中の車体の反対方向へ向かって発射されるためです。",
                     "また、アイテムはコース中央のラインを飛んできますが、ドリフト中はコース中央を向くことがほとんどなく、ドリフトコーナーの方向を向くためです。",
+                    "v1.2.0で、ドリフト中にアイテムが意図しない方向へ飛ぶことがある問題が改善されました。(公式パッチノート)",
                     "このゲームではアイテムの威力が非常に強力なため、アイテム防御は極めて重要なテクニックの一つです。",
+                    "単体攻撃は後ろ投げのアイテムで、全体攻撃は「ブースト」や防御・無敵アイテムで防げます。攻撃アイテムを前に投げ切るより、防御用に残しておく方が良いです。(note · オーステン)",
+                    "真後ろの至近距離から撃たれたホーミング攻撃は、警告が出る前に当たるため防ぐのが非常に難しいです。(atwiki)",
                     "以下の動画は、「アイテムを活用して防御」する例を示しています。(演出されています)"
                 ],
                 "kr": [
                     "「아이템 방어」는 아이템 공격을 방어하기 위해 아이템을 후방으로 사용하는 테크닉입니다.",
                     "방어 아이템을 사용하여 방어하는 것 외의 「공격 아이템」이나 「설치 아이템」을 활용하여 방어하는 테크닉을 의미합니다.",
                     "방법은 '적당한 타이밍에 맞춰서 L스틱을 아래로 밀면서 아이템을 사용'입니다.",
-                    "특정 버튼(배열마다 다름)을 누르면 '레이서의 후방'을 볼 수 있는데, 이를 활용하여 뒤의 상황을 파악하고 방어하는 것이 중요합니다.",
+                    "후방 보기 버튼(PS 기준 □, 조작 타입에 따라 △)을 누르면 '레이서의 후방'을 볼 수 있는데, 이를 활용하여 뒤의 상황을 파악하고 방어하는 것이 중요합니다.",
                     "드리프트 중에서는 방어하기가 굉장히 까다롭습니다. 그 이유는 '아이템 발사 시, 드리프트 중의 차체의 반대 방향으로 발사'되기 때문입니다.",
                     "아이템은 코스의 중앙 라인을 타고 오나, 드리프트는 코스의 중앙 방향을 향하는 경우가 거의 없이 드리프트 코너의 방향을 바라보기 때문입니다.",
+                    "v1.2.0에서 드리프트 중 아이템이 엉뚱한 방향으로 나가던 문제가 개선되었습니다. (공식 패치 노트)",
                     "이 게임에서 아이템의 위력이 너무 강하기 때문에, 아이템 방어는 매우 중요한 테크닉 중 하나입니다.",
+                    "단일 대상 공격은 뒤로 던진 아이템으로, 전체 공격은 「부스트」나 방어·무적 아이템으로 막을 수 있습니다. 공격 아이템을 앞으로 다 써 버리기보다 방어용으로 남겨 두는 것이 좋습니다. (note · オーステン)",
+                    "바로 뒤 가까운 거리에서 쏜 유도 공격은 경고가 뜨기 전에 맞아서 막기 매우 어렵습니다. (atwiki)",
                     "아래 영상은 '아이템을 활용해 방어'하는 예시(연출됨)입니다."
                 ]
             },
             "sample": [
                 "item_defense.mp4",
                 "item_defense_2.mp4"
+            ],
+            "note_links": [
+                "https://asia.sega.com/SonicRacingCrossWorlds/en/update/v-1-2-0.html",
+                "https://note.com/austen_knight/n/n778211cb4b49",
+                "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=15"
             ]
         },
         "stat upgrade": {
@@ -280,37 +349,46 @@
             },
             "description": {
                 "en": [
-                    "Equipping specific gadgets (such as 'Ring Engine', 'Tune', or 'Evolution') allows you to increase your parameter values.",
+                    "Equipping specific gadgets (such as 'Ring Engine', 'Tuner', 'Mod', 'Evolution', or 'Starter') allows you to increase your parameter values.",
                     "Since parameters affect various performances in the game, please refer to the 'Parameter' tab in the 'Guide'.",
                     "Enhancing parameters through gadgets can compensate for a machine's lacking performance or maximize its potential. (e.g., enhancing 'Handling' to improve cornering performance, enhancing 'Dash' to increase drift charge speed, etc.)",
-                    "Parameter enhancements do not usually have visual effects. However, the recently added 'Evolution' gadget series displays visual effects based on the enhancement state.",
+                    "Parameter enhancements do not usually have visual effects. However, the 'Evolution' gadget series added in v1.4.1 displays visual effects based on the enhancement state.",
+                    "'Evolution' gadgets raise all parameters a little more each time you meet their condition, such as collecting rings, colliding, taking damage, or landing an item hit.",
                     "The images below show the 4 states that appear when parameter performance is increased using the 'Evolution' gadget.",
                     "Lv1 Enhancement State (Yellow): All parameters +10 or more",
                     "Lv2 Enhancement State (Pink): All parameters +20 or more",
                     "Lv3 Enhancement State (Blue): All parameters +40 or more",
-                    "Lv4 Enhancement State (Rainbow): All parameters +60 or more"
+                    "Lv4 Enhancement State (Rainbow): All parameters +60 or more",
+                    "The Evolution effect is visible to other players too, so you can roughly guess an opponent's parameters from the color. (atwiki)",
+                    "'Quick Starter' and 'Super Quick Starter' raise all parameters by +20 / +60 during LAP 1, and 'Slow Starter' and 'Super Slow Starter' do the same during LAP 3."
                 ],
                 "jp": [
-                    "特定のガジェット（「リングエンジン」、「チューン」、「進化」など）を装着すると、パラメーターの値を上げることができます。",
+                    "特定のガジェット（「リングエンジン」、「チューン」、「モディファイ」、「進化」、「スターター」など）を装着すると、パラメーターの値を上げることができます。",
                     "ゲーム内でパラメーターが各性能に影響を与えるため、「ガイド」の「パラメーター」タブをご参照ください。",
                     "ガジェットを通じてパラメーターを強化することで、不足しているマシンの性能を補ったり、マシンの性能を極大化させることができます。（「ハンドリング」を強化してコーナリング性能を高める、「ダッシュ」を強化してドリフトチャージ速度を高めるなど）",
-                    "パラメーターの性能強化は通常、視覚的なエフェクトとしては現れません。ただし、最近追加された「進化」ガジェットシリーズは、性能強化状態を視覚的エフェクトとして表示します。",
+                    "パラメーターの性能強化は通常、視覚的なエフェクトとしては現れません。ただし、v1.4.1で追加された「進化」ガジェットシリーズは、性能強化状態を視覚的エフェクトとして表示します。",
+                    "「進化」ガジェットは、リング獲得・衝突・被弾・アイテム命中などの条件を満たすたびに、全パラメーターが累積して上がります。",
                     "以下の写真は、「進化」ガジェットでパラメーターの性能を上げた際に現れる4つの状態を示しています。",
                     "Lv1強化状態 (黄色)：全パラメーター+10以上強化",
                     "Lv2強化状態 (ピンク)：全パラメーター+20以上強化",
                     "Lv3強化状態 (青)：全パラメーター+40以上強化",
-                    "Lv4強化状態 (虹)：全パラメーター+60以上強化"
+                    "Lv4強化状態 (虹)：全パラメーター+60以上強化",
+                    "進化エフェクトは他のプレイヤーにも見えるため、色から相手のおおよそのパラメーターを推測できます。(atwiki)",
+                    "「スターター」・「スーパースターター」はLAP1の間、「スロースターター」・「スーパースロースターター」はLAP3の間、全パラメーターをそれぞれ+20 / +60上げます。"
                 ],
                 "kr": [
-                    "특정 가젯(「링 엔진」, 「튠」, 「진화」 등)을 착용하면 파라미터의 값을 올릴 수 있습니다.",
+                    "특정 가젯(「링 엔진」, 「튠」, 「조정」, 「진화」, 「스타터」 등)을 착용하면 파라미터의 값을 올릴 수 있습니다.",
                     "게임 내에서 파라미터가 각 성능에 영향이 있으므로, 「가이드」의 「파라미터」 탭을 참고하시면 됩니다.",
                     "가젯을 통해 파라미터를 강화시키면 부족한 머신의 성능을 보완하거나 머신의 성능을 극대화 할 수 있습니다. (「핸들링」을 강화시켜 코너링 성능을 높이기, 「대시」를 강화시켜 드리프트 차지 속도를 높이기 등)",
-                    "파라미터의 성능 강화는 원래는 시각적인 효과로 드러나지 않습니다. 다만, 최근 추가된 「진화」 가젯 시리즈는 성능 강화 상태의 시각적 효과를 보여줍니다.",
+                    "파라미터의 성능 강화는 원래는 시각적인 효과로 드러나지 않습니다. 다만, v1.4.1에서 추가된 「진화」 가젯 시리즈는 성능 강화 상태의 시각적 효과를 보여줍니다.",
+                    "「진화」 가젯은 링 획득·충돌·피격·아이템 적중 등 조건을 채울 때마다 모든 파라미터가 쌓여서 올라갑니다.",
                     "아래의 사진은 「진화」 가젯으로 파라미터의 성능을 올렸을 때, 나타나는 4개의 상태를 보여줍니다.",
                     "Lv1 강화 상태 (노란색) : 모든 파라미터 +10 이상 강화",
                     "Lv2 강화 상태 (분홍색) : 모든 파라미터 +20 이상 강화",
                     "Lv3 강화 상태 (파란색) : 모든 파라미터 +40 이상 강화",
-                    "Lv4 강화 상태 (무지개색) : 모든 파라미터 +60 이상 강화"
+                    "Lv4 강화 상태 (무지개색) : 모든 파라미터 +60 이상 강화",
+                    "진화 이펙트는 다른 플레이어에게도 보이므로, 색으로 상대의 대략적인 파라미터를 짐작할 수 있습니다. (atwiki)",
+                    "「스타터」·「슈퍼 스타터」는 LAP 1 동안, 「슬로 스타터」·「슈퍼 슬로 스타터」는 LAP 3 동안 모든 파라미터를 각각 +20 / +60 올립니다."
                 ]
             },
             "example":{
@@ -318,7 +396,10 @@
                 "level2": { "picture": "stat_upgrade_lv2.jpg" },
                 "level3": { "picture": "stat_upgrade_lv3.jpg" },
                 "level4": { "picture": "stat_upgrade_lv4.jpg" }
-            }
+            },
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/118.html"
+            ]
         }
     },
     "skilled":{
@@ -330,32 +411,35 @@
             },
             "description": {
                 "en": [
-                    "'Counter Drift' is an advanced technique where you release the drift key mid-drift, immediately steer in the opposite direction, and start drifting again.",
+                    "'Counter Drift' is a technique where you release the drift key mid-drift, immediately steer in the opposite direction, and start drifting again.",
                     "By utilizing this, you can drift on straight courses and easily activate a Drift Charge Boost.",
-                    "If you activate 'Counter Drift' in charging, it will consume a certain amount of your charge gauge before drifting again. Therefore, you can minimize this gauge consumption by fully completing one charge stage before activating the technique.",
+                    "If you activate 'Counter Drift' in charging, it will consume a certain amount of your charge gauge before drifting again. Therefore, you can minimize this gauge consumption by fully completing one charge stage before activating the technique. (No charge is consumed at the max level. · Fandom)",
                     "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 fills one charge level when you counter drift during a drift (only once).",
-                    "Officially, this is named 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
+                    "Repeating Counter Drifts on a straight to build charge is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
                     "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management."
                 ],
                 "jp": [
-                    "「切りかえしドリフト」は、ドリフト中にドリフトキーを離して解除した直後、反対方向にハンドルを切ってすぐに再びドリフトを行う高度なテクニックです。",
+                    "「切りかえしドリフト」は、ドリフト中にドリフトキーを離して解除した直後、反対方向にハンドルを切ってすぐに再びドリフトを行うテクニックです。",
                     "これを活用することで、直線コースでもドリフトを行い、ドリフトチャージブーストを簡単に発動することができます。",
-                    "「切りかえしドリフト」をチャージ途中で発動すると、一定量のチャージゲージを消費して再びドリフトを行います。したがって、可能な限りチャージを1段階完全に溜めきった後に発動することで、チャージの消費を最小限に抑えることができます。",
+                    "「切りかえしドリフト」をチャージ途中で発動すると、一定量のチャージゲージを消費して再びドリフトを行います。したがって、可能な限りチャージを1段階完全に溜めきった後に発動することで、チャージの消費を最小限に抑えることができます。（最大段階では消費されません。· Fandom）",
                     "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」はドリフト中に切りかえすとチャージを1段階溜めます。（1回のみ発動）",
-                    "公式ではこれを「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
+                    "直線で切りかえしドリフトを繰り返してチャージを溜めることを、公式では「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
                     "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。"
                 ], 
                 "kr": [
-                    "「방향 전환 드리프트」는 드리프트 중에 드리프트 키를 떼서 해제하자마자 반대 방향으로 핸들을 틀고 바로 다시 드리프트하는 심화 테크닉입니다.",
+                    "「방향 전환 드리프트」는 드리프트 중에 드리프트 키를 떼서 해제하자마자 반대 방향으로 핸들을 틀고 바로 다시 드리프트하는 테크닉입니다.",
                     "이를 활용하면 직선 코스에서 드리프트를 하여 드리프트 차지 부스트를 쉽게 발동할 수 있습니다.",
-                    "방향 전환 드리프트를 차지 도중에 발동하면 일정량의 차지 게이지를 소모하고 다시 드리프트를 합니다. 따라서, 최대한 차지를 한 단계 모두 채운 후에 이걸 발동하면 차지 소모를 최소화 할 수 있습니다.",
+                    "방향 전환 드리프트를 차지 도중에 발동하면 일정량의 차지 게이지를 소모하고 다시 드리프트를 합니다. 따라서, 최대한 차지를 한 단계 모두 채운 후에 이걸 발동하면 차지 소모를 최소화 할 수 있습니다. (최대 단계에서는 소모되지 않습니다. · Fandom)",
                     "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 드리프트 중 방향 전환 시 차지를 1단계 채워 줍니다. (1회만 발동)",
-                    "이를 공식에서는 「직선 드리프트」라고 명명합니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (용어가 사용된 다른 레이싱 게임에서 따온 용어입니다.)",
+                    "직선에서 방향 전환 드리프트를 반복해 차지를 모으는 것을 공식에서는 「직선 드리프트」라고 부릅니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (용어가 사용된 다른 레이싱 게임에서 따온 용어입니다.)",
                     "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다."
                 ]
             },
             "sample":[
                 "counter_drift.mp4"
+            ],
+            "note_links": [
+                "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
             ]
         },
         "accel_control" :{
@@ -367,32 +451,42 @@
             "description": {
                 "en": [
                     "'Acceleration Control' is a technique where you release or press the accelerator key during a drift to adjust the cornering speed. (Sometimes the brake key is also used.)",
+                    "The drift continues even if you release the accelerator, but it ends if your speed drops too much. (atwiki)",
                     "This control is necessary to prevent drifting too wide toward the outside of the corner due to excessive speed.",
                     "For example, you would use this control to avoid falling off the edge in the fenceless corner sections of 'Chao Park'.",
+                    "On slippery courses, tapping the accelerator repeatedly during a drift makes the machine grip the road and turn sharply. The faster you tap, the sharper the turn, but the more speed you lose. (atwiki)",
                     "There are many opportunities to utilize this during a race, so it is highly recommended to master this technique.",
                     "With 「Brake Charge」, a gadget added in v2.0.0, pressing the brake while charging makes every level of drift charge fill 4x faster, letting you control your cornering speed with the brake while building charge quickly.",
                     "The example video below shows the difference between (Left: Accel Control X, Right: Accel Control O)."
                 ],
                 "jp": [
                     "「アクセルコントロール」は、ドリフト中にアクセルキーを離したり押したりすることで、コーナリングの速度を調節するテクニックです。(偶々ブレーキキーを使うこともあります。)",
+                    "ドリフト中にアクセルを離してもドリフトは続きますが、速度が落ちすぎると解除されます。(atwiki)",
                     "このようなコントロールが必要な理由は、コーナーを曲がる際、スピードが出すぎて外側に膨らんでしまうのを防ぐためです。",
                     "例として、「チャオパーク」の柵がないコーナー区間で落下しないように調整するといった使い方が挙げられます。",
+                    "滑りやすいコースでは、ドリフト中にアクセルを小刻みに連打するとマシンが路面に食いつき、急に曲がります。連打が速いほどよく曲がりますが、速度も落ちます。(atwiki)",
                     "レース中で活用できる場面が非常に多いため、このテクニックをしっかり身につけておくことをお勧めします。",
                     "v2.0.0で追加されたガジェット「ブレーキチャージ」を装備すると、チャージ中にブレーキを踏んだ時、すべての段階のドリフトチャージ速度が4倍になります。ブレーキでコーナリング速度を調節しながら、チャージも素早く溜められます。",
                     "以下のサンプル動画は（左：アクセル調整なし、右：アクセル調整あり）の違いを示しています。"
                 ],
                 "kr": [
                     "「액셀 조절」은 드리프트 중 액셀 키를 떼었다가 누르면서 코너링 속도를 조절하는 테크닉입니다. (간혹 브레이크 키도 사용하기도 합니다.)",
+                    "드리프트 중 액셀을 떼도 드리프트는 이어지지만, 속도가 너무 떨어지면 풀립니다. (atwiki)",
                     "이러한 컨트롤이 필요한 이유는 코너를 돌 때, 너무 높은 속도에 의해 바깥으로 나가는 것을 방지하기 위해서입니다.",
                     "예시로, 「챠오 파크」의 난간이 없는 코너 구간에서 떨어지지 않기 위해 조절하는 것입니다.",
+                    "미끄러운 코스에서는 드리프트 중 액셀을 톡톡 연타하면 머신이 노면을 잡으면서 급하게 꺾입니다. 빠르게 연타할수록 더 꺾이지만 속도도 더 떨어집니다. (atwiki)",
                     "경기 중에서 매우 활용할 여지가 많으므로, 이 테크닉을 잘 익히는 것이 좋습니다.",
                     "v2.0.0에서 추가된 가젯 「브레이크 차지」를 착용하면, 차지 중 브레이크를 밟을 때 모든 단계의 드리프트 차지 속도가 4배가 됩니다. 브레이크로 코너링 속도를 조절하면서 차지도 빠르게 모을 수 있습니다.",
-                    "아래 예시 영상은 (왼쪽 : 엑셀 조절 X, 오른쪽 : 엑셀 조절 O)의 차이를 보여줍니다."
+                    "아래 예시 영상은 (왼쪽 : 액셀 조절 X, 오른쪽 : 액셀 조절 O)의 차이를 보여줍니다."
                 ]
             },
             "sample":[
                 "accel_control_failure.mp4",
                 "accel_control_success.mp4"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/5.html",
+                "https://w.atwiki.jp/sonicracingcw/pages/35.html"
             ]
         },
         "jump_drift" : {
@@ -406,23 +500,39 @@
                     "'Jump Drift' is a technique where you jump while drifting and maintain the drift in mid-air to accumulate charge.",
                     "The execution is very simple: you just need to be drifting before launching into the air.",
                     "Because you retain your pre-jump speed and movement direction while drifting in mid-air, there is a risk of going off-course if you make a mistake.",
-                    "This risk is reduced when using 'Jump Panels' or 'Springs', which launch you along a fixed direction and trajectory."
+                    "This risk is reduced when using 'Jump Panels' or 'Springs', which launch you along a fixed direction and trajectory.",
+                    "Charge keeps building in the air, but with long air time the held charge disappears before you land. This happens more often on automatic launches like Jump Panels and Springs. (Fandom)",
+                    "You can also perform Air Tricks while holding the drift, and each builds its own boost. (Fandom)",
+                    "If you release the charge before landing, the Charge Boost lets you steer the machine in the air. (atwiki)",
+                    "Tilt the stick toward the drift direction as you land and it turns into an 'Oversteer Drift'."
                 ],
                 "jp": [ 
                     "「ジャンプドリフト」は、ドリフト中に坂などでジャンプし、空中でドリフトを維持してチャージを溜めるテクニックです。",
                     "方法は非常にシンプルで、宙に浮く前にドリフトをしておくだけです。",
                     "空中でドリフトを維持している間は、ジャンプ前の速度とマシンの進行方向が保持されるため、ミスをするとコースアウトの危険があります。",
-                    "決められた方向と軌道でのみジャンプする「ジャンプパネル」や「スプリング」では、このような危険性が少なくなります。"
+                    "決められた方向と軌道でのみジャンプする「ジャンプパネル」や「スプリング」では、このような危険性が少なくなります。",
+                    "空中でもチャージは溜まりますが、滞空時間が長いと着地前に溜めたチャージが消えます。「ジャンプパネル」や「スプリング」のような自動で飛ばされる場所で起きやすいです。(Fandom)",
+                    "ドリフトを維持したままエアトリックもでき、それぞれ別にブーストが溜まります。(Fandom)",
+                    "着地前にチャージを解放すると、チャージダッシュで空中のマシンの動きを調整できます。(atwiki)",
+                    "着地の瞬間にドリフト方向へスティックを倒すと「オーバーステアドリフト」になります。"
                 ],
                 "kr": [
                     "「점프 드리프트」는 드리프트 도중에 언덕에서 점프하고, 공중에서 드리프트를 유지하여 차지를 모으는 테크닉입니다.",
                     "하는 방법은 매우 단순하게 공중으로 뜨기 전에 드리프트를 하고 있으면 됩니다.",
                     "공중에서 드리프트를 유지하는동안 점프 전의 속도 / 차의 이동 방향을 유지하기 때문에 잘못하다가는 코스 아웃의 위험이 있습니다.",
-                    "정해진 방향과 경로로만 점프하는 점프 패널 / 스프링에서는 이런 위험이 적어집니다."
+                    "정해진 방향과 경로로만 점프하는 점프 패널 / 스프링에서는 이런 위험이 적어집니다.",
+                    "공중에서도 차지는 쌓이지만, 체공 시간이 길면 착지 전에 모아 둔 차지가 사라집니다. 점프 패널 / 스프링처럼 자동으로 날아가는 곳에서 잘 일어납니다. (Fandom)",
+                    "드리프트를 유지한 채 에어 트릭도 할 수 있고, 둘은 각각 따로 부스트가 쌓입니다. (Fandom)",
+                    "착지 전에 공중에서 차지를 풀면, 차지 대시로 공중에서 머신 움직임을 조절할 수 있습니다. (atwiki)",
+                    "착지 순간 드리프트 방향으로 스틱을 꺾으면 「오버스티어 드리프트」가 됩니다."
                 ]
             },
             "sample":[
                 "jump_drift.mp4"
+            ],
+            "note_links": [
+                "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds",
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html"
             ]
         },
         "spin_drift" :{
@@ -435,23 +545,26 @@
                 "en": [
                     "'Spin Drift' is a drift that can only be activated by equipping the exclusive gadget 'Spin Drift'.",
                     "It is a gimmick where you spin at high speed during a drift and collide with other machines to knock them into the air, disrupting their racing line and build.",
-                    "It is fully activated only when the Lv1 Drift Charge is filled, and it is canceled if you perform a 'Counter Drift'.",
-                    "Because it is affected by the Lv1 charge, it has great synergy with the 'Lv1 Quick Charge' gadget, much like the 'Drift Spinner Kit'.",
-                    "In the v1.4.1 update, Spin Drift was changed to be more affected by the 'Power' parameter. The higher the Power value, the farther you send opponents flying."
+                    "It is fully activated only when the Lv1 Drift Charge is filled, and it is canceled if you perform a 'Counter Drift'. To spin again, release the charge once.",
+                    "While spinning, you barely get pushed even by high-Power opponents, so cornering stays stable. However, it gives no protection, and you still lose rings on collision. (atwiki)",
+                    "Because it is affected by the Lv1 charge, it has great synergy with 'Lv1 Quick Charge' gadgets. The 'Drift Spinner Kit' also includes 'Mini Lv1 Quick Charge'.",
+                    "In v1.4.1, it was buffed to knock opponents farther, especially when your own Power is low. (Official patch notes)"
                 ],
                 "jp": [ 
                     "「スピンドリフト」は、専用ガジェット「スピンドリフト」を装備している場合のみ発動可能なドリフトです。",
                     "ドリフト中に高速で回転し、他のマシンと衝突して相手をジャンプさせ、相手のビルドを妨害するギミックです。",
-                    "Lv1ドリフトチャージが溜まって初めて完全に発動し、「切りかえしドリフト」を行うと解除されます。",
-                    "Lv1チャージに影響を受けるため、「ドリフト大回転キット」と同様に、ガジェット「ファーストファストチャージ」と相性が良いです。",
-                    "v1.4.1アップデートで、スピンドリフトは「パワー」パラメータの影響をより強く受けるように変更されました。パワー数値が高いほど、相手をより遠くへ飛ばします。"
+                    "Lv1ドリフトチャージが溜まって初めて完全に発動し、「切りかえしドリフト」を行うと解除されます。もう一度回転させるには、一度チャージを解放します。",
+                    "回転中はパワーの高い相手にぶつかっても弾かれにくく、コーナリングが安定します。ただし防御効果はなく、衝突時のリング減少はそのまま起きます。(atwiki)",
+                    "Lv1チャージに影響を受けるため、「ファーストファストチャージ」系のガジェットと相性が良いです。「ドリフト大回転キット」にも「ファーストファストチャージミニ」が含まれています。",
+                    "v1.4.1で相手を弾き飛ばす効果が強化され、特に自分のパワーが低い時の効果が強くなりました。(公式パッチノート)"
                 ],
                 "kr": [
                     "「스핀 드리프트」는 전용 가젯 「스핀 드리프트」를 착용해야 발동 가능한 드리프트입니다.",
                     "드리프트 중 높은 속도로 회전하여 다른 머신과 충돌하여 상대방을 점프시켜 상대의 빌드를 방해하는 기믹입니다.",
-                    "Lv1 드리프트 차지가 채워져야 스핀 드리프트가 완전히 발동하며, 「방향 전환 드리프트」 시, 스핀 드리프트는 해제 됩니다.",
-                    "Lv1 차지에 영향을 받으므로, 「드리프트 대회전 키트」처럼 가젯 「퍼스트 패스트 차지」와 궁합이 좋습니다.",
-                    "v1.4.1 업데이트에 스핀 드리프트가 「파워」 파라미터의 영향을 더욱 받도록 변경되었습니다. 파워 수치가 높을수록 상대를 더욱 멀리 날려보냅니다."
+                    "Lv1 드리프트 차지가 채워져야 스핀 드리프트가 완전히 발동하며, 「방향 전환 드리프트」 시, 스핀 드리프트는 해제 됩니다. 다시 회전하려면 차지를 한 번 풀어야 합니다.",
+                    "회전 중에는 파워가 높은 상대와 부딪혀도 잘 밀리지 않아 코너링이 안정적입니다. 다만 방어 효과는 없어서, 부딪히면 링은 그대로 잃습니다. (atwiki)",
+                    "Lv1 차지에 영향을 받으므로, 「퍼스트 패스트 차지」 계열 가젯과 궁합이 좋습니다. 「드리프트 대회전 키트」에도 「퍼스트 패스트 차지 미니」가 들어 있습니다.",
+                    "v1.4.1에서 상대를 더 멀리 튕겨 내도록 강화되었고, 특히 자신의 파워가 낮을 때 효과가 크게 강화되었습니다. (공식 패치 노트)"
                 ]
             },
             "sample":[
@@ -459,6 +572,10 @@
             ],
             "youtube":[
                 "https://youtu.be/nKfQbYp2-IE?si=mgGwJJGZyspFEQ49&t=473"
+            ],
+            "note_links": [
+                "https://asia.sega.com/SonicRacingCrossWorlds/en/update/v-1-4-1.html",
+                "https://w.atwiki.jp/sonicracingcw/pages/43.html"
             ]
         },
         "ring_gain_dash":{
@@ -471,10 +588,11 @@
                 "en": [
                     "'Ring Gain Boost' refers to 'the effect of gaining momentary acceleration upon collecting a ring'.",
                     "You can gain this effect through exclusive gadgets like 'Ring Gain Boost' and 'Ring Gain Mini Boost'.",
-                    "The 'Ring Gain Boost' grants 'Additional Speed +17km/h', and the 'Ring Gain Mini Boost' grants 'Additional Speed +7km/h' (+11km/h in the Super Slot). ('Ring Gain Boost' changed from +15km/h to +17km/h in v2.0.0)",
+                    "The 'Ring Gain Boost' grants 'Additional Speed +17km/h', and the 'Ring Gain Mini Boost' grants 'Additional Speed +7km/h' (+11km/h in the Super Slot). ('Ring Gain Boost' changed from +15km/h to +17km/h in v2.0.0) 'Ring Gain Boost' also lasts longer than the Mini. (atwiki)",
                     "Separately from the Ring Gain Boost, every ring you pick up also gives a base +1km/h for 0.3 seconds. (Based on the Speed Document by Yoshister)",
                     "It activates immediately upon collecting even a single ring, and it can also be triggered by rings obtained through gadgets such as 'Slipstream Bonus' and 'Just Charge Bonus'.",
                     "It has great synergy with the item 'Omochao' because it 'scatters rings in front of the user'.",
+                    "Separately from the Ring Gain Boost, picking up a ring briefly lets you ignore run-off (dirt) slowdown. This is why 'Omochao' rings let you cross run-off areas without slowing down. (Official manual · Matt Beach)",
                     "By applying the 'momentary acceleration upon collecting a ring' effect, it is also suggested to 'collect rings to quickly recover top speed when slowed down by an item hit'. You can utilize 'Omochao' for this purpose as well.",
                     "The 'Ring Gain Boost' can be stacked with slipstreams and the extra speed from rings, but there is an 'Additional Speed Cap' associated with this. For more details, please refer to 'Additional Speed Increase' in the 'Speed' tab.",
                     "For the reasons mentioned above, it can be utilized in a wide variety of situations.",
@@ -483,10 +601,11 @@
                 "jp": [ 
                     "「リングゲットダッシュ」とは、「リングを獲得すると瞬間的な加速を得る効果」のことです。",
                     "専用ガジェット「リングゲットダッシュ」や「リングゲットダッシュミニ」などでこの効果を得ることができ、一般的には「リングダッシュ」と通称されています。",
-                    "「リングゲットダッシュ」は「追加速度+17km/hの加速」を得て、「リングゲットダッシュミニ」は「追加速度+7km/hの加速」（スーパースロットでは+11km/h）を得ます。（v2.0.0で「リングゲットダッシュ」+15km/h → +17km/h）",
+                    "「リングゲットダッシュ」は「追加速度+17km/hの加速」を得て、「リングゲットダッシュミニ」は「追加速度+7km/hの加速」（スーパースロットでは+11km/h）を得ます。（v2.0.0で「リングゲットダッシュ」+15km/h → +17km/h）「リングゲットダッシュ」はミニより持続時間も長いです。(atwiki)",
                     "リング獲得ダッシュとは別に、リングを1個獲得するたびに0.3秒間+1km/hの速度増加が基本で適用されます。（Speed Document by Yoshister 基準）",
                     "リングを1個でも獲得すると即座に発動し、「スリップストリームボーナス」や「ジャストチャージボーナス」などのガジェットを通じて獲得したリングに対しても発動可能です。",
                     "アイテム「オモチャオ」は「リングをユーザーの前にばらまく」効果があるため、非常に相性が良いです。",
+                    "リングゲットダッシュとは別に、リングを取ると一瞬ランオフ（ダート）の減速を無視できます。「オモチャオ」のリングでランオフを減速せずに通れるのもこのためです。(公式マニュアル · Matt Beach)",
                     "「リングを獲得すると瞬間的に加速する」効果を応用し、「アイテムに当たって減速した状況でリングを獲得し、最高速度へ素早く復帰する」という使い方も提案されています。「オモチャオ」をこの用途に活用することも可能です。",
                     "「リングゲットダッシュ」は、スリップストリームやリングによる追加速度と重複可能ですが、それに伴う「追加速度の上限」が存在します。詳細は「速度」タブの「追加速度上昇の表」をご参照ください。",
                     "上記の理由から、非常に多岐にわたる場面で利用が可能です。",
@@ -495,10 +614,11 @@
                 "kr": [
                     "「링 획득 대시」는 '링을 획득하면 순간적인 가속을 얻는 효과'를 말합니다.",
                     "전용 가젯 「링 획득 대시」, 「링 획득 대시 미니」 등으로 효과를 얻을 수 있으며, 일반적으로는 「링 대시」라고 통용합니다.",
-                    "「링 획득 대시」는 '추가 속도 +17km/h'의 가속을 얻고, 「링 획득 대시 미니」는 '추가 속도 +7km/h'(슈퍼 슬롯 +11km/h)의 가속을 얻습니다. (v2.0.0에서 「링 획득 대시」 +15km/h → +17km/h)",
+                    "「링 획득 대시」는 '추가 속도 +17km/h'의 가속을 얻고, 「링 획득 대시 미니」는 '추가 속도 +7km/h'(슈퍼 슬롯 +11km/h)의 가속을 얻습니다. (v2.0.0에서 「링 획득 대시」 +15km/h → +17km/h) 「링 획득 대시」가 「미니」보다 지속 시간도 깁니다. (atwiki)",
                     "링 획득 대시와 별개로, 링을 1개 얻을 때마다 0.3초 동안 +1km/h의 속도 증가가 기본으로 적용됩니다. (스피드 문서 · Speed Document by Yoshister 기준)",
                     "링을 한개라도 얻으면 즉시 발동하며, 「슬립스트림 보너스」, 「저스트 차지 보너스」 등 가젯을 통해 얻는 링에 대해서도 발동이 가능합니다.",
                     "아이템 「오모챠오」가 '링을 사용자 앞에 흩뿌리기' 때문에 궁합이 매우 좋습니다.",
+                    "링 획득 대시와 별개로, 링을 먹으면 잠깐 런오프(더트) 감속을 무시합니다. 「오모챠오」 링으로 런오프를 감속 없이 지나갈 수 있는 것도 이 때문입니다. (공식 매뉴얼 · Matt Beach)",
                     "'링을 얻으면 순간적으로 가속'하는 효과를 응용하여 '아이템에 맞아 감속된 상황에서 링을 얻어 최고속도로 빠르게 복구'하는 응용안을 제시하기도 합니다. 「오모챠오」를 여기에 활용할 수도 있습니다.",
                     "「링 대시」는 슬립스트림, 링으로 얻는 추가속도와 중첩할 수 있고, 이에 따른 「추가 속도 상한」이 존재합니다. 자세한 사항은 「속도」 탭의 「추가 속도 증가 표」를 참조합니다.",
                     "상기한 사유로 인해 매우 다양한 방면에서 활용이 가능합니다.",
@@ -507,6 +627,13 @@
             },
             "sample":[
                 "ring_gain_boost.mp4"
+            ],
+            "youtube": [
+                "https://youtu.be/1c5qaYvknC4?t=126"
+            ],
+            "note_links": [
+                "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=5",
+                "https://w.atwiki.jp/sonicracingcw/pages/42.html"
             ]
         },
         "collision_boost": {
@@ -518,25 +645,31 @@
             "description": {
                 "en": [
                     "'Collision Boost' is a technique where you gain a momentary acceleration by colliding with another machine when equipping the exclusive gadgets 'Collision Boost' and 'Collision Mini Boost' or in special modes like 'Group Match'.",
-                    "When Collision Boost is activated, you gain an acceleration of Extra Speed +25km/h. It lasts 1.7 seconds with 'Collision Boost' (changed from 0.5 to 1.7 seconds in v2.0.0) and 0.5 seconds with 'Collision Mini Boost' (1 second in the Super Slot). This acceleration is applied independently from the values in the 'Extra Speed Table'.",
+                    "When Collision Boost is activated, you gain an acceleration of Extra Speed +25km/h. It lasts 1.7 seconds with 'Collision Boost' (0.25 → 0.5 seconds in v1.3.1, 0.5 → 1.7 seconds in v2.0.0) and 0.5 seconds with 'Collision Mini Boost' (1 second in the Super Slot). Equipping both adds their durations together. This acceleration is applied independently from the values in the 'Extra Speed Table'.",
+                    "When you get hit in 1st place, you are likely to bump into the machines behind you, so it also helps you get your speed back right away. (@Kafonn_ on X)",
                     "This is an adapted version of the 'Skimboost' system from the previous game, 'Team Sonic Racing'. (In 'Team Sonic Racing', it is a technique where skimming past a teammate who was slowed down by an item grants them a boost to recover their top speed.)",
                     "In Group Match, rule that called 'Tap Dash' is exists (Official Name: Tap Your Allies!), and when this is active, touching a teammate will activate a 'Collision Boost' for both of you, just like in 'Team Sonic Racing'."
                 ],
                 "jp": [
                     "「ぶつかりダッシュ」は、専用ガジェット「ぶつかりダッシュ」、「ぶつかりダッシュミニ」などを装備するか、「グループ戦」などの特殊なモードで他のマシンと衝突して瞬間的な加速を得るテクニックです。",
-                    "「ぶつかりダッシュ」発動時、「追加速度 +25km/h」の加速を得ます。持続時間は「ぶつかりダッシュ」が1.7秒（v2.0.0で0.5秒 → 1.7秒）、「ぶつかりダッシュミニ」が0.5秒（スーパースロットでは1秒）です。これは「追加速度表」の数値とは別枠で加速がかかります。",
+                    "「ぶつかりダッシュ」発動時、「追加速度 +25km/h」の加速を得ます。持続時間は「ぶつかりダッシュ」が1.7秒（v1.3.1で0.25秒 → 0.5秒、v2.0.0で0.5秒 → 1.7秒）、「ぶつかりダッシュミニ」が0.5秒（スーパースロットでは1秒）です。両方を装備すると持続時間が合算されます。これは「追加速度表」の数値とは別枠で加速がかかります。",
+                    "1位で攻撃を受けると後ろのマシンにぶつかりやすいため、すぐに速度を取り戻すのにも使えます。(X @Kafonn_)",
                     "前作『チームソニックレーシング』の「タッチダッシュ」システムを改良したものです。（『チームソニックレーシング』において、アイテムに当たって減速したチームメイトをかすめると、そのチームメイトが最高速度に復帰できるようブースト状態で加速させるテクニックです。）",
                     "グループ戦にはルール「タッチダッシュ」が存在し（正式名称：とにかく味方にタッチせよ！）、この時は『チームソニックレーシング』と同様に同じチームメイトにタッチすると、両者に「ぶつかりダッシュ」が発動します。"
                 ],
                 "kr": [
                     "「범프 대시」는 전용 가젯 「범프 대시」, 「범프 대시 미니」 등을 장착하거나 「그룹전」 등 특수한 모드에서 다른 머신과 충돌하여 순간적인 가속을 얻는 테크닉입니다.",
-                    "범프 대시 발동 시, 추가 속도 +25km/h의 가속을 얻습니다. 지속 시간은 「범프 대시」가 1.7초(v2.0.0에서 0.5초 → 1.7초), 「범프 대시 미니」가 0.5초(슈퍼 슬롯 1초)입니다. 이는 「추가 속도 표」의 값들과는 별개로 가속을 받습니다.",
+                    "범프 대시 발동 시, 추가 속도 +25km/h의 가속을 얻습니다. 지속 시간은 「범프 대시」가 1.7초(v1.3.1에서 0.25초 → 0.5초, v2.0.0에서 0.5초 → 1.7초), 「범프 대시 미니」가 0.5초(슈퍼 슬롯 1초)입니다. 둘 다 장착하면 지속 시간이 합산됩니다. 이는 「추가 속도 표」의 값들과는 별개로 가속을 받습니다.",
+                    "1위에서 공격을 맞으면 뒤따르던 머신과 부딪히기 쉬워서, 바로 속도를 되찾는 데도 쓸 수 있습니다. (X · @Kafonn_)",
                     "전작 「팀 소닉 레이싱」에서의 「터치 대시」 시스템을 개량한 시스템입니다. (「팀 소닉 레이싱」에서 아이템에 맞아 감속된 팀원을 스치면 그 팀원이 최고속도를 복구할 수 있도록 부스트 상태로 가속시키는 테크닉입니다.)",
                     "그룹전 룰 「터치 대시」가 존재하며 (정식 명칭 : 어떻게든 같은 팀에게 터치하라!), 이 때는 「팀 소닉 레이싱」과 같이 같은 팀원을 터치하면 둘 모두에게 「범프 대시」가 발동됩니다."
                 ]
             },
             "sample":[
                 "collision_boost.mp4"
+            ],
+            "twitter": [
+                "https://x.com/Kafonn_/status/1961872093798187229"
             ]
         },
         "perfect_boost":{
@@ -554,7 +687,7 @@
                     "While the 'Perfect Charge Boost' effect is active, your speed in run-off areas rises from about 125~127km/h to 132~136km/h, and up to the 180km/h range regardless of machine type when the Acceleration stat is at its maximum (100). However, if you decelerate in a run-off area, it only rises up to 140km/h. (Based on @Src_Higurin on X)",
                     "When combined with the 'Spin Dash Kit', the effect lasts for the extended Charge Boost duration, allowing you to keep this run-off speed for longer.",
                     "There is also a hypothesis that 'Perfect Charge Boost' raises the tachometer RPM and that this effect lasts for the whole drift boost. (Hypothesis · @GHShuffle on X)",
-                    "'Perfect Landing' is a method of gaining additional acceleration by pressing the 'accelerate key/button' right before hitting the ground after successfully performing an air trick in mid-air.",
+                    "'Perfect Landing' is a method of gaining additional acceleration by pressing the 'accelerate key/button' right before hitting the ground after successfully performing an air trick in mid-air. The gadget text says 'the moment you land', but in practice you need to press it right before landing. (@kib314 on X)",
                     "The video below captures the moment a Perfect Boost is successfully performed."
                 ],
                 "jp": [
@@ -565,7 +698,7 @@
                     "「ジャストチャージダッシュ」の効果中は、ランオフエリアの速度が約125~127km/hから132~136km/hに上昇し、アクセルの数値が最大（100）の場合はマシンタイプに関係なく180km/h台まで上昇します。ただし、ランオフエリアで減速すると140km/hまでしか上昇しません。（X @Src_Higurin 基準）",
                     "「スピンダッシュキット」と組み合わせると、延長されたチャージダッシュの間この効果が持続するため、ランオフエリアでの速度をより長く維持できます。",
                     "「ジャストチャージダッシュ」が回転数(RPM)を上げ、その効果がドリフトブーストの間ずっと続くという仮説もあります。(仮説 · X @GHShuffle)",
-                    "「ジャスト着地」は、空中でエアトリックを成功させた後、地面に着地する直前に「アクセルキー/ボタン」を押して追加加速を得る方式です。",
+                    "「ジャスト着地」は、空中でエアトリックを成功させた後、地面に着地する直前に「アクセルキー/ボタン」を押して追加加速を得る方式です。ガジェット説明は「着地した瞬間」ですが、実際は着地の「直前」が正しいです。(X @kib314)",
                     "以下の映像は、ジャストダッシュに成功した瞬間を撮影したものです。"
                 ],
                 "kr": [
@@ -576,7 +709,7 @@
                     "「저스트 차지 대시」 효과 중에는 런오프 구역의 속도가 약 125~127km/h에서 132~136km/h로 상승하며, 액셀 수치가 최대(100)일 때는 머신 타입과 무관하게 180km/h대까지 상승합니다. 단, 런오프 구역에서 감속하면 140km/h까지만 상승합니다. (X · @Src_Higurin 기준)",
                     "「스핀 대시 키트」와 조합하면 늘어난 차지 대시 동안 이 효과가 유지되어, 런오프 구역에서의 속도를 더 오래 유지할 수 있습니다.",
                     "「저스트 차지 대시」가 회전수(RPM)를 올리고, 그 효과가 드리프트 부스트 동안 계속 유지된다는 가설도 있습니다. (가설 · X · @GHShuffle)",
-                    "「저스트 착지」는 공중에서 에어 트릭을 성공한 후, 바닥에 착지하기 바로 전에 '액셀 키/버튼'을 눌러서 추가 가속을 얻는 방식입니다.",
+                    "「저스트 착지」는 공중에서 에어 트릭을 성공한 후, 바닥에 착지하기 바로 전에 '액셀 키/버튼'을 눌러서 추가 가속을 얻는 방식입니다. 가젯 설명은 '착지하는 순간'이지만, 실제로는 착지 직전에 눌러야 합니다. (X · @kib314)",
                     "아래 영상은 저스트 대시에 성공하였을 때 나오는 순간을 촬영한 것입니다."
                 ]
             },
@@ -589,7 +722,8 @@
             ],
             "twitter": [
                 "https://x.com/GHShuffle/status/2121208787256123865",
-                "https://x.com/Src_Higurin/status/2124349866604421139"
+                "https://x.com/Src_Higurin/status/2124349866604421139",
+                "https://x.com/kib314/status/2070153608675656136"
             ]
         },
         "spin_dash":{
@@ -602,10 +736,14 @@
                 "en": [
                     "This is an exclusive acceleration effect that can be activated by equipping the 'Spin Dash Kit'.",
                     "When equipping the 'Spin Dash Kit', the drift charge method changes to 'button mashing', the charge boost duration increases by 5x, and Grip cornering during a charge dash is improved. However, you suffer a 25km/h deceleration over 2.5s while drifting.",
+                    "Charge builds each time you press the accelerate button again while holding the drift. If you don't press it again, no charge builds at all. (atwiki)",
                     "The 25km/h deceleration effect over 2.5s while drifting is an homage to the original 'Spin Dash' mechanic of 'stopping and spinning to charge'.",
                     "To offset the demerit of decelerating while drifting, a unique effect is applied making 'Grip Driving' easier during a charge boost. Therefore, it is best to navigate corners without drifting as much as possible while the charge boost is active.",
                     "The button-mashing method for the accelerate button is also an homage to the original mechanic of 'pressing the button multiple times to charge'.",
-                    "In v2.0.0, the issue where the charge time varied depending on the timing of button presses was fixed, so the charge efficiency no longer depends on your mashing rhythm.",
+                    "In v2.0.0, the issue where the charge time varied depending on the timing of button presses was fixed. However, shorter intervals between presses still give less charge per press, so mashing faster does not charge you faster. Holding the button and letting go for just an instant between presses builds charge well. (atwiki · @thetakappa__ on X)",
+                    "Unlike a normal drift, how far you tilt the stick does not affect the charge. (atwiki)",
+                    "Getting hit cuts off the extended Charge Boost. (@thetakappa__ on X)",
+                    "Combined with 'Boundless Charge', you can keep a Lv4 Charge Boost that ignores run-off for tens of seconds, which opens up bold no-item shortcuts. (atwiki)",
                     "The duration of the 'Charge Boost' becomes 5 times longer. In other words, even a Lv1 Charge Boost lasts for 5 seconds, and a Lv3 Charge Boost lasts for a whopping 17 seconds. (Excerpt from Official X).",
                     "The 5x duration does not apply to Boost items or Air Trick Boosts. Instead, every boost stacks on top of the extended Charge Boost through 'Boost Stacking', so stacking three Lv3 Charge Boosts lets you keep driving at the +40km/h boost cap. (Based on the Speed Document by Yoshister)",
                     "When activated, a blue 'Sonic spinning effect' appears on the rear wheels. In the case of 'Boost Type', a blue spin effect appears on both sides of the rear parts."
@@ -613,10 +751,14 @@
                 "jp": [
                     "「スピンダッシュキット」を装着することで発動できる専用の加速効果です。",
                     "「スピンダッシュキット」装着時、ドリフトのチャージ方式が「ボタン連打式」に切り替わり、チャージダッシュの持続時間が5倍に増加し、チャージダッシュ中のグリップ走行の旋回力が増加します。代わりに、ドリフト時に2.5秒かけて25km/h減速します。",
+                    "ドリフト中にアクセルボタンを押し直すたびにチャージが溜まり、押し直さなければチャージは一切溜まりません。(atwiki)",
                     "ドリフト時に2.5秒かけて25km/h減速する効果は、原作の「スピンダッシュ」である「立ち止まってスピンしながらチャージする方式」をオマージュしたものです。",
                     "ドリフト時の減速というデメリットを相殺するため、「チャージダッシュ中は『グリップ走行』が容易になる」という固有効果が適用されています。したがって、チャージダッシュ発動中は可能な限りドリフトを使わずにコーナーを突破するのが最適です。",
                     "アクセルボタンを連打する方式も、原作の「ボタンを何度も押してチャージする」ギミックをオマージュしたものです。",
-                    "v2.0.0で、ボタンを押すタイミングによってチャージ時間が変わる問題が修正され、連打のリズムによってチャージ効率が変わることはなくなりました。",
+                    "v2.0.0で、ボタンを押すタイミングによってチャージ時間が変わる問題が修正されました。ただし押す間隔が短いと1回あたりのチャージが減る補正は残っているため、速く連打しても早くは溜まりません。長押しの合間に一瞬オフを挟む操作が溜めやすいです。(atwiki · X @thetakappa__)",
+                    "通常のドリフトと違い、スティックの倒し具合はチャージに影響しません。(atwiki)",
+                    "被弾すると長いチャージダッシュが切れます。(X @thetakappa__)",
+                    "「サイクロンチャージダッシュ」と組み合わせると、ランオフ無視効果付きのLv4チャージダッシュを数十秒維持でき、大胆なノーアイテムショートカットが可能になります。(atwiki)",
                     "「チャージダッシュ」の持続時間が5倍長くなります。つまり、Lv1チャージダッシュだけでも5秒間持続し、Lv3チャージダッシュはなんと17秒間も持続します。（公式Xより抜粋）",
                     "持続時間5倍の効果は、ブーストアイテムとエアトリックブーストには適用されません。代わりに、長くなったチャージダッシュ中はすべてのブーストが「ブーストの重複」で加算され、Lv3チャージダッシュを3つ重ねると、ブーストの上限である+40km/hの状態で走り続けることができます。（Speed Document by Yoshister 基準）",
                     "発動時、後輪に青い「ソニックがスピンするエフェクト」が表示されます。「ダッシュタイプ」の場合は、リアパーツの両脇に青いスピンエフェクトが表示されます。"
@@ -624,10 +766,14 @@
                 "kr": [
                     "「스핀 대시 키트」를 착용하게 되면 발동할 수 있는 전용 가속 효과입니다.",
                     "「스핀 대시 키트」 착용 시, 드리프트 차지 방식이 '버튼 연타식'으로 전환되며, 차지 대시 지속 시간이 5배 증가하고, 차지 대시 중 그립 주행 선회력이 증가합니다. 대신 드리프트 시 2.5초에 걸쳐 25km/h 감속됩니다.",
+                    "드리프트 중 액셀 버튼을 다시 누를 때마다 차지가 쌓이고, 다시 누르지 않으면 차지가 전혀 쌓이지 않습니다. (atwiki)",
                     "드리프트 시, 2.5초에 걸쳐 25km/h 감속하는 효과는 원작의 「스핀 대시」의 방식인 '멈춰서 스핀하면서 차지하는 방식'을 오마쥬한 방식입니다.",
                     "드리프트 시 감속하는 디메리트를 상쇄하기 위해, '차지 대시 중에는 「그립 주행」이 수월하게 되는' 고유 효과가 적용되어 있습니다. 따라서, 차지 대시를 발동 중에는 최대한 드리프트를 하지 않으면서 코너를 돌파하는 것이 가장 좋습니다.",
                     "액셀 버튼을 연타하는 방식 또한 원작의 '버튼을 여러 번 눌러 차지'를 오마쥬한 방식입니다.",
-                    "v2.0.0에서 버튼을 누르는 타이밍에 따라 차지 시간이 달라지던 문제가 수정되어, 이제는 연타하는 리듬에 따라 차지 효율이 달라지지 않습니다.",
+                    "v2.0.0에서 버튼을 누르는 타이밍에 따라 차지 시간이 달라지던 문제가 수정되었습니다. 다만 누르는 간격이 짧으면 1회당 차지가 줄어드는 보정이 남아 있어, 빠르게 연타한다고 더 빨리 쌓이지는 않습니다. 길게 누르다가 한순간 떼었다 다시 누르는 식이 잘 쌓입니다. (atwiki · X @thetakappa__)",
+                    "일반 드리프트와 달리 스틱을 얼마나 꺾는지는 차지에 영향을 주지 않습니다. (atwiki)",
+                    "피격되면 길어진 차지 대시가 끊깁니다. (X · @thetakappa__)",
+                    "「사이클론 차지 대시」와 조합하면, 런오프 무시 효과가 붙은 Lv4 차지 대시를 수십 초 동안 유지할 수 있어 과감한 노 아이템 지름길이 가능합니다. (atwiki)",
                     "「차지 대시」의 지속 시간이 5배 길어집니다. 즉, Lv1 차지 대시만 해도 5초동안 지속되며, Lv3 차지 대시는 무려 17초 동안 지속 됩니다. (공식 X 발췌)",
                     "지속 시간 5배 효과는 부스트 아이템과 에어 트릭 부스트에는 적용되지 않습니다. 대신 길어진 차지 대시 중에는 모든 부스트가 「부스트 중첩」으로 더해져, Lv3 차지 대시 3개를 겹치면 부스트 상한인 +40km/h 상태로 계속 달릴 수 있습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
                     "시전 시, 뒷바퀴가 파란 색의 '소닉이 스핀하는 효과'가 나타납니다. 「대시 타입」의 경우에는 리어 파츠 양 옆으로 파란 스핀 효과가 나타납니다."
@@ -638,10 +784,13 @@
                 "spin_dash_2.mp4"
             ],
             "twitter": [
-                "https://x.com/RaceCrossWorlds/status/2070326443020873924?s=20"
+                "https://x.com/RaceCrossWorlds/status/2070326443020873924?s=20",
+                "https://x.com/thetakappa__/status/2070527084531974278",
+                "https://x.com/thetakappa__/status/2070311691091665350"
             ],
             "note_links": [
-                "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8/edit?tab=t.0"
+                "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8/edit?tab=t.0",
+                "https://w.atwiki.jp/sonicracingcw/pages/158.html"
             ]
         },
        
@@ -653,27 +802,40 @@
             },
             "description":{
                 "en": [
-                    "'Angled Landing' is a technique where you 'land with your machine tilted diagonally when transforming from Air Mode to Ground Mode'.",
-                    "The execution is to 'input a drift with the left stick and perform an air trick with the right stick while transforming from Air Mode to Ground Mode to land'.",
-                    "To perform this effectively, it is highly recommended to 'assign the R button as the accelerate button'.",
+                    "'Angled Landing' is a technique where you 'descend diagonally instead of straight down when transforming from Air Mode to Ground Mode'.",
+                    "Normally you land right below the Air Mode exit ring, and tilting the stick left or right barely changes where you land.",
+                    "The execution is to 'input a drift with the left stick and an air trick with the right stick at the same time while transforming from Air Mode to Ground Mode'.",
+                    "The top time trial player on 'Apotos' is reported to tilt the stick slightly toward where they want to land while passing through the transform ring, then immediately input a down trick. (atwiki)",
+                    "You need to keep holding the accelerator while your right thumb does the air trick, so it is best to switch to the control type with Accelerate on R1/R2 (Drift on L1/L2). In the default type, Accelerate is the ✕ button, which you cannot press while using the right stick. (PS)",
+                    "It is useful on courses like 'Apotos', where a shortcut starts right beside the Air Mode exit.",
                     "The video below compares the two methods (Left: Angled Landing, Right: No Angled Landing)."
                 ],
                 "jp": [ 
-                    "「斜め着地」は、「空中モードから地上モードへ変形する際、マシンを斜めにして着地する」テクニックです。",
-                    "やり方は、「左スティックでドリフトを入力し、右スティックでエアトリックを行いながら、空中モードから地上モードへ変形して着地する」というものです。",
-                    "このテクニックを効果的に行うためには、「Rボタンをアクセルボタンに割り当てる」のが最適です。",
+                    "「斜め着地」は、「空中モードから地上モードへ変形する際、正面下ではなく斜め下へ降りて着地する」テクニックです。",
+                    "通常は空中モードの出口（輪）の真下に着地し、スティックを左右に入れても着地位置はほとんど変わりません。",
+                    "やり方は、「左スティックでドリフトを入力しながら右スティックでエアトリックを同時に入力し、空中モードから地上モードへ変形して着地する」というものです。",
+                    "「アポトス」のタイムアタック1位のプレイヤーは、「スティックを着地したい方向へわずかに傾けながら形態変化リングをくぐり、すぐに下トリックを入れる」入力をしているという報告があります。(atwiki)",
+                    "右手の親指でエアトリックをしている間もアクセルを押し続ける必要があるため、アクセルがR1/R2の操作タイプ（ドリフトはL1/L2）に変えるのが最適です。初期設定ではアクセルが✕ボタンなので、右スティックと同時に押せません。(PS基準)",
+                    "「アポトス」のように、空中モードの出口のすぐ横からショートカットに入るコースで役立ちます。",
                     "以下の動画は（左：斜め着地、右：斜め着地なし）の2つの方法を比較したものです。"
                 ],
                 "kr": [
-                    "「비스듬히 착지」는 '비행 모드에서 지상 모드로 변할 때, 머신을 비스듬하게 하여 착지하는' 테크닉입니다.",
-                    "방법은 '왼쪽 스틱으로 드리프트를 하고, 오른쪽 스틱으로 에어트릭을 하면서 비행 모드에서 지상 모드로 변신하여 착지'입니다.",
-                    "이러한 방법을 효과적으로 하기 위해서는 'R버튼을 액셀 버튼으로 지정'하는 것이 가장 좋습니다.",
+                    "「비스듬히 착지」는 '비행 모드에서 지상 모드로 변할 때, 정면 아래가 아니라 대각선 아래로 내려가 착지하는' 테크닉입니다.",
+                    "보통은 비행 모드 출구(링) 바로 아래로 착지하며, 스틱을 좌우로 넣어도 착지 위치는 거의 바뀌지 않습니다.",
+                    "방법은 '왼쪽 스틱으로 드리프트를 넣으면서 오른쪽 스틱으로 에어 트릭을 동시에 입력하여, 비행 모드에서 지상 모드로 변신하며 착지'입니다.",
+                    "「아포토스」 타임어택 1위 플레이어는 '착지하고 싶은 방향으로 스틱을 살짝 기울인 채 변신 링을 통과하고, 곧바로 아래 방향 트릭을 넣는' 입력을 쓴다는 제보가 있습니다. (atwiki)",
+                    "오른쪽 엄지로 에어 트릭을 하는 동안에도 액셀을 누르고 있어야 하므로, 액셀이 R1/R2인 조작 타입(드리프트 L1/L2)으로 바꾸는 것이 가장 좋습니다. 기본 조작은 액셀이 ✕ 버튼이라 오른쪽 스틱과 동시에 누를 수 없습니다. (PS 기준)",
+                    "「아포토스」처럼 비행 모드 출구 바로 옆에서 지름길로 들어가는 코스에서 유용합니다.",
                     "아래 영상은 (왼쪽 : 비스듬히 착지, 오른쪽 : 비스듬히 착지 안함) 두 가지 방법을 비교한 영상입니다."
                 ]
             },
             "sample":[
                 "angled_landing.mp4",
                 "non_angled_landing.mp4"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html",
+                "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=15"
             ]
         },
         "hazard_item_throw":{
@@ -686,28 +848,37 @@
                 "en": [
                     "Besides 'Attack items', you can also use 'Hazard Items' to damage the machine ahead or disrupt their racing line and build.",
                     "The method is to 'throw the item forward while pushing the L stick forward while holding the installed item'.",
+                    "The Hazard Items you can throw forward are 'Spiked Iron Ball' and 'Magnet'.",
                     "Since you can use this to make a comeback, it is highly recommended to master the knack of throwing items forward.",
+                    "However, hitting the machine ahead costs you its slipstream and uses up an item you could have defended with, so it often backfires. Save it for when it will clearly win you the position. (オーステン on note)",
                     "Because you cannot accurately judge the distance, you need to practice throwing them yourself to get a feel for it.",
                     "The example video shows how to disrupt the machine ahead or make a comeback using a 'Magnet'."
                 ],
                 "jp": [
                     "「攻撃アイテム」以外にも、「設置アイテム」を使って前方のマシンにダメージを与えたり、ライン取りを妨害したりすることができます。",
                     "使用方法は「設置アイテムを持った状態でLスティックを前に押し出しながらアイテムを使用」です。",
+                    "前に投げられる設置アイテムは「トゲ鉄球」と「マグネット」です。",
                     "これを活用して逆転を狙うことができるため、前方に投げるコツを身につけておくことをお勧めします。",
+                    "ただし前のマシンに当てるとそのマシンのスリップストリームを失い、防御に使えるアイテムも減るため、かえって損になることが多いです。確実に逆転できる場面で使いましょう。(note · オーステン)",
                     "距離を正確に測ることはできないため、実際に投げながら感覚を掴むプロセスが必要です。",
                     "例の映像では、「マグネット」を使って前方のマシンの走行を妨害したり、逆転した例を示しています。"
                 ],
                 "kr": [
                     "「공격 아이템」 외에 「설치 아이템」으로도 전방의 머신에 데미지를 주거나 라인 빌드를 방해할 수 있습니다.",
                     "방법은 '설치 아이템을 든 상태에서 L스틱을 앞으로 밀면서 아이템 사용'입니다.",
+                    "앞으로 던질 수 있는 설치 아이템은 「가시 철구」와 「마그넷」입니다.",
                     "이를 활용해 역전을 가져올 수 있기 때문에 전방으로 던지는 요령을 몸에 익히는 것이 좋습니다.",
+                    "다만 앞 머신을 맞히면 그 머신의 슬립스트림을 잃고 방어에 쓸 아이템도 줄어들어, 오히려 손해일 때가 많습니다. 역전이 확실한 순간에 쓰는 것이 좋습니다. (note · オーステン)",
                     "거리를 정확하게 가늠할 수는 없기 때문에 직접 던지면서 요령을 터득하는 과정이 필요합니다.",
-                    "예시의 영상은 「자석」을 통해 전방 머신의 빌드를 방해하거나 역전을 가져온 예시를 보여줍니다."
+                    "예시의 영상은 「마그넷」을 통해 전방 머신의 빌드를 방해하거나 역전을 가져온 예시를 보여줍니다."
                 ]
             },
             "sample":[
                 "hazard_item_throw_1.mp4",
                 "hazard_item_throw_2.mp4"
+            ],
+            "note_links": [
+                "https://note.com/austen_knight/n/n778211cb4b49"
             ]
         }
     },
@@ -729,6 +900,8 @@
                     "Lv1 Drift Charge Boost and Lv1 Air Trick Boost serve to 'Prolong high gear state'.",
                     "Lv2 Drift Charge Boost, Lv2 Air Trick Boost, Dash Panels, and Lv4 Drift Charge Boost serve to 'Accelerate to a higher gear'.",
                     "Lv3 Drift Charge Boost, Special Dash Panels, Lv3 Air Trick Boost, and the 'Boost' item combine both 'Prolong high gear state' and 'Accelerate to a higher gear'. In other words, frequently triggering 'Lv3 Charge Boost' is a very important factor for Boost Stacking.",
+                    "Each stacked boost runs on its own timer, and the extra speed only applies while they overlap. (ParTwo)",
+                    "That is why time trial records chain as many Lv3 Drift Charge Boosts as possible and often end a chain with Lv1 rather than Lv2, since Lv2 tends to be followed by a downshift. (Matt Beach)",
                     "It is one of the factors that can help you make a comeback in a race, so it is good to know.",
                     "The sample image below is a composite of Boost Stacking effects, taken from the video 'Sonic Racing CrossWorlds Has Forever Changed' by 'Matt Beach'."
                 ],
@@ -742,6 +915,8 @@
                     "Lv1ドリフトチャージダッシュ、Lv1エアトリックブーストは「ギアの最高速度状態を延長する」役割をします。",
                     "Lv2ドリフトチャージダッシュ、Lv2エアトリックブースト、ダッシュパネル、Lv4ドリフトチャージダッシュは「より高いギアへ加速する」役割をします。",
                     "Lv3ドリフトチャージダッシュ、スペシャルダッシュパネル、Lv3エアトリックブースト、「ブースト」アイテムは、上記の「ギアの最高速度状態を延長する」と「より高いギアへ加速する」の両方の役割を果たします。つまり、「Lv3チャージダッシュ」を頻繁に発動させることが、ブーストの重複において非常に重要な要素です。",
+                    "重ねたブーストはそれぞれの持続時間が別々に流れ、重なっている間だけ速度が加算されます。(ParTwo)",
+                    "そのため、タイムアタックの記録ではLv3チャージダッシュをできるだけつなぎ、最後はLv2よりLv1で締めることが多いです。Lv2の後はギアが下がりやすいためです。(Matt Beach)",
                     "レース中に逆転を狙える要素の一つなので、知っておくと良いでしょう。",
                     "以下のサンプル画像は、Matt Beach氏の「Sonic Racing CrossWorlds Has Forever Changed」動画から取った、ブーストの重複効果の集合画像です。"
                 ],
@@ -755,6 +930,8 @@
                     "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트는 '기어의 최고 속도 상태 연장' 역할을 합니다.",
                     "Lv2 드리프트 차지 대시, Lv2 에어 트릭 부스트, 대시 패널, Lv4 드리프트 차지 대시는 '더 높은 기어로 가속' 역할을 합니다.",
                     "Lv3 드리프트 차지 대시, 스페셜 대시 패널, Lv3 에어 트릭 부스트, 「부스트」 아이템은 위의 '기어의 최고속도 상태 연장'과 '더 높은 기어로 가속' 역할을 모두 합니다. 즉, 'Lv3 차지 대시'를 자주 발동시키는 것이 부스트 중첩에 매우 중요한 요소입니다.",
+                    "중첩된 부스트는 각자 지속 시간이 따로 흐르고, 서로 겹쳐 있는 동안에만 속도가 더해집니다. (ParTwo)",
+                    "그래서 타임어택 기록은 Lv3 차지 대시를 최대한 이어 가고, 마지막은 Lv2보다 Lv1로 끝내는 경우가 많습니다. Lv2 뒤에는 기어가 내려가기 쉽기 때문입니다. (Matt Beach)",
                     "경기 중에서 역전할 수 있는 요소 중 하나이므로 알고 있는 것이 좋습니다.",
                     "다음 예시 사진은 「Matt Beach」의 「Sonic Racing CrossWorlds Has Forever Changed」 영상 중 부스트 중첩 효과 집합 사진을 가져왔습니다."
                 ]
@@ -764,7 +941,8 @@
             ],
             "youtube": [
                 "https://youtu.be/Aga-uTw2P_8?si=oppBLKAAGJ6alkE4&t=320",
-                "https://youtu.be/1c5qaYvknC4?si=2vNCdXYJ7sbGpaCQ&t=340"
+                "https://youtu.be/1c5qaYvknC4?si=2vNCdXYJ7sbGpaCQ&t=340",
+                "https://youtu.be/XlfYW7V9f9I"
             ],
             "note_links": [
                 "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8/edit?tab=t.0"
@@ -780,29 +958,35 @@
                 "en": [
                     "'ShortHop Jump' is a bug-like technique that 'makes the jump lower' when you trigger a jump with a 'Perfect Charge' in 'Water Mode'.",
                     "This effect activates even without equipping 'Perfect Charge-related gadgets'. (For convenience, the examples were tested with 'Perfect Charge Bounty' / 'Perfect Charge Boost' equipped.)",
-                    "The method is: if you hit the exact frame at the moment the 'charge level' changes (within a few frames), you jump only as high as before the 'charge level' changed.",
-                    "A commonly used example is when you trigger an 'Lv3 Charge Jump' at the 'perfect timing' (frame), you jump only as high as an 'Lv2 Charge Jump'.",
-                    "The significance of 'making the jump lower' is that you reach the ground faster, allowing you to trigger boosts more frequently.",
+                    "The method is: if you hit the exact frame at the moment the 'charge level' changes (estimated at about 2-3 frames), you jump only as high as before the 'charge level' changed.",
+                    "A commonly used example is when you trigger an 'Lv3 Charge Jump' at the 'perfect timing' (frame), you jump only as high as an 'Lv2 Charge Jump'. You still get the Lv3 boost.",
+                    "The significance of 'making the jump lower' is that you reach the ground faster, allowing you to trigger boosts more frequently. Charge Jumps have long air time, so the difference is significant.",
                     "It is important to trigger this effect by hitting the exact frame at the moment the charge level changes. In other words, even if you trigger a 'Perfect Charge' effect, there is no guarantee that this effect will activate.",
-                    "It is important to accurately grasp the timing when the charge level changes, such as 'Lv1 / Lv2, Lv2 / Lv3, etc.'"
+                    "It is important to accurately grasp the timing when the charge level changes, such as 'Lv1 / Lv2, Lv2 / Lv3, etc.'",
+                    "The ShortHop timing also counts as a 'Perfect Charge', so you get the 'Perfect Charge Bounty' rings as well.",
+                    "It works in every Water Mode section, such as 'Water Palace' and 'Aqua Forest'."
                 ],
                 "jp": [
                     "「ショートホップジャンプ」は、「水上モード」で「ジャストチャージ」によってジャンプを発動した際に『ジャンプを低くする』バグ性のテクニックです。",
                     "「ジャストチャージ関連ガジェット」を装着していなくても発動する効果です。（例は便宜上、「ジャストチャージボーナス」／「ジャストチャージダッシュ」を装着して実験しています。）",
-                    "やり方は、「チャージレベル」が切り替わるまさにその瞬間のフレームに正確に合わせると（数フレーム以内）、「チャージレベル」が切り替わる前の高さ分だけジャンプする、というものです。",
-                    "よく使われる例は、「Lv3チャージジャンプ」を「完璧なタイミングで発動」した際に、「Lv2チャージジャンプ」の高さ分だけジャンプすることです。",
-                    "「ジャンプを低くする」ことの意義は、地面により早く接地することで、ブーストをより頻繁に発動できるという点にあります。",
+                    "やり方は、「チャージレベル」が切り替わるまさにその瞬間のフレームに正確に合わせると（約2〜3フレームと推測）、「チャージレベル」が切り替わる前の高さ分だけジャンプする、というものです。",
+                    "よく使われる例は、「Lv3チャージジャンプ」を「完璧なタイミングで発動」した際に、「Lv2チャージジャンプ」の高さ分だけジャンプすることです。ブーストはLv3のまま受けられます。",
+                    "「ジャンプを低くする」ことの意義は、地面により早く接地することで、ブーストをより頻繁に発動できるという点にあります。チャージジャンプは滞空時間が長いため、差はかなり大きいです。",
                     "この効果は、チャージレベルが切り替わる瞬間のフレームに正確に合わせて発動することが重要です。つまり、「ジャストチャージ」効果を発動させても、この効果が発動する保証はありません。",
-                    "「Lv1 / Lv2、Lv2 / Lv3など」チャージレベルが正確に切り替わるタイミングを把握することが重要です。"
+                    "「Lv1 / Lv2、Lv2 / Lv3など」チャージレベルが正確に切り替わるタイミングを把握することが重要です。",
+                    "ショートホップのタイミングは「ジャストチャージ」としても判定されるため、「ジャストチャージボーナス」のリングも一緒に受け取れます。",
+                    "「ウォーターパレス」や「アクアフォレスト」など、すべての水上区間で使えます。"
                 ],
                 "kr": [
                     "「숏 홉 점프」는 「수상 모드」에서 「저스트 차지」로 점프를 발동했을 때 '점프를 낮게 하는' 버그성 테크닉입니다.",
                     "'저스트 차지 관련 가젯'을 착용하지 않아도 발동하는 효과입니다. (예시는 편의를 위해 「저스트 차지 보너스」 / 「저스트 차지 대시」를 착용하고 실험했습니다.)",
-                    "방법은 '차지 레벨이 바뀌는 바로 그 순간의 프레임에 정확히 맞추기 (몇 프레임 이내)' 입니다. 이렇게 하면 차지 레벨이 바뀌기 전의 높이만큼만 점프합니다.",
-                    "자주 쓰이는 예시는 'Lv3 차지 점프'를 '완벽한 타이밍에 발동'하였을 때 'Lv2 차지 점프'의 높이 만큼만 점프하는 것입니다.",
-                    "'점프를 낮게 한다'의 의의는 '바닥에 더 빨리 닿게 하여 부스트를 자주 발동시킬 수 있다'는 것입니다.",
+                    "방법은 '차지 레벨이 바뀌는 바로 그 순간의 프레임에 정확히 맞추기 (약 2~3프레임으로 추정)' 입니다. 이렇게 하면 차지 레벨이 바뀌기 전의 높이만큼만 점프합니다.",
+                    "자주 쓰이는 예시는 'Lv3 차지 점프'를 '완벽한 타이밍에 발동'하였을 때 'Lv2 차지 점프'의 높이 만큼만 점프하는 것입니다. 부스트는 Lv3 그대로 받습니다.",
+                    "'점프를 낮게 한다'의 의의는 '바닥에 더 빨리 닿게 하여 부스트를 자주 발동시킬 수 있다'는 것입니다. 차지 점프는 체공 시간이 길어서 차이가 꽤 큽니다.",
                     "이 효과는 차지 레벨이 바뀌는 순간의 프레임에 정확히 맞추어 발동하는 것이 중요합니다. 즉, 「저스트 차지」 효과를 발동시켜도 이 효과가 발동할 수 있는 보장이 없습니다.",
-                    "'Lv1 / Lv2, Lv2 / Lv3 등' 차지 레벨이 정확히 바뀌는 타이밍을 잘 파악하는 것이 중요합니다."
+                    "'Lv1 / Lv2, Lv2 / Lv3 등' 차지 레벨이 정확히 바뀌는 타이밍을 잘 파악하는 것이 중요합니다.",
+                    "숏 홉 타이밍은 「저스트 차지」로도 인정되어, 「저스트 차지 보너스」 링도 함께 받을 수 있습니다.",
+                    "「워터 팰리스」, 「아쿠아 포레스트」 등 모든 수상 구간에서 쓸 수 있습니다."
                 ]
             },
             "sample":[
@@ -828,27 +1012,39 @@
                     "It is also called 'Ryu-Turn', named after the person who introduced it. (A pun on U-Turn.)",
                     "The execution is to 'Start a Jump Drift the moment your Ground Mode machine launches into the air, and maintain the drift until you land'.",
                     "This will cause the machine to suddenly curve in the direction of the drift when it lands.",
-                    "If you properly utilize this sharp cornering effect, you can expect to shave off your time in Time Attack.",
+                    "Tilt the stick toward the drift direction as you land and the machine turns that way all at once. Starting the drift before the jump gives a similar result, but starting it right at takeoff gives the biggest angle.",
+                    "Your charge keeps building in the air at about the same rate as a normal drift.",
+                    "During the sharp turn, the machine barely loses its posture even when bumped a little, so it holds up well at crowded shortcut entrances.",
+                    "The sharp cornering can tighten your line, but as of September 2026 it has not been found in any fastest time trial route. (atwiki)",
                     "However, since it can sometimes happen unintentionally, you must keep in mind that this phenomenon exists.",
-                    "The sections where you can use this technique are after a jump, such as in 'Sky Road' or 'Ocean View'."
+                    "The sections where you can use this technique are after a jump, such as in 'Sky Road' or 'Ocean View'.",
+                    "It is also used toward the mid-course shortcut on 'Ocean View' (for non-Handling machines) and to link into the late shortcut on 'Donpa Factory'."
                 ],
                 "jp": [
                     "「オーバーステアドリフト」は、「ジャンプドリフト」の応用技であり、バグ性のテクニックです。（名前は仮称です。）",
                     "紹介者の名前を取って「Ryu-Turn」という名称も使用されています。（Uターンのダジャレです。）",
                     "やり方は、「地上モードで宙に浮いた瞬間に『ジャンプドリフト』を開始し、着地するまでドリフトを維持する」というものです。",
                     "そうすることで、着地した瞬間に「ドリフトをした方向へマシンが急激に曲がる現象」が発生します。",
-                    "この急激なコーナリング効果を適切に利用すれば、タイムアタックでのタイム短縮が期待できます。",
+                    "着地の瞬間にドリフト方向へスティックを倒すと、その方向へ一気に曲がります。ジャンプ前からドリフトしても似た動きになりますが、宙に浮いた瞬間に始めたほうが角度が大きくなります。",
+                    "空中にいる間も、チャージは通常のドリフトとほぼ同じ速さで溜まります。",
+                    "急旋回中は他のマシンに多少押されても姿勢が崩れないため、混みやすいショートカット入口でも使えます。",
+                    "急激なコーナリングでラインを詰められますが、2026年9月時点でタイムアタックの最速ルートに使われた例はまだありません。(atwiki)",
                     "ただし、意図せず発生してしまう場合もあるため、このような現象があることを必ず覚えておきましょう。",
-                    "主に活用できるのは、「スカイロード」や「オーシャンビュー」などの、ジャンプ後にターンが続く区間です。"
+                    "主に活用できるのは、「スカイロード」や「オーシャンビュー」などの、ジャンプ後にターンが続く区間です。",
+                    "「オーシャンビュー」中盤のショートカット（ハンドリングタイプ以外）や、「ドンパファクトリー」終盤のショートカットへのつなぎにも使われます。"
                 ],
                 "kr": [
                     "「오버스티어 드리프트」는 「점프 드리프트」의 응용기이자 버그성 테크닉입니다. (이름은 가칭입니다.)",
                     "소개한 사람의 이름을 따서 「Ryu-Turn」이라는 명칭을 사용합니다. (유턴(U-Turn)의 말장난입니다.)",
                     "방법은 '지상 모드에서 공중으로 떠오르자마자 「점프 드리프트」를 시작하여 착지하기까지 드리프트를 유지하기' 입니다.",
                     "이렇게하면, 착지하자마자 '드리프트를 한 방향으로 확 꺾이는 현상'이 발생합니다.",
-                    "이런 급격한 코너링 효과를 적절히 이용하면 타임어택에서의 기록 단축을 기대할 수 있습니다.",
+                    "착지 순간 드리프트 방향으로 스틱을 꺾으면 그쪽으로 한 번에 꺾입니다. 점프 전부터 드리프트해도 비슷하게 꺾이지만, 뜨는 순간에 시작해야 각도가 가장 큽니다.",
+                    "공중에 있는 동안에도 차지는 일반 드리프트와 비슷한 속도로 쌓입니다.",
+                    "급선회 중에는 다른 머신에 조금 밀려도 자세가 무너지지 않아, 혼잡한 지름길 입구에서도 쓸 만합니다.",
+                    "급격한 코너링으로 라인을 줄일 수 있지만, 2026년 9월 기준 타임어택 최속 루트에 쓰인 사례는 아직 없습니다. (atwiki)",
                     "다만, 의도치않게 일어나는 경우가 있을 수 있으므로, 이런 현상이 있다는 것을 꼭 기억해야 합니다.",
-                    "주로 사용할 수 있는 구간은 「스카이 로드」나 「오션 뷰」 같은 점프 후, 턴 구간에서 사용할 수 있습니다."
+                    "주로 사용할 수 있는 구간은 「스카이 로드」나 「오션 뷰」 같은 점프 후, 턴 구간에서 사용할 수 있습니다.",
+                    "「오션 뷰」 중반 지름길(핸들링 타입 외)이나 「돈파 팩토리」 후반 지름길 연결에도 쓰입니다."
                 ]
             },
             "sample":[
@@ -857,6 +1053,9 @@
             ],
             "twitter":[
                 "https://x.com/Ryuukunn_CA/status/2047498082838004223"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html"
             ]
         },
         "drif_landing":{
@@ -871,7 +1070,9 @@
                     "This technique is only possible with 'Dash Type' machines (Extreme Gear), and cannot be done with other machines.",
                     "The execution is to 'adjust your direction in advance and input a left/right drift while passing through the exit gate that switches you from Air Mode to Ground Mode'.",
                     "By passing through the exit gate this way, you will land while maintaining your 'charging state'.",
+                    "The trick is to match your drift direction at the entrance and the exit of Air Mode. You can then start charging right at the exit.",
                     "This technique also helps adjust the timing of your charge, allowing you to use the Drift Charge Boost more quickly and effectively.",
+                    "Even on courses with many Air Mode sections like 'Apotos', you can keep chaining 'Ultimate Charge' without a break.",
                     "The sample videos below show the difference between (left: Dash Type, right: other types)."
                 ],
                 "jp": [
@@ -879,7 +1080,9 @@
                     "このテクニックは「ダッシュタイプ」のマシン（エクストリームギア）でのみ可能であり、他のマシンでは不可能です。",
                     "やり方は、「空中モードから通常モードに切り替わる出口ゲートを通過する前に、あらかじめ方向を合わせて左右のドリフトを入力しながらゲートを通過する」というものです。",
                     "このように出口ゲートを通過すると、「チャージ中の状態」を維持したまま着地することになります。",
+                    "空中モードの入口と出口でドリフトの向きを合わせるのがコツです。出口ですぐにチャージを溜め始められます。",
                     "このテクニックはチャージダッシュを行うタイミングを調整する役割も果たし、ドリフトチャージブーストをより早く、効果的に使用することができます。",
+                    "「アポトス」のように空中区間が多いコースでも、「アルティメットチャージ」を途切れさせずに連発できます。",
                     "以下のサンプル動画は（左：ダッシュタイプ、右：その他タイプ）の違いを示しています。"
                 ],
                 "kr": [
@@ -887,13 +1090,18 @@
                     "이 테크닉은 오직 「대시 타입」 머신(익스트림 기어)에서만 가능하며, 다른 머신은 불가능합니다.",
                     "방법은 '비행 모드에서 지상 모드로 바뀌는 출구 게이트를 지나가기 전에 미리 방향을 맞춰서 좌/우드리프트를 넣으면서 게이트를 통과'입니다.",
                     "이렇게 출구 게이트를 통과하면 '차지 중인 상태'를 유지하면서 착지를 하게 됩니다.",
+                    "비행 모드 입구와 출구에서 드리프트 방향을 맞추는 것이 요령입니다. 출구에서 바로 차지를 쌓기 시작할 수 있습니다.",
                     "이 테크닉은 차지 대시를 할 타이밍을 조절하는 역할도 하여, 드리프트 차지 부스트를 좀 더 빠르고 효과적으로 사용할 수 있습니다.",
+                    "「아포토스」처럼 비행 구간이 많은 코스에서도 「얼티밋 차지」를 끊기지 않고 이어 쓸 수 있습니다.",
                     "아래 예시 영상은 (왼쪽 : 대시 타입, 오른쪽 : 다른 타입)의 차이를 보여줍니다."
                 ]
             },
             "sample":[
                 "drift_landing.mp4",
                 "drift_landing_failure.mp4"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html"
             ]
         },
         "snap_drift" : {
@@ -910,6 +1118,7 @@
                     "When it succeeds, your machine snaps sharply in the direction of the turn. The snap angle depends on how sharply you were steering right before the direction change.",
                     "It works even without any drift charge, but then no boost is triggered and your machine slows down. With at least one stage of charge, a boost is triggered so you can snap without losing speed. (The snap itself is the same either way.)",
                     "This technique is highly effective in circular turn sections and sharp corners. However, it is very difficult to master and easy to make mistakes.",
+                    "'Technical Drift' makes your machine drift wide when you release, and a 'Snap Drift' can make up for it. Success is also easy to see with it, so it is good to equip while practicing.",
                     "It cannot be used in Water Mode or Air Mode.",
                     "A video has been reported showing that a 'Snap Drift' can dodge the attack of 'King Boomboo'. (@yashiro6666 on X)",
                     "The input guide videos were made with AI and are based on the PS5 controller. The 'L2 / R2' tab uses 'L2 Drift / R2 Accelerate', and the 'R2 / ✕' tab uses 'R2 Drift / ✕ Accelerate'. Accelerate is held down the whole time."
@@ -921,6 +1130,7 @@
                     "成功すると、マシンがターン方向へ鋭く曲がります。曲がる角度は、方向転換の直前にどれだけ深く曲がっていたかによって変わります。",
                     "ドリフトチャージがなくても可能ですが、その場合はブーストが発動せず、速度が落ちます。チャージを1段階以上溜めた状態で行うとブーストが発動し、速度を落とさずに曲がれます。（曲がり方は同じです。）",
                     "このテクニックは円形のターン区間や急カーブで非常に有効です。ただし、習熟するのが非常に難しく、ミスをしやすいです。",
+                    "「テクニカルドリフト」は解除時に外側へ大きく膨らみますが、「スナップドリフト」で補えます。成功したかも分かりやすいので、練習時に装着するのもおすすめです。",
                     "「水上モード」と「空中モード」では使用できません。",
                     "「スナップドリフト」で「キングブーブ」の攻撃を回避できる映像が報告されています。(X @yashiro6666)",
                     "操作ガイド動画はAIを使って制作されたもので、PS5コントローラー基準です。「L2 / R2」タブは「L2 ドリフト / R2 アクセル」、「R2 / ✕」タブは「R2 ドリフト / ✕ アクセル」の配置です。アクセルは最初から最後まで押し続けています。"
@@ -932,11 +1142,44 @@
                     "성공하면 머신이 턴 방향으로 확 꺾입니다. 꺾이는 각도는 방향 전환 직전에 얼마나 깊게 꺾고 있었는지에 따라 달라집니다.",
                     "드리프트 차지가 없어도 할 수 있지만, 이 경우 부스트가 발동하지 않아 속도가 줄어듭니다. 차지를 1단계 이상 모아둔 상태에서 하면 부스트가 발동해 속도를 잃지 않고 꺾을 수 있습니다. (꺾이는 정도는 동일합니다.)",
                     "이 테크닉은 원형 턴 구간이나 급커브에서 매우 효과적입니다. 다만 숙달하기 매우 까다롭고, 실수하기 쉽습니다.",
+                    "「테크니컬 드리프트」는 해제할 때 바깥으로 크게 밀리는데, 「스냅 드리프트」로 이를 보완할 수 있습니다. 성공 여부도 잘 보여서 연습할 때 끼기 좋습니다.",
                     "「수상 모드」와 「비행 모드」에서는 사용할 수 없습니다.",
                     "「스냅 드리프트」로 「킹 부부」의 공격을 회피할 수 있다는 영상이 제보되었습니다. (X · @yashiro6666)",
                     "조작법 가이드 영상은 AI를 통해 제작되었으며, PS5 컨트롤러 기준입니다. 「L2 / R2」 탭은 'L2 드리프트 / R2 액셀', 「R2 / ✕」 탭은 'R2 드리프트 / ✕ 액셀' 배치입니다. 액셀은 처음부터 끝까지 계속 누르고 있습니다."
                 ]
             },
+            "tabs": [
+                {
+                    "title": {
+                        "en": "Mechanism",
+                        "jp": "原理",
+                        "kr": "원리"
+                    },
+                    "description": {
+                        "en": [
+                            "A 'Counter Drift' keeps your charge even if you let go of the drift key for a moment. The official manual also says that after ending a drift, you can immediately drift the other way to keep it going. So the drift does not end the instant you release the key. There is a short window where the game decides between 'fully released' and 'direction change'.",
+                            "A 'Snap Drift' puts an opposite-direction drift inside that window and cuts it off right away.",
+                            "Because the opposite drift is cut off before it takes hold, the drift ends with the machine still facing the inside of the turn. So instead of drifting wide like a normal release, it snaps inward.",
+                            "This is also why it works without charge, and why the angle gets bigger the more sharply you were steering before the direction change.",
+                            "This is not an official explanation, but an estimate based on community observations."
+                        ],
+                        "jp": [
+                            "「切りかえしドリフト」は、ドリフトキーを一瞬離して押し直してもチャージが維持されます。公式マニュアルにも「ドリフト解除後すばやく逆方向にドリフトすると、ドリフト状態を保ったまま切り返しができます」とあります。キーを離してすぐ解除されるのではなく、「完全に解除」か「切りかえし」かを判定する短い時間があるということです。",
+                            "「スナップドリフト」は、この判定時間の中で反対方向のドリフトを入れ、すぐに断ち切るテクニックです。",
+                            "反対方向のドリフトが定着する前に断ち切られるため、マシンはドリフト中に向いていた内側の向きのまま解除されます。そのため、通常の解除のように外側へ膨らまず、内側へ曲がります。",
+                            "チャージがなくても曲がること、方向転換の直前に深く曲がっているほど角度が大きくなることも、これが理由です。",
+                            "公式の説明ではなく、コミュニティの観察をもとにした推測です。"
+                        ],
+                        "kr": [
+                            "「방향 전환 드리프트」는 드리프트 키를 잠깐 뗐다가 다시 눌러도 차지가 유지됩니다. 공식 매뉴얼에도 '드리프트 해제 후 재빨리 반대 방향으로 드리프트하면, 드리프트 상태를 유지한 채 방향을 바꿀 수 있다'고 나옵니다. 키를 떼는 즉시 해제되는 게 아니라, '완전 해제'인지 '방향 전환'인지 판정하는 짧은 시간이 있다는 뜻입니다.",
+                            "「스냅 드리프트」는 이 판정 시간 안에 반대 방향 드리프트를 넣었다가 바로 끊는 기술입니다.",
+                            "반대 방향 드리프트가 자리 잡기 전에 끊기기 때문에, 머신은 드리프트 중 향하던 안쪽 방향 그대로 해제됩니다. 그래서 일반 해제처럼 바깥으로 밀리지 않고 안쪽으로 꺾입니다.",
+                            "차지가 없어도 꺾이고, 방향 전환 직전에 깊게 꺾고 있었을수록 각도가 커지는 것도 이 때문입니다.",
+                            "공식 설명이 아닌, 커뮤니티 관찰을 바탕으로 한 추정입니다."
+                        ]
+                    }
+                }
+            ],
             "input_guide": {
                 "L2 / R2": "snap_drift_input_drift_l2_accel_r2.mp4",
                 "R2 / ✕": "snap_drift_input_drift_r2_accel_cross.mp4"
@@ -949,7 +1192,148 @@
                 "https://youtu.be/gLvgLCtD9Gs?si=NZE88HjzBgqdo3KN"
             ],
             "twitter": [
+                "https://x.com/DeadLineSMB/status/1979276576916460023",
                 "https://x.com/yashiro6666/status/2121800147520942102"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html"
+            ]
+        },
+        "race_strategy":{
+            "title": {
+                "en": "Race Strategy",
+                "jp": "戦略を立てる",
+                "kr": "전략 세우기"
+            },
+            "description": {
+                "en": [],
+                "jp": [],
+                "kr": []
+            },
+            "tabs": [
+                {
+                    "title": {
+                        "en": "Frontrunning",
+                        "jp": "前張り",
+                        "kr": "프론트러닝"
+                    },
+                    "description": {
+                        "en": [
+                            "'Frontrunning' means holding the top spots from start to finish. In Japan it is called 'Maebari (前張り)'.",
+                            "Don't count on items in 1st. Over half of the boxes give Hazard Items and Boost items almost never appear, so your speed has to come from driving.",
+                            "Keep chaining Lv3 Drift Charge Boosts without a break. This is 'Boost Stacking', and it is the core of frontrunning.",
+                            "Trade slipstreams with 2nd and break away together. You both get faster and pull away from the pack. Attacking the machine ahead cuts that slipstream.",
+                            "Always keep one defensive item. Block single-target attacks with an item thrown backwards, and attacks that hit everyone with 'Boost' or defense and invincibility items.",
+                            "Open item boxes while holding 'Spiked Iron Ball' or 'Magnet' and 'Tornado' and 'Shield' become more likely, because an item you already hold is never drawn again.",
+                            "Keep your rings near 100. Getting hit at 0 rings makes you spin out.",
+                            "With 'Ultimate Charge', you are invincible for about 1.5 seconds during a Lv4 Drift Charge Boost, so you can dodge attacks without items.",
+                            "You can dodge 'King Boomboo' with 'Snap Drift' or 'Boost'.",
+                            "You are likely to get hit through the first 2-3 item sections, so don't force your way to the front right away.",
+                            "Pass the Travel Ring in 1st and you pick the next CrossWorld course. Choose one that favors the leader.",
+                            "Many players say frontrunning is the main strategy in high-level matches."
+                        ],
+                        "jp": [
+                            "「前張り」は、最初から最後まで上位をキープする戦法です。「逃げ」とも呼ばれます。",
+                            "1位はアイテム運に期待できません。ボックスの半分以上が設置アイテムで加速アイテムはほぼ出ないため、速さは走りで作ります。",
+                            "Lv3チャージダッシュを途切れさせずにつなぎ続けましょう。これが「ブーストの重複」で、前張りの基本です。",
+                            "2位とスリップストリームをかけあって一緒に逃げましょう。両者とも速くなり、後続との差が開きます。前のマシンを攻撃すると、このスリップストリームが切れます。",
+                            "防御用のアイテムは必ず1つ残しておきましょう。単体攻撃は後ろ投げのアイテムで、全体攻撃は「ブースト」や防御・無敵アイテムで防ぎます。",
+                            "「トゲ鉄球」か「マグネット」を持ったままボックスを開けると、「トルネード」・「シールド」が出やすくなります。持っているアイテムは再び出ないためです。",
+                            "リングは100枚近くを保ちましょう。0枚で被弾するとスピンします。",
+                            "「アルティメットチャージ」を付けると、Lv4チャージダッシュ中の約1.5秒間は無敵になり、アイテムなしでも攻撃を避けられます。",
+                            "「キングブーブ」は「スナップドリフト」や「ブースト」で避けられます。",
+                            "序盤の2〜3回目のアイテム区間は被弾しやすいので、最初から無理に前へ出ないようにしましょう。",
+                            "1位でトラベルリングを通ると、次のクロスワールドのコースを選べます。先頭に有利なコースを選びましょう。",
+                            "上位帯の対戦では前張りが主流という声が多いです。"
+                        ],
+                        "kr": [
+                            "「프론트러닝」은 처음부터 끝까지 1위권을 지키는 운영입니다. 일본에서는 「마에바리(前張り)」라고 부릅니다.",
+                            "1위는 아이템 운을 기대하기 어렵습니다. 상자의 절반 이상이 설치 아이템이고 가속 아이템은 거의 안 나오니, 속도는 주행으로 만들어야 합니다.",
+                            "Lv3 차지 대시를 끊기지 않게 계속 이어 가세요. 이것이 「부스트 중첩」이고, 프론트러닝의 기본입니다.",
+                            "2위와 슬립스트림을 주고받으며 함께 달아나세요. 둘 다 빨라져서 뒤와 거리가 벌어집니다. 앞 머신을 공격하면 이 슬립스트림이 끊깁니다.",
+                            "방어용 아이템은 꼭 하나 남겨 두세요. 단일 공격은 뒤로 던진 아이템으로, 전체 공격은 「부스트」나 방어·무적 아이템으로 막습니다.",
+                            "「가시 철구」나 「마그넷」을 든 채로 상자를 열면 「토네이도」·「방패」가 나오기 쉬워집니다. 들고 있는 아이템은 다시 나오지 않기 때문입니다.",
+                            "링은 100개 가까이 유지하세요. 0개일 때 맞으면 스핀합니다.",
+                            "「얼티밋 차지」를 끼면 Lv4 차지 대시 중 약 1.5초 동안 무적이라, 아이템 없이도 공격을 피할 수 있습니다.",
+                            "「킹 부부」는 「스냅 드리프트」나 「부스트」로 피할 수 있습니다.",
+                            "초반 2~3번째 아이템 구간은 맞기 쉬우니, 처음부터 무리해서 치고 나가지 마세요.",
+                            "1위로 트래블 링을 지나면 다음 크로스월드 코스를 고를 수 있습니다. 선두에게 유리한 코스를 고르세요.",
+                            "상위권 대전에서는 프론트러닝이 주류라는 평이 많습니다."
+                        ]
+                    }
+                },
+                {
+                    "title": {
+                        "en": "Bagging",
+                        "jp": "打開",
+                        "kr": "배깅"
+                    },
+                    "description": {
+                        "en": [
+                            "'Bagging' means dropping back on purpose to collect strong items, then climbing the ranks all at once. In Japan it is called 'Dakai (打開)'.",
+                            "The items to aim for are 'Drill', 'Laser', 'Triple Boost' and 'Monster Truck'.",
+                            "Strong items show up at 6th or lower and 100m+ behind 1st. 'Drill' only appears at 9th or lower and 220m+ behind.",
+                            "'Laser' appears from 15 seconds into the race, and 'Triple Boost', 'Monster Truck' and 'Drill' from 30 seconds. Don't open boxes too early.",
+                            "Only 3 each of 'Monster Truck' and 'Drill' can exist in a race at once. Late in the race, others may already hold them.",
+                            "If you don't want to fall far, drop just one or two places to change your item tier (3rd-5th → 6th-8th).",
+                            "'Laser Boost setup': open two boxes in low places on Lap 1 to get 'Boost' in your first slot and 'Laser' in your second. The 'Boost' is for global attacks and shortcuts, the 'Laser' for the final comeback.",
+                            "'Inventory Swap' lets you reorder your items. Use a Boost item first without wasting your defensive item, or bring a 'Boost' to the front to dodge an incoming 'Slicer'. (About a 5-second cooldown)",
+                            "'Inventory Plus' lets you hold up to 3 items. These days it is often paired with 'Hyper Ring Engine' to keep good driving speed too.",
+                            "Getting hit by 'Slicer' or 'Slime' makes you lose your items. Don't save them for too long.",
+                            "You don't have to stay at the back. Before Lap 3, sit mid-pack, then use your items early, move up and switch to frontrunning.",
+                            "Check the minimap often. Look at where gaps are forming and whether slipstream is still connecting, then decide whether to use your items now.",
+                            "Good times to switch to bagging: right after getting hit, in an aggressive lobby, when there are many frontrunners, when you hold a 'Laser', or before Lap 3.",
+                            "When the leaders attack each other, you get closer to 1st, which helps bagging. If they trade slipstreams and break away instead, it gets hard to catch up.",
+                            "If several players hold a 'Laser' on the final straight, who takes 1st comes down to luck. Players call this 'Laser rock-paper-scissors'."
+                        ],
+                        "jp": [
+                            "「打開」は、わざと後ろに下がって強力なアイテムを揃え、一気に順位を上げる戦法です。",
+                            "狙うアイテムは「ドリル」・「レーザー」・「トリプルブースト」・「モンスタートラック」です。",
+                            "強いアイテムは6位以下・1位から100m以上離れると出やすくなります。「ドリル」は9位以下・220m以上でしか出ません。",
+                            "「レーザー」は開始15秒後、「トリプルブースト」・「モンスタートラック」・「ドリル」は30秒後から出ます。早すぎるタイミングでボックスを開けないようにしましょう。",
+                            "「モンスタートラック」・「ドリル」は部屋全体で同時に3個までです。終盤はすでに他の人が持っていて、出ないことがあります。",
+                            "大きく下がりたくない時は、1〜2順位だけ下がってアイテム帯（3〜5位 → 6〜8位）を変える方法もあります。",
+                            "「単ブーレーザー」：1周目に下位でボックスを2回開け、1つ目に「ブースト」、2つ目に「レーザー」を揃えます。「ブースト」は全体攻撃・ショートカット用、「レーザー」は最後の逆転用です。",
+                            "「アイテムストックトレード」を付けるとアイテムの順番を入れ替えられます。防御アイテムを吐かずに加速アイテムを先に使ったり、「カッター」が飛んできたら「ブースト」を前に出して避けましょう。（クールタイム約5秒）",
+                            "「アイテムストックプラス」を付けるとアイテムを3個まで持てます。最近は「ハイパーリングエンジン」と組み合わせて走力も確保する構成が多いです。",
+                            "「カッター」・「スライム」に当たると持っているアイテムを失います。温存しすぎて抱え落ちしないようにしましょう。",
+                            "最後まで後ろにいる必要はありません。3周目の前は中位についておき、アイテムを早めに使って前に出て、前張りに切り替えても構いません。",
+                            "ミニマップをこまめに見ましょう。差が開いている場所やスリップストリームがつながっているかを見て、アイテムを今使うか判断します。",
+                            "打開に切り替えやすい場面：被弾した直後、攻撃的な部屋、前張りが多い時、「レーザー」を持っている時、まだ3周目の前の時。",
+                            "上位同士が攻撃し合うと1位との差が縮まり、打開に有利です。逆に上位がスリップストリームをかけあって逃げると、追いつきにくくなります。",
+                            "最終直線で「レーザー」を持った人が複数いると、誰が1位になるかは運次第です。いわゆる「レーザーじゃんけん」です。"
+                        ],
+                        "kr": [
+                            "「배깅」은 일부러 뒤에 처져서 강한 아이템을 모은 뒤, 한 번에 치고 올라가는 운영입니다. 일본에서는 「타개(打開)」라고 부릅니다.",
+                            "노릴 아이템은 「드릴」·「레이저」·「트리플 부스트」·「몬스터 트럭」입니다.",
+                            "강한 아이템은 6위 이하, 1위와 100m 이상 떨어져 있어야 잘 나옵니다. 「드릴」은 9위 이하·220m 이상일 때만 나옵니다.",
+                            "「레이저」는 시작 15초 뒤, 「트리플 부스트」·「몬스터 트럭」·「드릴」은 30초 뒤부터 나옵니다. 너무 일찍 상자를 열지 마세요.",
+                            "「몬스터 트럭」·「드릴」은 한 레이스에 동시에 3개까지만 있습니다. 후반에는 이미 다른 사람이 들고 있어 안 나올 수 있습니다.",
+                            "크게 떨어지기 싫다면, 한두 순위만 내려가 아이템 구간(3~5위 → 6~8위)을 바꾸는 방법도 있습니다.",
+                            "「레이저 부스트 세팅」: 1랩에 하위권에서 상자를 두 번 열어 첫 칸에 「부스트」, 둘째 칸에 「레이저」를 맞춥니다. 「부스트」는 전체 공격·지름길용, 「레이저」는 마지막 역전용입니다.",
+                            "「아이템 스톡 트레이드」를 끼면 아이템 순서를 바꿀 수 있습니다. 방어 아이템을 버리지 않고 가속 아이템을 먼저 쓰거나, 「커터」가 날아오면 「부스트」를 앞으로 꺼내 피하세요. (쿨타임 약 5초)",
+                            "「아이템 스톡 플러스」를 끼면 아이템을 3개까지 들 수 있습니다. 요즘은 「하이퍼 링 엔진」과 같이 써서 주행력도 챙기는 구성이 많습니다.",
+                            "「커터」·「슬라임」에 맞으면 들고 있던 아이템을 잃습니다. 너무 아끼다가 놓치지 마세요.",
+                            "끝까지 뒤에 있을 필요는 없습니다. 3랩 전에는 중위권에 붙어 있다가, 아이템을 일찍 쓰고 앞으로 나가 프론트러닝으로 바꿔도 됩니다.",
+                            "미니맵을 자주 보세요. 격차가 벌어지는 곳과 슬립스트림이 이어지는지를 보고, 아이템을 지금 쓸지 판단합니다.",
+                            "배깅으로 바꾸기 좋은 때: 방금 맞았을 때, 공격이 심한 방일 때, 앞에 프론트러너가 많을 때, 「레이저」를 들고 있을 때, 아직 3랩 전일 때.",
+                            "앞쪽끼리 공격을 주고받으면 1위와 가까워져 배깅에 유리합니다. 반대로 앞쪽이 슬립스트림을 주고받으며 달아나면 따라잡기 어렵습니다.",
+                            "마지막 직선에서 「레이저」를 든 사람이 여럿이면 누가 1위를 할지는 운입니다. 일명 「레이저 가위바위보」입니다."
+                        ]
+                    }
+                }
+            ],
+            "youtube": [
+                "https://youtu.be/1c5qaYvknC4?t=339"
+            ],
+            "twitter": [
+                "https://x.com/sadamun3588/status/2089953804498391452",
+                "https://x.com/tetres_jp/status/2123373164638171433"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/82.html",
+                "https://w.atwiki.jp/sonicracingcw/pages/47.html",
+                "https://note.com/austen_knight/n/n778211cb4b49"
             ]
         }
     }
