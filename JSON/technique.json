@@ -10,6 +10,7 @@
                 "en": [
                     "A technique used at the start of the race to quickly reach top speed through a 'Start Boost'.",
                     "Hold the accelerator during the countdown to fill the gauge; letting go lowers it. You succeed if the gauge is in the green zone when the race starts, and its position sets the Start Boost level. The brighter the green, the stronger the boost. (Official manual · atwiki)",
+                    "The higher your Accel, the wider the green (success) zone of the gauge, making the Start Boost easier. The example image below (Left: Accel 9, Right: Accel 100) is taken from atwiki.",
                     "The ideal Start Boost is achieved by pressing the accelerate key right after the 2-second countdown sounds.",
                     "If the marker lands in the red area, the Start Boost fails, and you will be temporarily unable to control the machine. Please be careful.",
                     "Equipping 'Starting Boost Bounty' gives you 30 rings when your Start Boost succeeds. In the Super Slot, you get 50 rings."
@@ -17,6 +18,7 @@
                 "jp": [
                     "ゲーム開始時に、「スタートダッシュ」によって素早く最高速度に到達できるようにするテクニックです。",
                     "カウントダウン中にアクセルを押し続けるとゲージが溜まり、離すと減ります。スタートの瞬間にゲージが緑の範囲にあれば成功で、位置によってスタートダッシュの段階が決まります。明るい緑ほど強くなります。(公式マニュアル · atwiki)",
+                    "アクセルが高いほどゲージの緑の範囲（成功範囲）が広がり、スタートダッシュを成功させやすくなります。以下の例の画像（左：アクセル9、右：アクセル100）はatwikiから引用しました。",
                     "理想的なスタートダッシュは、残り2秒のカウントが鳴った直後にアクセルキーを押すことです。",
                     "もし赤いエリアに目盛りが合ってしまうと、スタートダッシュに失敗し、しばらくの間操作不能になります。ご注意ください。",
                     "「スタート成功ボーナス」を装備すると、スタートダッシュ成功時にリングを30個獲得します。スーパースロットに装備すると50個になります。"
@@ -24,6 +26,7 @@
                 "kr": [
                     "게임을 시작하기 앞서, 「스타트 대시」를 통해 빠르게 최고속도에 도달할 수 있도록 하는 테크닉입니다.",
                     "카운트다운 중 액셀을 누르고 있으면 게이지가 차고, 떼면 줄어듭니다. 출발 순간 게이지가 초록 영역에 있으면 성공이고, 위치에 따라 스타트 대시의 단계가 정해집니다. 밝은 초록일수록 강합니다. (공식 매뉴얼 · atwiki)",
+                    "액셀이 높을수록 게이지의 초록 범위(성공 범위)가 넓어져 스타트 대시를 성공하기 쉬워집니다. 아래 예시 사진(왼쪽 : 액셀 9, 오른쪽 : 액셀 100)은 atwiki에서 가져왔습니다.",
                     "이상적인 스타트 대시는 2초 카운트가 울리고나서 바로 액셀 키를 누르는 것입니다.",
                     "만약 빨간색 영역에 눈금이 맞으면 스타트 대시가 실패하여 잠시동안 조작 불능이 됩니다. 유의하기 바랍니다.",
                     "「스타트 성공 보너스」를 장착하면 스타트 대시 성공 시 링 30개를 얻습니다. 슈퍼 슬롯에 장착하면 50개를 얻습니다."
@@ -43,9 +46,13 @@
                     "video" : "start_boost_failure.mp4"
                 }
             },
+            "sample": [
+                "start_boost_accel_gauge.gif"
+            ],
             "note_links": [
                 "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=4",
-                "https://w.atwiki.jp/sonicracingcw/pages/35.html"
+                "https://w.atwiki.jp/sonicracingcw/pages/35.html",
+                "https://w.atwiki.jp/sonicracingcw/pages/38.html"
             ]
         },
         "drift_level":{
