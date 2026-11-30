@@ -694,6 +694,7 @@
                     "While the 'Perfect Charge Boost' effect is active, your speed in run-off areas rises from about 125~127km/h to 132~136km/h, and up to the 180km/h range regardless of machine type when the Acceleration stat is at its maximum (100). However, if you decelerate in a run-off area, it only rises up to 140km/h. (Based on @Src_Higurin on X)",
                     "When combined with the 'Spin Dash Kit', the effect lasts for the extended Charge Boost duration, allowing you to keep this run-off speed for longer.",
                     "There is also a hypothesis that 'Perfect Charge Boost' raises the tachometer RPM and that this effect lasts for the whole drift boost. (Hypothesis · @GHShuffle on X)",
+                    "It has also been found that while the 'Perfect Charge Boost' effect is active, the speed loss from turning without drifting is not applied on any machine, including Power Type. Whether this is related to the RPM hypothesis above has not been confirmed yet. (@YearsOfMidna on X)",
                     "'Perfect Landing' is a method of gaining additional acceleration by pressing the 'accelerate key/button' right before hitting the ground after successfully performing an air trick in mid-air. The gadget text says 'the moment you land', but in practice you need to press it right before landing. (@kib314 on X)",
                     "The video below captures the moment a Perfect Boost is successfully performed."
                 ],
@@ -705,6 +706,7 @@
                     "「ジャストチャージダッシュ」の効果中は、ランオフエリアの速度が約125~127km/hから132~136km/hに上昇し、アクセルの数値が最大（100）の場合はマシンタイプに関係なく180km/h台まで上昇します。ただし、ランオフエリアで減速すると140km/hまでしか上昇しません。（X @Src_Higurin 基準）",
                     "「スピンダッシュキット」と組み合わせると、延長されたチャージダッシュの間この効果が持続するため、ランオフエリアでの速度をより長く維持できます。",
                     "「ジャストチャージダッシュ」が回転数(RPM)を上げ、その効果がドリフトブーストの間ずっと続くという仮説もあります。(仮説 · X @GHShuffle)",
+                    "「ジャストチャージダッシュ」の効果中は、パワータイプを含むすべてのマシンで、ドリフトせずに旋回する際の減速が適用されない現象も発見されました。上記のRPM仮説と関係があるかはまだ確認されていません。(X @YearsOfMidna)",
                     "「ジャスト着地」は、空中でエアトリックを成功させた後、地面に着地する直前に「アクセルキー/ボタン」を押して追加加速を得る方式です。ガジェット説明は「着地した瞬間」ですが、実際は着地の「直前」が正しいです。(X @kib314)",
                     "以下の映像は、ジャストダッシュに成功した瞬間を撮影したものです。"
                 ],
@@ -716,6 +718,7 @@
                     "「저스트 차지 대시」 효과 중에는 런오프 구역의 속도가 약 125~127km/h에서 132~136km/h로 상승하며, 액셀 수치가 최대(100)일 때는 머신 타입과 무관하게 180km/h대까지 상승합니다. 단, 런오프 구역에서 감속하면 140km/h까지만 상승합니다. (X · @Src_Higurin 기준)",
                     "「스핀 대시 키트」와 조합하면 늘어난 차지 대시 동안 이 효과가 유지되어, 런오프 구역에서의 속도를 더 오래 유지할 수 있습니다.",
                     "「저스트 차지 대시」가 회전수(RPM)를 올리고, 그 효과가 드리프트 부스트 동안 계속 유지된다는 가설도 있습니다. (가설 · X · @GHShuffle)",
+                    "「저스트 차지 대시」 효과 중에는 파워 타입을 포함한 모든 머신에서, 드리프트 없이 선회할 때 생기는 감속이 적용되지 않는 현상도 발견되었습니다. 위의 RPM 가설과 관련이 있는지는 아직 확인되지 않았습니다. (X · @YearsOfMidna)",
                     "「저스트 착지」는 공중에서 에어 트릭을 성공한 후, 바닥에 착지하기 바로 전에 '액셀 키/버튼'을 눌러서 추가 가속을 얻는 방식입니다. 가젯 설명은 '착지하는 순간'이지만, 실제로는 착지 직전에 눌러야 합니다. (X · @kib314)",
                     "아래 영상은 저스트 대시에 성공하였을 때 나오는 순간을 촬영한 것입니다."
                 ]
@@ -730,6 +733,7 @@
             "twitter": [
                 "https://x.com/GHShuffle/status/2121208787256123865",
                 "https://x.com/Src_Higurin/status/2124349866604421139",
+                "https://x.com/YearsOfMidna/status/2127341438484595005",
                 "https://x.com/kib314/status/2070153608675656136"
             ]
         },
