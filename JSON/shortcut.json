@@ -16,7 +16,9 @@
                 "In addition to run-off areas, there are various other shortcuts, such as 'sections blocked by obstacles', 'sections with Dash Rings', and 'Shortcut Rings'.",
                 "The shortcuts listed on this site focus on those that are useful in 'Time Trial' or 'World Match'. Due to the large number of other run-off shortcuts, only a selection of them is included.",
                 "The in-game 'Time Trial' guidelines clearly show the entry paths for certain shortcuts, so it is highly recommended to practice in 'Time Trial' mode as much as possible.",
-                "All the videos are recorded by the site creator himself. Also, the speed standard is 'Sonic Speed'."
+                "All the videos are recorded by the site creator himself. Also, the speed standard is 'Sonic Speed'.",
+                "The reference video is 'Year1総まとめショートカット集' by あねしょ (@04nesyo on X). It covers the shortcuts of every course released in Year 1 (including the DLC 'Lion Turtle Island' and the CrossWorld courses) with a chapter for each course, and rates each one by difficulty and impact with stars.",
+                "None of the material on this site was taken from this video, but it is worth watching alongside, so it is introduced here as a special mention."
             ],
             "jp": [
                 "ショートカットの基本は、「アウト・イン・アウトのテクニック」と「コースの熟知」、そして「ランオフエリアの通過」です。",
@@ -28,7 +30,9 @@
                 "ランオフエリア以外にも、「障害物で塞がれている区間」、「ダッシュリングがある区間」、「ショートカットリング」など、様々な近道（ショートカット）が存在します。",
                 "本サイトに記載されているショートカットは、「タイムトライアル」や「ワールドマッチ」で有用なものを扱っています。その他のランオフショートカットは数が多いため、一部のみを記載しています。",
                 "ゲーム内の「タイムトライアル」のガイドラインで、一部のショートカットへ進入するルートが詳細に表示されているため、できるだけ「タイムトライアル」を通じて練習することをお勧めします。",
-                "撮影はすべてサイト製作者本人が直接撮影した資料です。また、速度の基準は「ソニックスピード」です。"
+                "撮影はすべてサイト製作者本人が直接撮影した資料です。また、速度の基準は「ソニックスピード」です。",
+                "参考動画は、あねしょさん（X @04nesyo）の「Year1総まとめショートカット集」です。Year1で遊べるすべてのコース（DLC「ライオンタートル島」やクロスワールドのコースまで）のショートカットをコースごとのチャプターにまとめ、難易度と効果を星で示しています。",
+                "本サイトの撮影資料や説明にこの動画の素材は使用していませんが、あわせて見ると役立つため特別に紹介しています。"
             ],
             "kr": [
                 "숏컷의 기본은 '아웃 - 인 - 아웃 기법'과 '코스의 숙지'와 '런오프 구역의 통과' 입니다.",
@@ -40,7 +44,9 @@
                 "런 오프 구간 외에도 '장애물이 막고 있는 구간', ' 대시 링이 있는 구간', '숏컷 링' 등 다양한 지름길이 있습니다.",
                 "사이트에 기재되는 숏컷은 '타임 트라이얼'이나 '월드 매치'에서 유용하게 사용할 수 있는 숏컷을 다룹니다. 다른 런오프 숏컷들은 내용이 많아 일부만 기재합니다.",
                 "게임 내에서 '타임 트라이얼' 가이드라인으로 일부 숏컷들을 진입하는 경로를 자세하게 표현하고 있으므로, 최대한 '타임 트라이얼'을 통해 연습하는 것을 추천합니다.",
-                "촬영은 모두 사이트 제작자 본인이 직접 촬영한 자료입니다. 또한 속도 기준은 '소닉 스피드'입니다." 
+                "촬영은 모두 사이트 제작자 본인이 직접 촬영한 자료입니다. 또한 속도 기준은 '소닉 스피드'입니다.",
+                "참고 영상은 あねしょ(X · @04nesyo)님의 'Year1総まとめショートカット集' 영상입니다. Year 1에 나온 모든 코스(DLC 'Lion Turtle Island'와 크로스월드 코스까지)의 숏컷을 코스별 챕터로 정리하고, 난이도와 효과를 별점으로 표시해 두었습니다.",
+                "사이트의 촬영 자료와 설명에는 이 영상의 소스를 쓰지 않았지만, 함께 보면 도움이 되어 특별히 소개합니다." 
             ]
         },
         "sample":[
@@ -48,6 +54,9 @@
             "shortcut_basic_ring.mp4",
             "runoff_cyclone_1.mp4",
             "runoff_cyclone_2.mp4"
+        ],
+        "youtube":[
+            "https://youtu.be/4bshicPVLyE?si=BnMvXo_LlJ0YbwYr"
         ]
     },
     "main_shortcut":{
