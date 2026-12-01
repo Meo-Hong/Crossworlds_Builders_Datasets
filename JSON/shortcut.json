@@ -12,6 +12,7 @@
                 "The 'Out-In-Out technique' is the easiest way to maintain your racing line while minimizing corner deceleration, making it the most important technique in racing. Since it applies to almost all racing games, mastering it will be incredibly helpful.",
                 "The game is designed to naturally encourage the 'Out-In-Out technique' by placing rings on the inside line of the corners, alongside the center course line, so players can easily recognize the path.",
                 "Normally, your speed drops significantly in run-off areas, taking a long time to pass through. However, if you are 'collecting rings' or in a 'boost state', you can pass through without losing speed.",
+                "With the 'Boundless Charge' gadget added in v2.0.0, you don't lose speed in run-off areas while a Lv4 Charge Boost is active. This lets you cut straight across long stretches of run-off, so it's worth checking how the run-off areas are laid out on each map.",
                 "In addition to run-off areas, there are various other shortcuts, such as 'sections blocked by obstacles', 'sections with Dash Rings', and 'Shortcut Rings'.",
                 "The shortcuts listed on this site focus on those that are useful in 'Time Trial' or 'World Match'. Due to the large number of other run-off shortcuts, only a selection of them is included.",
                 "The in-game 'Time Trial' guidelines clearly show the entry paths for certain shortcuts, so it is highly recommended to practice in 'Time Trial' mode as much as possible.",
@@ -23,6 +24,7 @@
                 "「アウト・イン・アウト」は、コーナーでの減速を最小限に抑つつラインを維持するための最も簡単な方法であり、レースにおいて最も重要な運転テクニックです。ほぼすべてのレースゲームで通用するテクニックなので、これをしっかり熟知しておくと非常に役立ちます。",
                 "ゲーム内では、コースの中央ラインとともに、コーナーの内側のラインにリングが配置されており、これを意識することで自然と「アウト・イン・アウトのテクニック」を使えるように設計されています。",
                 "ランオフエリアは通常、速度が大幅に落ちて通過に時間がかかりますが、「リングを獲得している状態」や「ブースト状態」であれば、減速せずに通過できます。",
+                "v2.0.0で追加されたガジェット「サイクロンチャージダッシュ」を装着すると、Lv4チャージダッシュの発動中はランオフエリアでも速度が落ちません。長く続くランオフエリアならそのまま横切って通過できるので、マップごとにランオフエリアがどう配置されているかを事前に確認しておきましょう。",
                 "ランオフエリア以外にも、「障害物で塞がれている区間」、「ダッシュリングがある区間」、「ショートカットリング」など、様々な近道（ショートカット）が存在します。",
                 "本サイトに記載されているショートカットは、「タイムトライアル」や「ワールドマッチ」で有用なものを扱っています。その他のランオフショートカットは数が多いため、一部のみを記載しています。",
                 "ゲーム内の「タイムトライアル」のガイドラインで、一部のショートカットへ進入するルートが詳細に表示されているため、できるだけ「タイムトライアル」を通じて練習することをお勧めします。",
@@ -34,6 +36,7 @@
                 "'아웃 - 인 - 아웃 기법'은 코너 감속을 최소화하면서 라인을 유지하는 가장 쉬운 방법이므로, 레이싱에서 가장 중요한 운전 기법입니다. 거의 모든 레이싱 게임에서 통용되는 기법이므로, 이를 잘 숙지하시면 매우 큰 도움이 됩니다.",
                 "게임 내에서는 코스 라인 중앙과 함께 코너 안쪽 라인에 링을 배치하여 이를 인지하고 자연스럽게 '아웃 - 인 - 아웃 기법'을 사용하도록 설계되어있습니다.",
                 "런 오프 구역은 일반적으로는 속도가 크게 떨어져 통과하는데에 시간이 오래걸리지만 '링을 획득 중인 상태'이거나 '부스트 상태'라면 속도 감속 없이 통과할 수 있습니다.",
+                "v2.0.0에서 추가된 가젯 「사이클론 차지 대시」를 착용하면, Lv4 차지 대시가 발동하는 동안에는 런 오프 구역에서도 속도가 떨어지지 않습니다. 런 오프 구역이 길게 이어진 곳은 그대로 가로질러 지나갈 수 있으므로, 맵마다 런 오프 구역이 어떻게 배치되어 있는지 미리 확인해 두세요.",
                 "런 오프 구간 외에도 '장애물이 막고 있는 구간', ' 대시 링이 있는 구간', '숏컷 링' 등 다양한 지름길이 있습니다.",
                 "사이트에 기재되는 숏컷은 '타임 트라이얼'이나 '월드 매치'에서 유용하게 사용할 수 있는 숏컷을 다룹니다. 다른 런오프 숏컷들은 내용이 많아 일부만 기재합니다.",
                 "게임 내에서 '타임 트라이얼' 가이드라인으로 일부 숏컷들을 진입하는 경로를 자세하게 표현하고 있으므로, 최대한 '타임 트라이얼'을 통해 연습하는 것을 추천합니다.",
@@ -42,7 +45,9 @@
         },
         "sample":[
             "shortcut_basic_boost.mp4",
-            "shortcut_basic_ring.mp4"
+            "shortcut_basic_ring.mp4",
+            "runoff_cyclone_1.mp4",
+            "runoff_cyclone_2.mp4"
         ]
     },
     "main_shortcut":{
@@ -3652,8 +3657,141 @@
                 "kr" : "Lion Turtle Island"
             },
             "shortcuts":{
+                "shortcut_002":{
+                    "title":{
+                        "en" : "Run-off Shortcut / Fire Path Ramps (Two Options)",
+                        "jp" : "ランオフショートカット / 火の道のスロープ（2択）",
+                        "kr" : "런오프 숏컷 / 불의 길 경사로 (2갈래)"
+                    },
+                    "description":{
+                        "en" : [
+                            "This run-off shortcut is on the 'Fire Path' you reach by taking the right route ('Earth Path' → 'Fire Path') at the second fork, in the stone ruins section.",
+                            "This section has two shortcuts that are open from the very first lap. Once you take one, you can no longer take the other, so decide which one to use before you get there.",
+                            "The first one (left video) leaves the stone road early, cuts widely across the grass on the inside (run-off area), and goes over the narrow ramp beside the red wall.",
+                            "The second one (right video) follows the stone road a little longer, cuts briefly across the grass on the inside of the corner, and goes over a narrow ramp with a 'Flame Ring' at the top. Passing through the center of the 'Flame Ring' also gives you the 'Dash Gate' effect.",
+                            "Both shortcuts pass through run-off areas, so you need to be in the 'Ignore run-off' state, such as from a boost. The ramps are narrow, so line up your entry angle in advance."
+                        ],
+                        "jp" : [
+                            "石造りの遺跡区間にある2つ目の分岐で右ルート（「土の道」→「火の道」）を選んだときの、「火の道」区間にあるランオフショートカットです。",
+                            "この区間には、1周目から通れるショートカットが2つあります。どちらか一方を選ぶともう一方には行けないため、進入する前にあらかじめ決めておく必要があります。",
+                            "1つ目（左の映像）は、石畳の道から早めに外れて内側の芝生（ランオフ区間）を大きく横切り、赤い壁の横にある細いスロープを越えるショートカットです。",
+                            "2つ目（右の映像）は、石畳の道をもう少し進んでからコーナー内側の芝生を短く横切り、頂上に「炎のリング」がある細いスロープを越えるショートカットです。「炎のリング」の中央を通れば「ダッシュゲート」の効果も受けられます。",
+                            "どちらのショートカットもランオフ区間を通るため、ブーストなどで「ランオフ無視」判定の状態になっている必要があります。スロープの幅が狭いので、あらかじめ進入角度を合わせておきましょう。"
+                        ],
+                        "kr" : [
+                            "석조 유적 구간의 두 번째 갈림길에서 오른쪽 루트('땅의 길' → '불의 길')를 골랐을 때, '불의 길' 구간에 있는 런오프 숏컷입니다.",
+                            "이 구간에는 1랩부터 갈 수 있는 지름길이 두 갈래 있습니다. 하나를 고르면 다른 하나는 갈 수 없으므로, 진입하기 전에 어느 쪽으로 갈지 미리 정해 두어야 합니다.",
+                            "첫 번째(왼쪽 영상)는 돌길에서 일찍 벗어나 안쪽 잔디(런오프 구간)를 크게 가로지른 뒤, 붉은 벽 옆의 좁은 경사로를 타고 넘어가는 지름길입니다.",
+                            "두 번째(오른쪽 영상)는 돌길을 조금 더 따라가다 코너 안쪽 잔디를 짧게 가로지른 뒤, 꼭대기에 '불꽃 링'이 있는 좁은 경사로를 타고 넘어가는 지름길입니다. '불꽃 링'의 중앙을 지나면 '대시 게이트' 효과도 받을 수 있습니다.",
+                            "두 지름길 모두 런오프 구간을 지나기 때문에 부스트 등으로 '런오프 무시' 판정 상태가 되어 있어야 합니다. 경사로 폭이 좁으므로 진입 각도를 미리 맞춰 두는 것이 좋습니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc006_shortcut_002_1.mp4",
+                        "map_dlc006_shortcut_002_2.mp4"
+                    ]
+                },
+                "shortcut_003":{
+                    "title":{
+                        "en" : "Run-off Shortcut Before the Finish Line",
+                        "jp" : "ゴール前のランオフショートカット",
+                        "kr" : "결승선 앞 런오프 숏컷"
+                    },
+                    "description":{
+                        "en" : [
+                            "This run-off shortcut is in the last beach section, after you come back from the stone ruins and head for the finish line.",
+                            "Cut across the grass on the inside of the left-hand corner, then keep going straight over the patterned shallow water (run-off area) by the shore to head right into the finish line.",
+                            "Both parts are run-off areas, so you need a boost to get through without losing speed.",
+                            "Since this is the very last section of the course, it is especially useful for a comeback on the Final Lap."
+                        ],
+                        "jp" : [
+                            "石造りの遺跡区間から戻り、ゴールへ向かうコース最後の海岸区間にあるランオフショートカットです。",
+                            "左コーナーの内側の芝生を横切り、そのまま海岸沿いの模様が描かれた浅瀬（ランオフ区間）をまっすぐ進むと、ゴールへ一直線に入れます。",
+                            "どちらもランオフ区間なので、速度を落とさずに抜けるにはブーストが必要です。",
+                            "コースの最後の区間なので、ファイナルラップで逆転を狙うときに特に役立ちます。"
+                        ],
+                        "kr" : [
+                            "석조 유적 구간에서 돌아와 결승선으로 향하는 코스 마지막 해안 구간의 런오프 숏컷입니다.",
+                            "왼쪽으로 꺾이는 코너 안쪽의 잔디를 가로지르고, 이어서 바닷가의 무늬가 깔린 얕은 물(런오프 구간)을 곧게 달리면 결승선으로 바로 들어갈 수 있습니다.",
+                            "두 곳 모두 런오프 구간이기 때문에 속도를 잃지 않고 지나가려면 부스트가 필요합니다.",
+                            "코스의 마지막 구간이므로 파이널 랩에서 역전을 노릴 때 특히 유용합니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc006_shortcut_003.mp4"
+                    ]
+                }
             },
             "tips":{
+                "tip_001":{
+                    "title":{
+                        "en" : "Collecting Rings on the 'Earth Path' Grass",
+                        "jp" : "「土の道」の芝生区間でリングを集める",
+                        "kr" : "'땅의 길' 잔디 구간에서 링 모으기"
+                    },
+                    "description":{
+                        "en" : [
+                            "If you take the right 'Earth Path' at the first fork, a wide stretch of grass (run-off area) runs alongside the road.",
+                            "With the 'Runoff Bounty' gadget equipped, enter this grass while in the 'Ignore run-off' state, such as from a boost, and you keep getting rings. Since collecting rings keeps the 'Ignore run-off' state going, you can drive across the grass to the end without slowing down.",
+                            "As in the example video, you can fill your rings from 5 to 100 in one go early in Lap 1."
+                        ],
+                        "jp" : [
+                            "1つ目の分岐で右の「土の道」へ進むと、道路の脇に広い芝生（ランオフ区間）が長く続いています。",
+                            "ガジェット「ランオフボーナス」を装着し、ブーストなどで「ランオフ無視」判定の状態のままこの芝生に入ると、リングが入り続けます。リングを獲得している間は「ランオフ無視」判定が続くため、芝生を最後まで減速せずに走り抜けられます。",
+                            "例の映像のように、1周目の序盤でリングを5個から100個まで一気に集めることができます。"
+                        ],
+                        "kr" : [
+                            "첫 번째 갈림길에서 오른쪽 '땅의 길'로 가면, 도로 옆으로 넓은 잔디(런오프 구간)가 길게 이어져 있습니다.",
+                            "가젯 '런 오프 보너스'를 착용하고 부스트 등으로 '런오프 무시' 판정 상태가 된 채 이 잔디에 들어가면 링이 계속 들어옵니다. 링을 얻는 동안에는 '런오프 무시' 판정이 이어지기 때문에 잔디를 끝까지 감속 없이 달릴 수 있습니다.",
+                            "예시 영상처럼 1랩 초반에 링을 5개에서 100개까지 한 번에 채울 수 있습니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc006_tips_001.mp4"
+                    ]
+                },
+                "tip_002":{
+                    "title":{
+                        "en" : "Elemental Torii Forks and Route Combinations",
+                        "jp" : "エレメント鳥居の分岐とルートの組み合わせ",
+                        "kr" : "원소 토리이 갈림길과 루트 조합"
+                    },
+                    "description":{
+                        "en" : [
+                            "'Lion Turtle Island' has two 'Elemental Torii' forks per lap. The first is in the beach section right after the start, and the second is in the stone ruins section you reach through the tunnel.",
+                            "At both forks, the left torii changes the course to the 'Water Path' → 'Air Path', and the right torii changes it to the 'Earth Path' → 'Fire Path'.",
+                            "The 'Water Path' is a water course where you ride the waves, and the 'Air Path' is an aerial flight course where you ride the air currents. On the 'Earth Path' you can use the raised terrain as jump ramps for 'Air Tricks', and the 'Fire Path' places 'Flame Rings' that act as 'Dash Gates'.",
+                            "On the 'Air Path', driving inside the swirling vortex in the middle raises your speed. It is good to know.",
+                            "The two forks are independent, so you can mix them, for example left on the beach and right in the stone ruins.",
+                            "You can collect rings on the 'Earth Path' grass, and the 'Fire Path' in the stone ruins has a run-off shortcut, so keep these in mind when choosing your route.",
+                            "The example videos show (1. beach left route, 2. beach right route, 3. stone ruins left route, 4. stone ruins right route)."
+                        ],
+                        "jp" : [
+                            "「ライオンタートル島」では、1周に「エレメント鳥居」の分岐が2回あります。1つ目はスタート直後の海岸区間、2つ目はトンネルを抜けた先の石造りの遺跡区間です。",
+                            "どちらの分岐でも、左の鳥居に入ると「水の道」→「風の道」、右の鳥居に入ると「土の道」→「火の道」の順にコースが変わります。",
+                            "「水の道」は波に乗って走る水上コース、「風の道」は気流に乗って飛ぶ空中飛行コースです。「土の道」は隆起した地形をジャンプ台にして「エアトリック」ができ、「火の道」には「ダッシュゲート」の役割を果たす「炎のリング」が配置されます。",
+                            "「風の道」では、中央で渦を巻いている気流の中を走ると速度が上がるギミックがあります。知っておくと役立つ要素です。",
+                            "2つの分岐の選択はそれぞれ独立しているので、海岸では左、石造りの遺跡では右のように組み合わせて選ぶこともできます。",
+                            "「土の道」の芝生区間ではリングを集めることができ、石造りの遺跡の「火の道」にはランオフショートカットがあるので、ルートを選ぶときの参考にしてください。",
+                            "例の映像は（1. 海岸の左ルート、2. 海岸の右ルート、3. 石造りの遺跡の左ルート、4. 石造りの遺跡の右ルート）を示しています。"
+                        ],
+                        "kr" : [
+                            "'사자거북 섬'에는 한 랩에 '원소 토리이' 갈림길이 두 번 나옵니다. 첫 번째는 출발 직후의 해안 구간, 두 번째는 터널을 지나 이어지는 석조 유적 구간입니다.",
+                            "두 갈림길 모두 왼쪽 토리이로 들어가면 '물의 길' → '바람의 길', 오른쪽 토리이로 들어가면 '땅의 길' → '불의 길' 순서로 코스가 바뀝니다.",
+                            "'물의 길'은 물결을 타고 달리는 수상 코스이고, '바람의 길'은 기류를 타고 날아가는 공중 비행 코스입니다. '땅의 길'은 솟아오른 지형을 점프대 삼아 '에어 트릭'을 할 수 있고, '불의 길'에는 '대시 게이트' 역할을 하는 '불꽃 링'이 배치됩니다.",
+                            "'바람의 길'에서는 가운데에 회오리치는 기류 영역 안으로 달리면 속도가 올라가는 기믹이 있습니다. 알아 두면 좋은 요소입니다.",
+                            "두 갈림길의 선택은 서로 따로 정해지기 때문에, 해안에서는 왼쪽, 석조 유적에서는 오른쪽처럼 섞어서 고를 수도 있습니다.",
+                            "'땅의 길' 잔디 구간에서는 링을 모을 수 있고, 석조 유적의 '불의 길'에는 런오프 숏컷이 있으니 루트를 고를 때 함께 참고하기 바랍니다.",
+                            "예시 영상은 (1. 해안 왼쪽 루트, 2. 해안 오른쪽 루트, 3. 석조 유적 왼쪽 루트, 4. 석조 유적 오른쪽 루트)를 보여줍니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc006_tips_002_1.mp4",
+                        "map_dlc006_tips_002_2.mp4",
+                        "map_dlc006_tips_002_3.mp4",
+                        "map_dlc006_tips_002_4.mp4"
+                    ]
+                }
             }
         }
     },
