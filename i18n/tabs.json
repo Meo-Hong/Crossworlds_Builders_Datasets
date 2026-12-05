@@ -639,6 +639,16 @@
       "jp": "世界大会",
       "kr": "월챔"
     },
+    "gadgetRecommendedFilterDuel": {
+      "en": "Duel",
+      "jp": "デュエル",
+      "kr": "듀얼 모드"
+    },
+    "gadgetRecommendedDuelEmpty": {
+      "en": "No builds for Duel are listed yet.",
+      "jp": "デュエル向けのビルドがまだありません。",
+      "kr": "듀얼 모드에 등록된 빌드가 아직 없습니다."
+    },
     "gadgetRecommendedLcEmpty": {
       "en": "No builds with Legend Competition data are listed yet.",
       "jp": "レジェンドコンペ採用のビルドがまだありません。",
