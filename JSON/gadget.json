@@ -6090,9 +6090,9 @@
                 "kr": "Summon Speed Item(미확정)"
             },
             "description": {
-                "en": "Press 「Gadget Button」 to spend 50 Rings and roll for a speed item. (Unknown)",
-                "jp": "「ガジェットボタン」を押してリング50個を消費し、加速アイテムを1個獲得します。(未確認)",
-                "kr": "「가젯 버튼」을 눌러 링 50개를 소비하고 가속 아이템을 1개 획득합니다. (미확정)"
+                "en": "Press 「Gadget Button」 to spend 70 Rings and roll for a speed item. (Unknown)",
+                "jp": "「ガジェットボタン」を押してリング70個を消費し、加速アイテムを1個獲得します。(未確認)",
+                "kr": "「가젯 버튼」을 눌러 링 70개를 소비하고 가속 아이템을 1개 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 2,
@@ -6109,9 +6109,9 @@
                 ]
             },
             "effect": {
-                "en": "Spend 50 Rings and roll for a speed item (Unknown)",
-                "jp": "リング50個を消費し, スピードアイテムを1個獲得(未確認)",
-                "kr": "링 50개를 소비하고 가속 아이템 1개 획득(미확정)"
+                "en": "Spend 70 Rings and roll for a speed item (Unknown)",
+                "jp": "リング70個を消費し, スピードアイテムを1個獲得(未確認)",
+                "kr": "링 70개를 소비하고 가속 아이템 1개 획득(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -6158,9 +6158,9 @@
                 "kr": "Summon Defense Item(미확정)"
             },
             "description": {
-                "en": "Press 「Gadget Button」 to spend 50 Rings and roll for a defense item. (Unknown)",
-                "jp": "「ガジェットボタン」を押してリング50個を消費し、防御アイテムを1個獲得します。(未確認)",
-                "kr": "「가젯 버튼」을 눌러 링 50개를 소비하고 방어 아이템을 1개 획득합니다. (미확정)"
+                "en": "Press 「Gadget Button」 to spend 70 Rings and roll for a defense item. (Unknown)",
+                "jp": "「ガジェットボタン」を押してリング70個を消費し、防御アイテムを1個獲得します。(未確認)",
+                "kr": "「가젯 버튼」을 눌러 링 70개를 소비하고 방어 아이템을 1개 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 2,
@@ -6177,9 +6177,9 @@
                 ]
             },
             "effect": {
-                "en": "Spend 50 Rings and roll for a defense item (Unknown)",
-                "jp": "リング50個を消費し, 防御アイテムを1個獲得(未確認)",
-                "kr": "링 50개를 소비하고 방어 아이템 1개 획득(미확정)"
+                "en": "Spend 70 Rings and roll for a defense item (Unknown)",
+                "jp": "リング70個を消費し, 防御アイテムを1個獲得(未確認)",
+                "kr": "링 70개를 소비하고 방어 아이템 1개 획득(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -6226,9 +6226,9 @@
                 "kr": "Souvenir Collector(미확정)"
             },
             "description": {
-                "en": "Get an item at the start of Lap 2 and Lap 3. (Unknown)",
-                "jp": "LAP2、LAP3開始時にアイテムを1個獲得します。(未確認)",
-                "kr": "LAP2, LAP3 시작 시 아이템을 1개 획득합니다. (미확정)"
+                "en": "Get two items when passing through a Travel Ring. (Unknown)",
+                "jp": "トラベルリングを通過するとアイテムを2個獲得します。(未確認)",
+                "kr": "트래블 링을 통과하면 아이템을 2개 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 1,
@@ -6245,9 +6245,9 @@
                 ]
             },
             "effect": {
-                "en": "Get an item at the start of Lap 2 and Lap 3 (Unknown)",
-                "jp": "LAP2、LAP3開始時にアイテム1個獲得(未確認)",
-                "kr": "LAP2, LAP3 시작 시 아이템 1개 획득(미확정)"
+                "en": "Get 2 items when passing through a Travel Ring (Unknown)",
+                "jp": "トラベルリング通過時にアイテム2個獲得(未確認)",
+                "kr": "트래블 링 통과 시 아이템 2개 획득(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -6260,9 +6260,9 @@
                 "kr": "Super Slipstream Bounty(미확정)"
             },
             "description": {
-                "en": "Get 2 Rings every 0.5s when performing a slipstream. (Unknown)",
-                "jp": "スリップストリーム発動中、約0.5秒毎にリングを2枚ずつ獲得し続ける。(未確認)",
-                "kr": "슬립스트림이 발생하면 0.5초마다 링 2개를 획득합니다. (미확정)"
+                "en": "Get 2 Rings every 0.6s when performing a slipstream. (Unknown)",
+                "jp": "スリップストリーム発動中、約0.6秒毎にリングを2枚ずつ獲得し続ける。(未確認)",
+                "kr": "슬립스트림이 발생하면 0.6초마다 링 2개를 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6279,9 +6279,9 @@
                 ]
             },
             "effect": {
-                "en": "Get 2 Rings every 0.5s when performing a slipstream (Unknown)",
-                "jp": "スリップストリーム発動中、0.5秒ごとにリング2個獲得(未確認)",
-                "kr": "슬립스트림 발생 시, 0.5초마다 링 2개 획득(미확정)"
+                "en": "Get 2 Rings every 0.6s when performing a slipstream (Unknown)",
+                "jp": "スリップストリーム発動中、0.6秒ごとにリング2個獲得(未確認)",
+                "kr": "슬립스트림 발생 시, 0.6초마다 링 2개 획득(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -6294,9 +6294,9 @@
                 "kr": "Ultimate Charge Inferno(미확정)"
             },
             "description": {
-                "en": "Adds a 4th level to Drift Charge. Lv4 Drift Charge hurts other players.(Unknown)",
-                "jp": "Lv4ドリフトを追加します。Lv4ドリフトチャージは他のレーサーにダメージを与えます。(未確認)",
-                "kr": "4단계 드리프트를 추가합니다. 4단계 대시 시, 다른 레이서에게 피해를 입힙니다. (미확정)"
+                "en": "Adds a 4th level to Drift Charge. Colliding with other racers during a Lv4 Drift Boost damages them for -20 Rings. (Unknown)",
+                "jp": "Lv4ドリフトを追加します。Lv4ドリフトダッシュ中に他のレーサーとぶつかると、相手にリング-20のダメージを与えます。(未確認)",
+                "kr": "4단계 드리프트를 추가합니다. 4단계 대시 중 다른 레이서와 충돌하면 상대에게 링 -20개의 피해를 줍니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 1,
@@ -6313,9 +6313,9 @@
                 ]
             },
             "effect": {
-                "en": "Adds a 4th level to Drift Charge. Lv4 Drift Charge hurts other players. (Unknown)",
-                "jp": "Lv4ドリフトを追加。Lv4ダッシュは他のレーサーにダメージを与えます。(未確認)",
-                "kr": "4단계 드리프트 추가. 4단계 대시 시, 다른 레이서에게 피해를 입힙니다. (미확정)"
+                "en": "Adds a 4th level to Drift Charge. Lv4 Drift Boost collisions deal -20 Rings (Unknown)",
+                "jp": "Lv4ドリフトを追加。Lv4ダッシュ中の衝突で相手にリング-20(未確認)",
+                "kr": "4단계 드리프트 추가. 4단계 대시 중 충돌 시 상대 링 -20(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -6362,9 +6362,9 @@
                 "kr": "Ring Gain Kit(미확정)"
             },
             "description": {
-                "en": "A kit that includes 「Starting Boost Bounty」, 「Crash Pads」, and +5 Speed. (Unknown)",
-                "jp": "「スタートダッシュボーナス」, 「リングガード」, スピード+5を内包するキット。(未確認)",
-                "kr": "「스타트 대시 보너스」, 「링 가드」, 스피드 +5를 포함하는 키트입니다. (미확정)"
+                "en": "A kit that includes 「Air Trick Bounty」, 「Mini Ring Thief」, 「Dash Panel Mini Bounty」, and 「Travel Ring Bounty」. (Unknown)",
+                "jp": "「エアトリックボーナス」, 「リングスティールミニ」, 「ダッシュパネルボーナスミニ」, 「トラベルリングボーナス」を内包するキット。(未確認)",
+                "kr": "「에어 트릭 보너스」, 「링 스틸 미니」, 「대시 패널 보너스 미니」, 「트래블 링 보너스」를 포함하는 키트입니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6381,32 +6381,30 @@
                 ]
             },
             "effect": {
-                "en": "「Starting Boost Bounty」 + 「Crash Pads」 + 「+5 Speed」(Unknown)",
-                "jp": "「スタートダッシュボーナス」 + 「リングガード」 + 「スピード+5」(未確認)",
-                "kr": "「스타트 대시 보너스」 + 「링 가드」 + 「스피드 +5」(미확정)"
+                "en": "「Air Trick Bounty」 + 「Mini Ring Thief」 + 「Dash Panel Mini Bounty」 + 「Travel Ring Bounty」 (Unknown)",
+                "jp": "「エアトリックボーナス」 + 「リングスティールミニ」 + 「ダッシュパネルボーナスミニ」 + 「トラベルリングボーナス」(未確認)",
+                "kr": "「에어 트릭 보너스」 + 「링 스틸 미니」 + 「대시 패널 보너스 미니」 + 「트래블 링 보너스」(미확정)"
             },
             "patch": {},
-            "stat_table": {
-                "not": {
-                    "speed": 5,
-                    "acceleration": 0,
-                    "handling": 0,
-                    "power": 0,
-                    "boost": 0
-                }
-            },
+            "stat_table": null,
             "kit_include": {
                 "en": [
-                    "Starting Boost Bounty",
-                    "Crash Pads"
+                    "Air Trick Bounty",
+                    "Mini Ring Thief",
+                    "Dash Panel Mini Bounty",
+                    "Travel Ring Bounty"
                 ],
                 "jp": [
-                    "スタートダッシュボーナス",
-                    "リングガード"
+                    "エアトリックボーナス",
+                    "リングスティールミニ",
+                    "ダッシュパネルボーナスミニ",
+                    "トラベルリングボーナス"
                 ],
                 "kr": [
-                    "스타트 대시 보너스",
-                    "링 가드"
+                    "에어 트릭 보너스",
+                    "링 스틸 미니",
+                    "대시 패널 보너스 미니",
+                    "트래블 링 보너스"
                 ]
             }
         },
@@ -6418,9 +6416,9 @@
                 "kr": "Air Trick Kit(미확정)"
             },
             "description": {
-                "en": "A kit that includes 「 Air Trick Mastery 」 and +5 Boost. (Unknown)",
-                "jp": "「超高速エアトリック」, ダッシュ+5を内包するキット。(未確認)",
-                "kr": "「초고속 에어 트릭」, 대시 +5를 포함하는 키트입니다. (미확정)"
+                "en": "A kit that includes 「Air Trick Expert」. Boost Machines get +20 Boost. (Unknown)",
+                "jp": "「超高速エアトリック」を内包するキット。ダッシュタイプのマシンはダッシュ+20。(未確認)",
+                "kr": "「초고속 에어 트릭」을 포함하는 키트입니다. 대시 머신일 경우 대시 +20. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6437,23 +6435,23 @@
                 ]
             },
             "effect": {
-                "en": "「Air Trick Mastery」 + 「+5 Boost」(Unknown)",
-                "jp": "「超高速エアトリック」 + 「ダッシュ+5」(未確認)",
-                "kr": "「초고속 에어 트릭」 + 「대시 +5」(미확정)"
+                "en": "「Air Trick Expert」 + 「Boost Machine +20 Boost」 (Unknown)",
+                "jp": "「超高速エアトリック」 + 「ダッシュタイプのマシンはダッシュ+20」(未確認)",
+                "kr": "「초고속 에어 트릭」 + 「대시 머신일 경우 대시 +20」(미확정)"
             },
             "patch": {},
             "stat_table": {
-                "not": {
+                "equal": {
                     "speed": 0,
                     "acceleration": 0,
                     "handling": 0,
                     "power": 0,
-                    "boost": 5
+                    "boost": 20
                 }
             },
             "kit_include": {
                 "en": [
-                    "Air Trick Mastery"
+                    "Air Trick Expert"
                 ],
                 "jp": [
                     "超高速エアトリック"
@@ -6471,9 +6469,9 @@
                 "kr": "Runaway Victory Kit(미확정)"
             },
             "description": {
-                "en": "A kit that includes 「Boost Starter」, 「Ring Gain Boost」, and 「Lv3 Quick Charge」. (Unknown)",
-                "jp": "「ブーストスターター」, 「リングゲットダッシュ」, 「Lv3ファストチャージ」を内包するキット。(未確認)",
-                "kr": "「부스트 스타터」, 「링 획득 대시」, 「Lv3 패스트 차지」를 포함하는 키트입니다. (미확정)"
+                "en": "A kit that includes 「Super Quick Starter」 and 「Invincible Start」. (Unknown)",
+                "jp": "「スーパースターター」, 「無敵スタート」を内包するキット。(未確認)",
+                "kr": "「슈퍼 스타터」, 「무적 스타트」를 포함하는 키트입니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6490,27 +6488,24 @@
                 ]
             },
             "effect": {
-                "en": "「Boost Starter」 + 「Ring Gain Boost」 + 「Lv3 Quick Charge」(Unknown)",
-                "jp": "「ブーストスターター」 + 「リングゲットダッシュ」 + 「Lv3ファストチャージ」(未確認)",
-                "kr": "「부스트 스타터」 + 「링 획득 대시」 + 「Lv3 패스트 차지」(미확정)"
+                "en": "「Super Quick Starter」 + 「Invincible Start」 (Unknown)",
+                "jp": "「スーパースターター」 + 「無敵スタート」(未確認)",
+                "kr": "「슈퍼 스타터」 + 「무적 스타트」(미확정)"
             },
             "patch": {},
             "stat_table": null,
             "kit_include": {
                 "en": [
-                    "Boost Starter",
-                    "Ring Gain Boost",
-                    "Lv3 Quick Charge"
+                    "Super Quick Starter",
+                    "Invincible Start"
                 ],
                 "jp": [
-                    "ブーストスターター",
-                    "リングゲットダッシュ",
-                    "Lv3ファストチャージ"
+                    "スーパースターター",
+                    "無敵スタート"
                 ],
                 "kr": [
-                    "부스트 스타터",
-                    "링 획득 대시",
-                    "Lv3 패스트 차지"
+                    "슈퍼 스타터",
+                    "무적 스타트"
                 ]
             }
         },
@@ -6522,9 +6517,9 @@
                 "kr": "Runaway Victory Kit 2(미확정)"
             },
             "description": {
-                "en": "A kit that includes 「Invincible Start」 and 「Ring Range UP」. (Unknown)",
-                "jp": "「無敵スタート」, 「リング獲得範囲アップ」を内包するキット。(未確認)",
-                "kr": "「무적 스타트」, 「링 획득 범위 UP」를 포함하는 키트입니다. (미확정)"
+                "en": "A kit with no effect data. (Listed as \"Dead\" in the data sheet) (Unknown)",
+                "jp": "効果データがないキット。(データシートでは「Dead」と表記)(未確認)",
+                "kr": "효과 데이터가 없는 키트입니다. (데이터 시트에는 「Dead」로 표기) (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6541,26 +6536,12 @@
                 ]
             },
             "effect": {
-                "en": "「Invincible Start」 + 「Ring Range UP」(Unknown)",
-                "jp": "「インビジブルスタート」 + 「リング獲得範囲アップ」(未確認)",
-                "kr": "「무적 스타트」 + 「링 획득 범위 UP」(미확정)"
+                "en": "No effect data (Unknown)",
+                "jp": "効果データなし(未確認)",
+                "kr": "효과 데이터 없음(미확정)"
             },
             "patch": {},
-            "stat_table": null,
-            "kit_include": {
-                "en": [
-                    "Invincible Start",
-                    "Ring Range UP"
-                ],
-                "jp": [
-                    "インビジブルスタート",
-                    "リング獲得範囲アップ"
-                ],
-                "kr": [
-                    "무적 스타트",
-                    "링 획득 범위 UP"
-                ]
-            }
+            "stat_table": null
         },
         {
             "id": "gadget_314",
@@ -6570,9 +6551,9 @@
                 "kr": "Ring Gain Kit 2(미확정)"
             },
             "description": {
-                "en": "A kit that includes 「Ring Range UP」 and 「Charge Boost Bounty」(2 Rings per Drift Charge Boost). (Unknown)",
-                "jp": "「リング獲得範囲アップ」, 「チャージダッシュボーナス」(チャージブーストで2リング獲得)を内包するキット。(未確認)",
-                "kr": "「링 획득 범위 UP」, 「차지 대시 보너스」 (차지 대시를 하면 링 2개를 획득)를 포함하는 키트입니다. (미확정)"
+                "en": "A kit that includes 「Route Planner Bounty」 and 「Invincible Start」. (Unknown)",
+                "jp": "「トラベルチョイスボーナス」, 「無敵スタート」を内包するキット。(未確認)",
+                "kr": "「트래블 초이스 보너스」, 「무적 스타트」를 포함하는 키트입니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,
@@ -6589,26 +6570,860 @@
                 ]
             },
             "effect": {
-                "en": "「Ring Range UP」 + 「Perfect Charge Boost (Weak)」(Unknown)",
-                "jp": "「リング獲得範囲アップ」 + 「ジャストチャージボーナス(弱)」(未確認)",
-                "kr": "「링 획득 범위 UP」 + 「저스트 차지 보너스(약)」(미확정)"
+                "en": "「Route Planner Bounty」 + 「Invincible Start」 (Unknown)",
+                "jp": "「トラベルチョイスボーナス」 + 「無敵スタート」(未確認)",
+                "kr": "「트래블 초이스 보너스」 + 「무적 스타트」(미확정)"
             },
             "patch": {},
             "stat_table": null,
             "kit_include": {
                 "en": [
-                    "Ring Range UP",
-                    "Original"
+                    "Route Planner Bounty",
+                    "Invincible Start"
                 ],
                 "jp": [
-                    "リング獲得範囲アップ",
-                    "オリジナル"
+                    "トラベルチョイスボーナス",
+                    "無敵スタート"
                 ],
                 "kr": [
-                    "링 획득 범위 UP",
-                    "오리지널"
+                    "트래블 초이스 보너스",
+                    "무적 스타트"
                 ]
             }
+        },
+        {
+            "id": "gadget_315",
+            "name": {
+                "en": "Perfect Charge Mini Bounty(Unknown)",
+                "jp": "Perfect Charge Mini Bounty(未確認)",
+                "kr": "Perfect Charge Mini Bounty(미확정)"
+            },
+            "description": {
+                "en": "Release the Drift as soon as a Charge Level is filled to get 1/2/3/4 Rings from a Lv1/2/3/4 Drift Charge. (Only included in 「Perfect Charge Kit」) (Unknown)",
+                "jp": "チャージレベルが溜まった瞬間にドリフトを解除すると、Lv1/2/3/4チャージでリングを1/2/3/4個獲得します。(「ジャストチャージキット」にのみ内包)(未確認)",
+                "kr": "차지 레벨이 채워지자마자 드리프트를 해제하면 Lv1/2/3/4 차지에서 링을 1/2/3/4개 획득합니다. (「저스트 차지 키트」에만 포함) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Get 1/2/3/4 Rings on a perfect charge release (Unknown)",
+                "jp": "ジャストチャージでリング1/2/3/4個獲得(未確認)",
+                "kr": "저스트 차지 시 링 1/2/3/4개 획득(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_316",
+            "name": {
+                "en": "Dash Panel Combo Bounty Beta(Unknown)",
+                "jp": "Dash Panel Combo Bounty Beta(未確認)",
+                "kr": "Dash Panel Combo Bounty Beta(미확정)"
+            },
+            "description": {
+                "en": "Get 10/20 Rings when going through a Purple/Blue Dash Panel. Each Dash Panel hit within 2 seconds increases the Rings gained by 10, up to 90. (Unknown)",
+                "jp": "紫/青のダッシュパネルを通過するとリングを10/20個獲得します。2秒以内にダッシュパネルを連続で通過するたびに獲得数が10個ずつ増えます。(最大90個)(未確認)",
+                "kr": "보라색/파란색 대시 패널을 지나면 링 10/20개를 획득합니다. 2초 안에 대시 패널을 연속으로 지날 때마다 획득량이 10개씩 늘어납니다. (최대 90개) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "10/20 Rings per Dash Panel, +10 per combo, up to 90 (Unknown)",
+                "jp": "ダッシュパネルでリング10/20個、コンボごとに+10、最大90個(未確認)",
+                "kr": "대시 패널마다 링 10/20개, 콤보마다 +10, 최대 90개(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_317",
+            "name": {
+                "en": "Lucky Rings Lite(Unknown)",
+                "jp": "Lucky Rings Lite(未確認)",
+                "kr": "Lucky Rings Lite(미확정)"
+            },
+            "description": {
+                "en": "20% chance to double the Rings obtained. (Does not count in Group Team Matches) (Unknown)",
+                "jp": "獲得したリングが20%の確率で2倍になります。(グループチーム戦ではカウントされません)(未確認)",
+                "kr": "획득한 링이 20% 확률로 2배가 됩니다. (그룹 팀 매치에서는 카운트되지 않음) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "20% chance of double Rings (Unknown)",
+                "jp": "20%の確率でリング2倍(未確認)",
+                "kr": "20% 확률로 링 2배(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_318",
+            "name": {
+                "en": "Lucky Rings(Unknown)",
+                "jp": "Lucky Rings(未確認)",
+                "kr": "Lucky Rings(미확정)"
+            },
+            "description": {
+                "en": "50% chance to double the Rings obtained. (Does not count in Group Team Matches) (Unknown)",
+                "jp": "獲得したリングが50%の確率で2倍になります。(グループチーム戦ではカウントされません)(未確認)",
+                "kr": "획득한 링이 50% 확률로 2배가 됩니다. (그룹 팀 매치에서는 카운트되지 않음) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 2,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "50% chance of double Rings (Unknown)",
+                "jp": "50%の確率でリング2倍(未確認)",
+                "kr": "50% 확률로 링 2배(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_319",
+            "name": {
+                "en": "AddActionBoatPlane(Unknown)",
+                "jp": "AddActionBoatPlane(未確認)",
+                "kr": "AddActionBoatPlane(미확정)"
+            },
+            "description": {
+                "en": "Charge Jumps have reduced gravity. (Unknown)",
+                "jp": "チャージジャンプの重力が小さくなります。(未確認)",
+                "kr": "차지 점프 시 중력이 줄어듭니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Reduced gravity on Charge Jumps (Unknown)",
+                "jp": "チャージジャンプの重力が小さくなる(未確認)",
+                "kr": "차지 점프 중력 감소(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_320",
+            "name": {
+                "en": "Collision Charge(Unknown)",
+                "jp": "Collision Charge(未確認)",
+                "kr": "Collision Charge(미확정)"
+            },
+            "description": {
+                "en": "Fill 0.67 levels of the Drift Charge gauge when colliding with a machine. (1.3s cooldown) (Unknown)",
+                "jp": "マシンとぶつかるとドリフトチャージゲージが0.67段階溜まります。(クールタイム1.3秒)(未確認)",
+                "kr": "다른 머신과 충돌하면 드리프트 차지 게이지가 0.67단계 채워집니다. (쿨타임 1.3초) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Fill 0.67 charge levels on collision (Unknown)",
+                "jp": "衝突でチャージ0.67段階(未確認)",
+                "kr": "충돌 시 차지 0.67단계(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_321",
+            "name": {
+                "en": "Hyper Charge Drift(Unknown)",
+                "jp": "Hyper Charge Drift(未確認)",
+                "kr": "Hyper Charge Drift(미확정)"
+            },
+            "description": {
+                "en": "Drift Charge speed is doubled, but you slow down while drifting in Ground Mode. (-3km/h per second, up to -30km/h) (Slot cost unknown) (Unknown)",
+                "jp": "ドリフトチャージ速度が2倍になる代わりに、地上モードでドリフト中に減速します。(毎秒3km/hずつ、最大30km/h)(スロット数不明)(未確認)",
+                "kr": "드리프트 차지 속도가 2배가 되는 대신, 지상 모드에서 드리프트 중 감속합니다. (초당 3km/h씩, 최대 30km/h) (슬롯 수 불명) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "2x charge speed, slow down while drifting (Unknown)",
+                "jp": "チャージ速度2倍、ドリフト中に減速(未確認)",
+                "kr": "차지 속도 2배, 드리프트 중 감속(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_322",
+            "name": {
+                "en": "Air Trick Quick Charge(Unknown)",
+                "jp": "Air Trick Quick Charge(未確認)",
+                "kr": "Air Trick Quick Charge(미확정)"
+            },
+            "description": {
+                "en": "Fill 0.5 levels of the Drift Charge gauge when performing an Air Trick in Ground Mode. (Once per jump) (Slot cost unknown) (Unknown)",
+                "jp": "地上モードでエアトリックを行うと、ドリフトチャージゲージが0.5段階溜まります。(ジャンプ1回につき1回)(スロット数不明)(未確認)",
+                "kr": "지상 모드에서 에어 트릭을 하면 드리프트 차지 게이지가 0.5단계 채워집니다. (점프 1번에 1회) (슬롯 수 불명) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Fill 0.5 charge levels on Air Trick (Unknown)",
+                "jp": "エアトリックでチャージ0.5段階(未確認)",
+                "kr": "에어 트릭 시 차지 0.5단계(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_323",
+            "name": {
+                "en": "Air Trick Evolution(Unknown)",
+                "jp": "Air Trick Evolution(未確認)",
+                "kr": "Air Trick Evolution(미확정)"
+            },
+            "description": {
+                "en": "Gain +1 to all parameters every 2 Air Tricks. (Unknown)",
+                "jp": "エアトリックを2回行うたびに全パラメーター+1。(未確認)",
+                "kr": "에어 트릭을 2번 할 때마다 모든 파라미터 +1. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "All parameters +1 every 2 Air Tricks (Unknown)",
+                "jp": "エアトリック2回ごとに全パラメーター+1(未確認)",
+                "kr": "에어 트릭 2번마다 모든 파라미터 +1(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_324",
+            "name": {
+                "en": "Dash Panel Evolution(Unknown)",
+                "jp": "Dash Panel Evolution(未確認)",
+                "kr": "Dash Panel Evolution(미확정)"
+            },
+            "description": {
+                "en": "Gain +1 to all parameters each time you touch a Dash Panel. (Unknown)",
+                "jp": "ダッシュパネルに触れるたびに全パラメーター+1。(未確認)",
+                "kr": "대시 패널을 지날 때마다 모든 파라미터 +1. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "All parameters +1 per Dash Panel (Unknown)",
+                "jp": "ダッシュパネルごとに全パラメーター+1(未確認)",
+                "kr": "대시 패널마다 모든 파라미터 +1(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_325",
+            "name": {
+                "en": "Morph Power Up(Unknown)",
+                "jp": "Morph Power Up(未確認)",
+                "kr": "Morph Power Up(미확정)"
+            },
+            "description": {
+                "en": "Gain +20 to all parameters when transforming into Air Mode or Water Mode. (Unknown)",
+                "jp": "空中モード・水上モードに変形すると全パラメーター+20。(未確認)",
+                "kr": "비행 모드·수상 모드로 변형하면 모든 파라미터 +20. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "All parameters +20 in Air/Water Mode (Unknown)",
+                "jp": "空中・水上モードで全パラメーター+20(未確認)",
+                "kr": "비행·수상 모드에서 모든 파라미터 +20(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_326",
+            "name": {
+                "en": "Lucky Pair Lite(Unknown)",
+                "jp": "Lucky Pair Lite(未確認)",
+                "kr": "Lucky Pair Lite(미확정)"
+            },
+            "description": {
+                "en": "20% chance to get two items from item boxes. (Unknown)",
+                "jp": "アイテムボックスから20%の確率でアイテムを2個獲得します。(未確認)",
+                "kr": "아이템 상자에서 20% 확률로 아이템을 2개 획득합니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "20% chance of two items (Unknown)",
+                "jp": "20%の確率でアイテム2個(未確認)",
+                "kr": "20% 확률로 아이템 2개(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_327",
+            "name": {
+                "en": "Final Dark Chao(Unknown)",
+                "jp": "Final Dark Chao(未確認)",
+                "kr": "Final Dark Chao(미확정)"
+            },
+            "description": {
+                "en": "Get a 「Dark Chao」 at the start of Lap 3. (Unknown)",
+                "jp": "LAP3開始時に「ダークチャオ」を獲得します。(未確認)",
+                "kr": "3랩 시작 시 「다크챠오」를 획득합니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 2,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Get a Dark Chao at the start of Lap 3 (Unknown)",
+                "jp": "LAP3開始時に「ダークチャオ」獲得(未確認)",
+                "kr": "3랩 시작 시 「다크챠오」 획득(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_328",
+            "name": {
+                "en": "Trap Get Item(Unknown)",
+                "jp": "Trap Get Item(未確認)",
+                "kr": "Trap Get Item(미확정)"
+            },
+            "description": {
+                "en": "Get an item when your Hazard Item hits another racer. (Slot cost unknown) (Unknown)",
+                "jp": "設置アイテムが他のレーサーに当たるとアイテムを1個獲得します。(スロット数不明)(未確認)",
+                "kr": "설치 아이템이 다른 레이서에게 명중하면 아이템을 1개 획득합니다. (슬롯 수 불명) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Get an item on Hazard Item hit (Unknown)",
+                "jp": "設置アイテム命中でアイテム獲得(未確認)",
+                "kr": "설치 아이템 명중 시 아이템 획득(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_329",
+            "name": {
+                "en": "Giant Magnet(Unknown)",
+                "jp": "Giant Magnet(未確認)",
+                "kr": "Giant Magnet(미확정)"
+            },
+            "description": {
+                "en": "「Magnet」 range is doubled. (Unknown)",
+                "jp": "「マグネット」の範囲が2倍になります。(未確認)",
+                "kr": "「마그넷」의 범위가 2배가 됩니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "2x Magnet range (Unknown)",
+                "jp": "「マグネット」範囲2倍(未確認)",
+                "kr": "「마그넷」 범위 2배(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_330",
+            "name": {
+                "en": "Go Omochao(Unknown)",
+                "jp": "Go Omochao(未確認)",
+                "kr": "Go Omochao(미확정)"
+            },
+            "description": {
+                "en": "「Omochao」 scatters Rings for 8 seconds and appears more often. (5x appearance rate) (Unknown)",
+                "jp": "「オモチャオ」が8秒間リングをばらまき、出現しやすくなります。(出現確率5倍)(未確認)",
+                "kr": "「오모챠오」가 8초 동안 링을 흩뿌리고, 더 자주 등장합니다. (등장 확률 5배 증가) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 1,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Omochao scatters Rings for 8s, 5x appearance rate (Unknown)",
+                "jp": "「オモチャオ」8秒間リング、出現確率5倍(未確認)",
+                "kr": "「오모챠오」 8초간 링, 등장 확률 5배(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_331",
+            "name": {
+                "en": "Double Punch(Unknown)",
+                "jp": "Double Punch(未確認)",
+                "kr": "Double Punch(미확정)"
+            },
+            "description": {
+                "en": "All 「Rocket Punch」 and 「Homing Punch」 items become their Double versions. (Unknown)",
+                "jp": "すべての「ロケットパンチ」「ホーミングパンチ」がダブル版に変わります。(未確認)",
+                "kr": "모든 「로켓 펀치」·「호밍 펀치」가 더블 버전으로 바뀝니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 2,
+            "image": "gadget_default.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Rocket/Homing Punch become Double versions (Unknown)",
+                "jp": "ロケット/ホーミングパンチがダブル版に(未確認)",
+                "kr": "로켓/호밍 펀치가 더블 버전으로(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
+        },
+        {
+            "id": "gadget_332",
+            "name": {
+                "en": "Drift Charge Kit 2(Unknown)",
+                "jp": "Drift Charge Kit 2(未確認)",
+                "kr": "Drift Charge Kit 2(미확정)"
+            },
+            "description": {
+                "en": "A kit that includes 「Mini Lv1 Quick Charge」, 「Lv2 Quick Charge」, 「Lv3 Quick Charge」, and +3 Handling. (Unknown)",
+                "jp": "「ファーストファストチャージミニ」, 「セカンドファストチャージ」, 「サードファストチャージ」, ハンドリング+3を内包するキット。(未確認)",
+                "kr": "「퍼스트 패스트 차지 미니」, 「세컨드 패스트 차지」, 「서드 패스트 차지」, 핸들링 +3을 포함하는 키트입니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default_kit.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "「Mini Lv1 Quick Charge」 + 「Lv2 Quick Charge」 + 「Lv3 Quick Charge」 + 「+3 Handling」 (Unknown)",
+                "jp": "「ファーストファストチャージミニ」 + 「セカンドファストチャージ」 + 「サードファストチャージ」 + 「ハンドリング+3」(未確認)",
+                "kr": "「퍼스트 패스트 차지 미니」 + 「세컨드 패스트 차지」 + 「서드 패스트 차지」 + 「핸들링 +3」(미확정)"
+            },
+            "patch": {},
+            "stat_table": {
+                "not": {
+                    "speed": 0,
+                    "acceleration": 0,
+                    "handling": 3,
+                    "power": 0,
+                    "boost": 0
+                }
+            },
+            "kit_include": {
+                "en": [
+                    "Mini Lv1 Quick Charge",
+                    "Lv2 Quick Charge",
+                    "Lv3 Quick Charge"
+                ],
+                "jp": [
+                    "ファーストファストチャージミニ",
+                    "セカンドファストチャージ",
+                    "サードファストチャージ"
+                ],
+                "kr": [
+                    "퍼스트 패스트 차지 미니",
+                    "세컨드 패스트 차지",
+                    "서드 패스트 차지"
+                ]
+            }
+        },
+        {
+            "id": "gadget_333",
+            "name": {
+                "en": "Damage Support Kit 2(Unknown)",
+                "jp": "Damage Support Kit 2(未確認)",
+                "kr": "Damage Support Kit 2(미확정)"
+            },
+            "description": {
+                "en": "A kit that includes 「Mini Quick Recovery」, 「Ring Mercy」, and 「Ring Gain Mini Boost」. (Unknown)",
+                "jp": "「クイックリカバーミニ」, 「リングリカバリー」, 「リングゲットダッシュミニ」を内包するキット。(未確認)",
+                "kr": "「퀵 리커버 미니」, 「링 리커버리」, 「링 획득 대시 미니」를 포함하는 키트입니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default_kit.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "「Mini Quick Recovery」 + 「Ring Mercy」 + 「Ring Gain Mini Boost」 (Unknown)",
+                "jp": "「クイックリカバーミニ」 + 「リングリカバリー」 + 「リングゲットダッシュミニ」(未確認)",
+                "kr": "「퀵 리커버 미니」 + 「링 리커버리」 + 「링 획득 대시 미니」(미확정)"
+            },
+            "patch": {},
+            "stat_table": null,
+            "kit_include": {
+                "en": [
+                    "Mini Quick Recovery",
+                    "Ring Mercy",
+                    "Ring Gain Mini Boost"
+                ],
+                "jp": [
+                    "クイックリカバーミニ",
+                    "リングリカバリー",
+                    "リングゲットダッシュミニ"
+                ],
+                "kr": [
+                    "퀵 리커버 미니",
+                    "링 리커버리",
+                    "링 획득 대시 미니"
+                ]
+            }
+        },
+        {
+            "id": "gadget_334",
+            "name": {
+                "en": "ACL+BST Character Kit(Unknown)",
+                "jp": "ACL+BST Character Kit(未確認)",
+                "kr": "ACL+BST Character Kit(미확정)"
+            },
+            "description": {
+                "en": "A character kit that includes 「Boost Mercy」 (get a 「Boost」 once hitstun ends) and 「Ring Mercy」. Acceleration/Boost characters get +15 Acceleration and Boost. (Unknown)",
+                "jp": "「ブーストリカバリー」(被弾硬直が終わると「ブースト」を獲得)と「リングリカバリー」を内包するキャラキット。アクセル/ダッシュタイプのキャラクターはアクセルとダッシュ+15。(未確認)",
+                "kr": "「부스트 리커버리」(피격 경직이 끝나면 「부스트」 획득), 「링 리커버리」를 포함하는 캐릭터 키트입니다. 액셀/대시 캐릭터일 경우 액셀과 대시 +15. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default_kit.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "「Boost Mercy」 + 「Ring Mercy」 + 「Acceleration/Boost Character +15 Acceleration and Boost」 (Unknown)",
+                "jp": "「ブーストリカバリー」 + 「リングリカバリー」 + 「アクセル/ダッシュタイプのキャラクターはアクセル・ダッシュ+15」(未確認)",
+                "kr": "「부스트 리커버리」 + 「링 리커버리」 + 「액셀/대시 캐릭터일 경우 액셀·대시 +15」(미확정)"
+            },
+            "patch": {},
+            "stat_table": {
+                "equal": {
+                    "speed": 0,
+                    "acceleration": 15,
+                    "handling": 0,
+                    "power": 0,
+                    "boost": 15
+                }
+            },
+            "kit_include": {
+                "en": [
+                    "Boost Mercy",
+                    "Ring Mercy"
+                ],
+                "jp": [
+                    "ブーストリカバリー",
+                    "リングリカバリー"
+                ],
+                "kr": [
+                    "부스트 리커버리",
+                    "링 리커버리"
+                ]
+            }
+        },
+        {
+            "id": "gadget_335",
+            "name": {
+                "en": "Speed Character Kit 1(Unknown)",
+                "jp": "Speed Character Kit 1(未確認)",
+                "kr": "Speed Character Kit 1(미확정)"
+            },
+            "description": {
+                "en": "A character kit that includes 「200 Ring Limit」 and 「Item Attack Bounty」. Speed characters get +3 Speed. (Original version of 「Speed Character Kit」) (Unknown)",
+                "jp": "「リング上限200」, 「アイテム攻撃リングボーナス」を内包するキャラキット。スピードタイプのキャラクターはスピード+3。(「スピードキャラキット」の初期版)(未確認)",
+                "kr": "「링 상한 200」, 「아이템 공격 링 보너스」를 포함하는 캐릭터 키트입니다. 스피드 캐릭터일 경우 스피드 +3. (「스피드 캐릭터 키트」의 초기 버전) (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default_kit.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "「200 Ring Limit」 + 「Item Attack Bounty」 + 「Speed Character +3 Speed」 (Unknown)",
+                "jp": "「リング上限200」 + 「アイテム攻撃リングボーナス」 + 「スピードタイプのキャラクターはスピード+3」(未確認)",
+                "kr": "「링 상한 200」 + 「아이템 공격 링 보너스」 + 「스피드 캐릭터일 경우 스피드 +3」(미확정)"
+            },
+            "patch": {},
+            "stat_table": {
+                "equal": {
+                    "speed": 3,
+                    "acceleration": 0,
+                    "handling": 0,
+                    "power": 0,
+                    "boost": 0
+                }
+            },
+            "kit_include": {
+                "en": [
+                    "200 Ring Limit",
+                    "Item Attack Bounty"
+                ],
+                "jp": [
+                    "リング上限200",
+                    "アイテム攻撃リングボーナス"
+                ],
+                "kr": [
+                    "링 상한 200",
+                    "아이템 공격 링 보너스"
+                ]
+            }
+        },
+        {
+            "id": "gadget_336",
+            "name": {
+                "en": "Item Hoarder Kit 2(Unknown)",
+                "jp": "Item Hoarder Kit 2(未確認)",
+                "kr": "Item Hoarder Kit 2(미확정)"
+            },
+            "description": {
+                "en": "Only the icon exists; its effect data has not been found. (Unknown)",
+                "jp": "アイコンのみ存在し、効果データは見つかっていません。(未確認)",
+                "kr": "아이콘만 존재하며, 효과 데이터는 확인되지 않았습니다. (미확정)"
+            },
+            "gadget_type": "Dummy",
+            "slots": 3,
+            "image": "gadget_default_kit.png",
+            "unlock": {
+                "en": [
+                    "Dummy"
+                ],
+                "jp": [
+                    "ダミー"
+                ],
+                "kr": [
+                    "더미"
+                ]
+            },
+            "effect": {
+                "en": "Icon only (Unknown)",
+                "jp": "アイコンのみ(未確認)",
+                "kr": "아이콘만 존재(미확정)"
+            },
+            "patch": {},
+            "stat_table": null
         }
     ]
 }
