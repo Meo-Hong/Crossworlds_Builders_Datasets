@@ -1572,6 +1572,11 @@
                     "en": "Reduced the invincibility duration. (3s → 1.5s)",
                     "jp": "無敵時間を短くしました。(3s → 1.5s)",
                     "kr": "무적 시간을 줄였습니다. ( 3초 → 1.5초 )"
+                },
+                "v2.0.0":{
+                    "en": "Lv4 charge lighting effect is now exclusive to Ultimate Charge.",
+                    "jp": "4段階目チャージ時の発光演出を専用の演出にしました。",
+                    "kr": "4단계 차지 시 발광 연출을 전용 연출로 변경했습니다."
                 }
             },
             "stat_table": null
