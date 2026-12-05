@@ -77,6 +77,11 @@
       "jp": "レジェンドコンペ · ラウンド{round}",
       "kr": "레전드 대회 · 라운드 {round}"
     },
+    "metaAnalysisRoundShort": {
+      "en": "Legend Comp. · Round {round}",
+      "jp": "レジェコン · ラウンド{round}",
+      "kr": "레전드 대회 · 라운드 {round}"
+    },
     "metaAnalysisRoundListLabel": {
       "en": "Meta",
       "jp": "メタ",
@@ -396,6 +401,11 @@
       "en": "Machine usage",
       "jp": "マシン使用率",
       "kr": "머신 사용률"
+    },
+    "metaAnalysisUsageTitleShort": {
+      "en": "Char. / Machine usage",
+      "jp": "キャラ / マシン使用率",
+      "kr": "캐릭터 / 머신 사용률"
     },
     "metaAnalysisPartFront": {
       "en": "Front",
