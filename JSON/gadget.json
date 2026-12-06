@@ -44,7 +44,7 @@
             "description": {
                 "en": "Get Bonus when choosing a Travel Ring. (100 rings + rings maximum increase to 200)",
                 "jp": "トラベルリングを選択するとボーナスを獲得します。 (100リング + リング上限が200に増加)",
-                "kr": "트래블 링을 선택하면 링 100개를 획득하고, 추가로 링 상한이 200으로 증가합니다. "
+                "kr": "트래블 링을 선택하면 링 100개를 획득하고, 추가로 링 상한이 200으로 증가합니다."
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -78,7 +78,7 @@
             "description": {
                 "en": "Get Rings with a successful Starting Boost. (Ring 30)",
                 "jp": "スタートダッシュ成功時にリングを30枚入手する",
-                "kr": "스타트 대시를 성공 시, 링 30개를 획득합니다."
+                "kr": "스타트 대시 성공 시 링 30개를 획득합니다."
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -178,9 +178,9 @@
                 "kr": "런 오프 보너스"
             },
             "description": {
-                "en": "Get 5 Rings every 0.24 seconds while crossing run-off areas in the 'Ignore run-off' state. (Pink effect on the wheels)",
+                "en": "Get 5 Rings every 0.24 seconds while crossing runoff areas in the 'Ignore runoff' state. (Pink effect on the wheels)",
                 "jp": "「ランオフ無視」判定の状態でランオフエリアを通過すると、0.24秒ごとにリングを5枚獲得する。（タイヤにピンク色のエフェクトが出ている状態）",
-                "kr": "'런오프 무시' 판정 상태로 런 오프 구역을 통과하면 0.24초마다 링 5개 획득 (바퀴에 분홍색 이펙트가 나타나는 상태)"
+                "kr": "'런 오프 무시' 판정 상태로 런 오프 구역을 통과하면 0.24초마다 링 5개 획득 (바퀴에 분홍색 이펙트가 나타나는 상태)"
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -197,9 +197,9 @@
                 ]
             },
             "effect": {
-                "en": "Gain 5 rings every 0.24s in run-off area while in the 'Ignore run-off' state.",
+                "en": "Gain 5 rings every 0.24s in runoff area while in the 'Ignore runoff' state.",
                 "jp": "「ランオフ無視」判定の状態でランオフエリアを通過時、0.24秒ごとにリングを5個獲得",
-                "kr": "'런오프 무시' 판정 상태로 런 오프 구역 통과 시, 0.24초마다 링 5개 획득"
+                "kr": "'런 오프 무시' 판정 상태로 런 오프 구역 통과 시, 0.24초마다 링 5개 획득"
             },
             "patch": {},
             "stat_table": null
@@ -214,7 +214,7 @@
             "description": {
                 "en": "Continuously get Rings while a slipstream is occurring. (Ring 1 per 0.6 seconds (36f)) (When stacked with a kit that includes Slipstream Bounty, such as the Acceleration Character Kit, get 1 Ring every 0.4 seconds (24f)) (Note: X @thetakappa__)",
                 "jp": "スリップストリーム発動中、約0.6秒(36f)毎にリングを1枚ずつ獲得し続ける。(アクセルキャラクターキットなどスリップストリームボーナスを含むキットと重複すると、0.4秒(24f)ごとにリング1個獲得)（参考：X @thetakappa__）",
-                "kr": "슬립스트림이 발생하면 0.6초(36f)마다 링 1개를 획득 (액셀 캐릭터 키트 등 슬립스트림 보너스가 포함된 키트와 중복 시, 0.4초(24f)마다 링 1개 획득) (참고 : X @thetakappa__)"
+                "kr": "슬립스트림이 발생하면 0.6초(36f)마다 링 1개를 획득 (액셀 캐릭터 키트 등 슬립스트림 보너스가 포함된 키트와 중복 시, 0.4초(24f)마다 링 1개 획득) (참고: X @thetakappa__)"
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -237,7 +237,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "링 획득 간격 조정 ( 30f(0.5초) → 36f(0.6초) )\n중복 장착 시 링 획득 간격 조정 ( 20f → 24f )"
+                    "kr": "링 획득 간격 조정 (30f(0.5초) → 36f(0.6초))\n중복 장착 시 링 획득 간격 조정 (20f → 24f)"
                 }
             },
             "stat_table": null
@@ -250,9 +250,9 @@
                 "kr": "트래블 링 보너스"
             },
             "description": {
-                "en": "Get Rings when passing through a Travel Ring (at the start of LAP2 and LAP3). (Ring 25)",
-                "jp": "トラベルリング(LAP2開始時とLAP3開始時)を通った時、リングを25枚獲得する。",
-                "kr": "트래블 링을 통과하면 (LAP2와 LAP3 시작 시) 링 25개를 획득합니다."
+                "en": "Get Rings when passing through a Travel Ring (at the start of Lap 2 and Final Lap). (Ring 25)",
+                "jp": "トラベルリング(LAP 2開始時とファイナルラップ開始時)を通った時、リングを25枚獲得する。",
+                "kr": "트래블 링을 통과하면 (LAP 2와 파이널 랩 시작 시) 링 25개를 획득합니다."
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -275,7 +275,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "획득 링 개수 조정 ( 15개 → 25개 )"
+                    "kr": "획득 링 개수 조정 (15개 → 25개)"
                 }
             },
             "stat_table": null
@@ -288,7 +288,7 @@
                 "kr": "변형 시 액션 보너스"
             },
             "description": {
-                "en": "Do a Charge Dash in water or in flight to get Rings. ( Only Ring 6 )",
+                "en": "Do a Charge Boost in water or in flight to get Rings. (Only Ring 6)",
                 "jp": "水上、空中でチャージアクションをするとリングを6枚獲得する。(一回のアクションで手に入るリングは6枚で固定)",
                 "kr": "차지 대시를 수상 또는 공중에서 수행하면 링 6개를 획득합니다.(한 번의 액션으로 얻는 링은 6개로 고정됩니다.)"
             },
@@ -307,13 +307,13 @@
                 ]
             },
             "effect": {
-                "en": "Get 6 Rings when doing a Charge Dash in water or in flight.",
+                "en": "Get 6 Rings when doing a Charge Boost in water or in flight.",
                 "jp": "水上、空中でチャージアクションをすると6枚のリングを獲得",
                 "kr": "차지 대시를 수상 또는 공중에서 수행 시, 링 6개 획득"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "획득 링 개수 조정 ( 4개 → 6개 )"
+                    "kr": "획득 링 개수 조정 (4개 → 6개)"
                 }
             },
             "stat_table": null
@@ -363,7 +363,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "저스트 차지 성공 시 획득 링 개수 조정 ( 3/6/9개 → 2/4/6개 )\n타임 트라이얼에서는 기존과 동일 ( 3/6/9개 )"
+                    "kr": "저스트 차지 성공 시 획득 링 개수 조정 (3/6/9개 → 2/4/6개)\n타임 트라이얼에서는 기존과 동일 (3/6/9개)"
                 }
             },
             "stat_table": null
@@ -378,7 +378,7 @@
             "description": {
                 "en": "Get 5 Rings when using a Dash Panel or Dash Gate. (another gadget can be used simultaneously.) (Gain 2x rings when using Special Dash Panel)",
                 "jp": "ダッシュパネルに乗るとリングを5枚獲得できる。他のダッシュパネル系とも重複可能。(スペシャルダッシュパネルを使用すると、リングを2倍獲得)",
-                "kr": "대시 패널 또는 대시 게이트를 사용하면 링 5개를 획득할 수 있습니다. 다른 대시 패널 가젯과도 중복 가능. (스페셜 대시 패널을 사용하면 링을 2배로 획득)"
+                "kr": "대시 패널 또는 대시 게이트를 사용하면 링 5개를 획득할 수 있습니다. 다른 대시 패널 가젯과도 중복됩니다. (스페셜 대시 패널을 사용하면 링을 2배로 획득)"
             },
             "gadget_type": "Ring Gain",
             "slots": 2,
@@ -412,7 +412,7 @@
             "description": {
                 "en": "Get 2 Rings when using a Dash Panel or Dash Gate. (another gadget can be used simultaneously.) (Gain 2x rings when using Special Dash Panel)",
                 "jp": "ダッシュパネルに乗るとリングを2枚獲得できる。他のダッシュパネル系とも重複可能。(スペシャルダッシュパネルを使用すると、リングを2倍獲得)",
-                "kr": "대시 패널 또는 대시 게이트를 사용하면 링 2개를 획득할 수 있습니다. 다른 대시 패널 가젯과도 중복 가능. (스페셜 대시 패널을 사용하면 링을 2배로 획득)"
+                "kr": "대시 패널 또는 대시 게이트를 사용하면 링 2개를 획득할 수 있습니다. 다른 대시 패널 가젯과도 중복됩니다. (스페셜 대시 패널을 사용하면 링을 2배로 획득)"
             },
             "gadget_type": "Ring Gain",
             "slots": 1,
@@ -515,8 +515,8 @@
                 "kr": "로우 링 스피드 UP"
             },
             "description": {
-                "en": "Increase the Machine's top speed when holding fewer Rings. ( +14 when 0 rings, +7 when 1 ring, 0 when 100 rings )",
-                "jp": "リングを少なくするほど、マシンの最高速度が増加します。( 0リング 時は +14 , 1リング 時は +7, 100リング 時は 0 )",
+                "en": "Increase the Machine's top speed when holding fewer Rings. (+14 when 0 rings, +7 when 1 ring, 0 when 100 rings)",
+                "jp": "リングを少なくするほど、マシンの最高速度が増加します。(0リング 時は +14 , 1リング 時は +7, 100リング 時は 0)",
                 "kr": "링을 적게 보유할수록 머신의 최고 속도가 증가합니다. (0링 일 때는 +14 , 1링 일 때는 +7, 100링 일 때는 0)"
             },
             "gadget_type": "Ring Ability",
@@ -536,7 +536,7 @@
             "effect": {
                 "en": "Top speed increases with fewer Rings (+14km/h at 0 / +7km/h at 1 / 0 at 100)",
                 "jp": "リングが少ないほど最高速度が増加 (0リング時 +14km/h / 1リング時 +7km/h / 100リング時 0)",
-                "kr": "링이 적을수록 최고속도 증가 (0링 +14km/h / 1링 +7km/h / 100링 0)"
+                "kr": "링이 적을수록 최고 속도 증가 (0링 +14km/h / 1링 +7km/h / 100링 0)"
             },
             "patch": {},
             "stat_table": null
@@ -549,9 +549,9 @@
                 "kr": "링 엔진"
             },
             "description": {
-                "en": "When holding 1 or more Rings, 'up to +2km/h to maximum speed (varies with Ring count)' and '+8 to all stats'. Instead of losing 1 Ring per second.",
-                "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 最大+2km/h 上昇 (リング数に応じて変動)' + 'マシンの全パラメーター +8 上昇'。",
-                "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고속도 최대 2km/h 증가 (링 개수에 따라 변동)' + '머신의 스탯 +8 상승'합니다."
+                "en": "When holding 1 or more Rings, 'up to +2km/h to top speed (varies with Ring count)' and '+8 to all stats'. Instead of losing 1 Ring per second.",
+                "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 最大+2km/h 上昇 (リング数に応じて変動)' + 'マシンの全パラメータ +8 上昇'。",
+                "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고 속도 최대 2km/h 증가 (링 개수에 따라 변동)' + '머신의 파라미터 +8 상승'합니다."
             },
             "gadget_type": "Ring Ability",
             "slots": 1,
@@ -568,30 +568,30 @@
                 ]
             },
             "effect": {
-                "en": "When holding 1 or more Rings, up to +2km/h to maximum speed (varies with Ring count) and +8 to all stats. (losing 1 Ring per second)",
-                "jp": "リングが1つ以上あるとき、'最高速度 最大+2km/h 上昇 (リング数に応じて変動)' + '全体のパラメーター +8' (1秒に 1リングを消費)",
-                "kr": "링이 1개 이상 일 때, '최고속도 최대 +2km/h 상승 (링 개수에 따라 변동)' + '머신의 파라미터가 +8 상승' (1초당 링 1개씩 소비)"
+                "en": "When holding 1 or more Rings, up to +2km/h to top speed (varies with Ring count) and +8 to all stats. (losing 1 Ring per second)",
+                "jp": "リングが1つ以上あるとき、'最高速度 最大+2km/h 上昇 (リング数に応じて変動)' + '全体のパラメータ +8' (1秒に 1リングを消費)",
+                "kr": "링이 1개 이상 일 때, '최고 속도 최대 +2km/h 상승 (링 개수에 따라 변동)' + '머신의 파라미터가 +8 상승' (1초당 링 1개씩 소비)"
             },
             "time_trial": {
                 "description": {
-                    "en": "When holding 1 or more Rings, 'fixed +2km/h to maximum speed' and '+8 to all stats'. Instead of losing 1 Ring per second.",
-                    "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 +2km/h 固定上昇' + 'マシンの全パラメーター +8 上昇'。",
-                    "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고속도 2km/h 고정 증가' + '머신의 스탯 +8 상승'합니다."
+                    "en": "When holding 1 or more Rings, 'fixed +2km/h to top speed' and '+8 to all stats'. Instead of losing 1 Ring per second.",
+                    "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 +2km/h 固定上昇' + 'マシンの全パラメータ +8 上昇'。",
+                    "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고 속도 2km/h 고정 증가' + '머신의 파라미터 +8 상승'합니다."
                 },
                 "effect": {
-                    "en": "When holding 1 or more Rings, fixed +2km/h to maximum speed and +8 to all stats. (losing 1 Ring per second)",
-                    "jp": "リングが1つ以上あるとき、'最高速度 +2km/h 固定上昇' + '全体のパラメーター +8' (1秒に 1リングを消費)",
-                    "kr": "링이 1개 이상 일 때, '최고속도 +2km/h 고정 상승' + '머신의 파라미터가 +8 상승' (1초당 링 1개씩 소비)"
+                    "en": "When holding 1 or more Rings, fixed +2km/h to top speed and +8 to all stats. (losing 1 Ring per second)",
+                    "jp": "リングが1つ以上あるとき、'最高速度 +2km/h 固定上昇' + '全体のパラメータ +8' (1秒に 1リングを消費)",
+                    "kr": "링이 1개 이상 일 때, '최고 속도 +2km/h 고정 상승' + '머신의 파라미터가 +8 상승' (1초당 링 1개씩 소비)"
                 }
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "Adjusted the combined effect of Ring Engine + Hyper Ring Engine (Max speed increase adjusted '11km/h → 9km/h', fixed an issue where having fewer Rings would increase stats drastically)",
+                    "en": "Adjusted the combined effect of Ring Engine + Hyper Ring Engine (Top speed increase adjusted '11km/h → 9km/h', fixed an issue where having fewer Rings would increase stats drastically)",
                     "jp": "リングエンジン + ハイパーリングエンジン 組み合わせ時の効果を調整 (最高速度上昇量 調整「11km/h → 9km/h」、リング数が少ない状態でパラメータが過剰に上昇していた問題を修正)",
-                    "kr": "링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
+                    "kr": "링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고 속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
                 },
                 "v2.0.0": {
-                    "kr": "링 1개 이상 보유 시 파라미터 상승량 조정 ( +12 → +8 )\n최고속도 상승량 조정 ( +3km/h → +2km/h ), 링 개수에 따라 상승량이 달라지도록 변경\n타임 트라이얼에서는 최고속도 +2km/h 고정 상승 ( +3km/h → +2km/h ), 슈퍼 슬롯 장착 시 +3km/h 유지"
+                    "kr": "링 1개 이상 보유 시 파라미터 상승량 조정 (+12 → +8)\n최고 속도 상승량 조정 (+3km/h → +2km/h), 링 개수에 따라 상승량이 달라지도록 변경\n타임 트라이얼에서는 최고 속도 +2km/h 고정 상승 (+3km/h → +2km/h), 슈퍼 슬롯 장착 시 +3km/h 유지"
                 }
             },
             "stat_table": {
@@ -612,9 +612,9 @@
                 "kr": "하이퍼 링 엔진"
             },
             "description": {
-                "en": "When holding 1 or more Rings, up to +3km/h to maximum speed (varies with Ring count) + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second).",
-                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + 'マシンの全パラメーターがリングの数だけ上昇'（パラメーターは最大100まで上昇し、1秒にリング1つを消費します）。",
-                "kr": "링이 1개 이상 일 때, '최고속도 최대 3km/h 증가 (링 개수에 따라 변동)' + '머신의 스탯이 링 개수만큼 상승' (최대 스탯 상승 100까지 상승, 1초에 링 1개씩 소비)."
+                "en": "When holding 1 or more Rings, up to +3km/h to top speed (varies with Ring count) + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second).",
+                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + 'マシンの全パラメータがリングの数だけ上昇'（パラメータは最大100まで上昇し、1秒にリング1つを消費します）。",
+                "kr": "링이 1개 이상 일 때, '최고 속도 최대 3km/h 증가 (링 개수에 따라 변동)' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 상승 100까지 상승, 1초에 링 1개씩 소비)."
             },
             "gadget_type": "Ring Ability",
             "slots": 2,
@@ -631,30 +631,30 @@
                 ]
             },
             "effect": {
-                "en": "When holding 1 or more Rings, up to +3km/h to maximum speed (varies with Ring count) + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second)",
-                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + 'マシンのパラメーターがリングの数だけ上昇' (最大パラメーター増加は100まで上昇, 1秒 1リングを消費)",
-                "kr": "링이 1개 이상 일 때, '최고속도 최대 3km/h 증가 (링 개수에 따라 변동)' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 100까지 상승, 1초에 링 1개씩 소비)"
+                "en": "When holding 1 or more Rings, up to +3km/h to top speed (varies with Ring count) + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second)",
+                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + 'マシンのパラメータがリングの数だけ上昇' (最大パラメータ増加は100まで上昇, 1秒 1リングを消費)",
+                "kr": "링이 1개 이상 일 때, '최고 속도 최대 3km/h 증가 (링 개수에 따라 변동)' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 100까지 상승, 1초에 링 1개씩 소비)"
             },
             "time_trial": {
                 "description": {
-                    "en": "When holding 1 or more Rings, +4km/h to maximum speed + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second). (No extra boost when combined with 'Ring Engine')",
-                    "jp": "リングが1つ以上あるとき、'最高速度 +4km/h 上昇' + 'マシンの全パラメーターがリングの数だけ上昇'（パラメーターは最大100まで上昇し、1秒にリング1つを消費します）。(「リングエンジン」との同時装着による追加上昇効果なし)",
-                    "kr": "링이 1개 이상 일 때, '최고속도 4km/h 증가' + '머신의 스탯이 링 개수만큼 상승' (최대 스탯 상승 100까지 상승, 1초에 링 1개씩 소비). (「링 엔진」과 함께 장착 시 추가 상승 효과 없음)"
+                    "en": "When holding 1 or more Rings, +4km/h to top speed + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second). (No extra boost when combined with 'Ring Engine')",
+                    "jp": "リングが1つ以上あるとき、'最高速度 +4km/h 上昇' + 'マシンの全パラメータがリングの数だけ上昇'（パラメータは最大100まで上昇し、1秒にリング1つを消費します）。(「リングエンジン」との同時装着による追加上昇効果なし)",
+                    "kr": "링이 1개 이상 일 때, '최고 속도 4km/h 증가' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 상승 100까지 상승, 1초에 링 1개씩 소비). (「링 엔진」과 함께 장착 시 추가 상승 효과 없음)"
                 },
                 "effect": {
-                    "en": "When holding 1 or more Rings, +4km/h to maximum speed + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second)",
-                    "jp": "リングが1つ以上あるとき、'最高速度 +4km/h 上昇' + 'マシンのパラメーターがリングの数だけ上昇' (最大パラメーター増加は100まで上昇, 1秒 1リングを消費)",
-                    "kr": "링이 1개 이상 일 때, '최고속도 4km/h 증가' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 100까지 상승, 1초에 링 1개씩 소비)"
+                    "en": "When holding 1 or more Rings, +4km/h to top speed + increase all stats by the number of rings (maximum stat increase to 100, losing 1 ring per second)",
+                    "jp": "リングが1つ以上あるとき、'最高速度 +4km/h 上昇' + 'マシンのパラメータがリングの数だけ上昇' (最大パラメータ増加は100まで上昇, 1秒 1リングを消費)",
+                    "kr": "링이 1개 이상 일 때, '최고 속도 4km/h 증가' + '머신의 파라미터가 링 개수만큼 상승' (최대 파라미터 100까지 상승, 1초에 링 1개씩 소비)"
                 }
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "Fixed a bug where the maximum speed increase was not applied when used alone\nMax speed increase adjusted ( +8km/h → +4km/h )\nAdjusted the combined effect of Ring Engine + Hyper Ring Engine (Max speed increase adjusted '11km/h → 9km/h', fixed an issue where having fewer Rings would increase stats drastically)",
-                    "jp": "単独使用時に最高速度上昇が適用されない不具合を修正\n最高速度上昇量 調整 ( +8km/h → +4km/h )\nリングエンジン + ハイパーリングエンジン 組み合わせ時の効果を調整 (最高速度上昇量 調整「11km/h → 9km/h」、リング数が少ない状態でパラメータが過剰に上昇していた問題を修正)",
-                    "kr": "단독 사용 시, 최고속도 증가가 적용되지 않는 버그 수정\n최고속도 상승량 조정 ( +8km/h → +4km/h )\n링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
+                    "en": "Fixed a bug where the top speed increase was not applied when used alone\nTop speed increase adjusted (+8km/h → +4km/h)\nAdjusted the combined effect of Ring Engine + Hyper Ring Engine (Top speed increase adjusted '11km/h → 9km/h', fixed an issue where having fewer Rings would increase stats drastically)",
+                    "jp": "単独使用時に最高速度上昇が適用されない不具合を修正\n最高速度上昇量 調整 (+8km/h → +4km/h)\nリングエンジン + ハイパーリングエンジン 組み合わせ時の効果を調整 (最高速度上昇量 調整「11km/h → 9km/h」、リング数が少ない状態でパラメータが過剰に上昇していた問題を修正)",
+                    "kr": "단독 사용 시, 최고 속도 증가가 적용되지 않는 버그 수정\n최고 속도 상승량 조정 (+8km/h → +4km/h)\n링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고 속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
                 },
                 "v2.0.0": {
-                    "kr": "최고속도 상승량 조정 ( +4km/h → +3km/h ), 링 개수에 따라 상승량이 달라지도록 변경\n링 엔진과 함께 장착 시 최고속도 +2km/h 추가 상승 효과 삭제\n타임 트라이얼에서는 Ver.1.4 성능 유지 (링 엔진과 함께 장착 시 추가 상승 효과는 삭제)"
+                    "kr": "최고 속도 상승량 조정 (+4km/h → +3km/h), 링 개수에 따라 상승량이 달라지도록 변경\n링 엔진과 함께 장착 시 최고 속도 +2km/h 추가 상승 효과 삭제\n타임 트라이얼에서는 Ver.1.4 성능 유지 (링 엔진과 함께 장착 시 추가 상승 효과는 삭제)"
                 }
             },
             "stat_table": {
@@ -804,7 +804,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "빼앗는 링 개수 조정 ( 5개 → 8개 )"
+                    "kr": "빼앗는 링 개수 조정 (5개 → 8개)"
                 }
             },
             "stat_table": null
@@ -817,7 +817,7 @@
                 "kr": "링 획득 대시 미니"
             },
             "description": {
-                "en": "Get 7km/h speed boost for 0.12s when obtaining Rings. and 300% acceleration effect when obtaining Rings. ( another gadget can be used simultaneously. )",
+                "en": "Get 7km/h speed boost for 0.12s when obtaining Rings. and 300% acceleration effect when obtaining Rings. (another gadget can be used simultaneously.)",
                 "jp": "リング獲得時、0.12秒間 7km/h加速する。リング獲得時に300%のアクセルエフェクトが適用される。 (他のガジェットと重複可能)",
                 "kr": "링 획득 시 0.12초간 7km/h 가속합니다. 링을 얻을 순간 300% 액셀 가속 효과를 받습니다. (가젯 효과와 중복 가능)"
             },
@@ -852,7 +852,7 @@
                 "kr": "링 획득 대시"
             },
             "description": {
-                "en": "Get 17km/h speed boost for 0.12s when obtaining Rings. and 500% acceleration effect when obtaining Rings. ( another gadget can be used simultaneously. )",
+                "en": "Get 17km/h speed boost for 0.12s when obtaining Rings. and 500% acceleration effect when obtaining Rings. (another gadget can be used simultaneously.)",
                 "jp": "リング獲得時、0.12秒間 17km/h加速する。リング獲得時に500%のアクセルエフェクトが適用される。(他のガジェットと重複可能)",
                 "kr": "링 획득 시 0.12초간 17km/h 가속합니다. 링을 얻는 순간 500% 액셀 가속 효과를 받습니다. (가젯 효과와 중복 가능)"
             },
@@ -877,7 +877,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "링 획득 중 최고속도 상승량 조정 ( +15km/h → +17km/h )"
+                    "kr": "링 획득 중 최고 속도 상승량 조정 (+15km/h → +17km/h)"
                 }
             },
             "stat_table": null
@@ -890,7 +890,7 @@
                 "kr": "링 획득 범위 UP"
             },
             "description": {
-                "en": "Increases the range to pick up Rings by 100% ( another gadget can be used simultaneously. )",
+                "en": "Increases the range to pick up Rings by 100% (another gadget can be used simultaneously.)",
                 "jp": "リング獲得判定を100%拡大する。(他のガジェットと重複可能)",
                 "kr": "링 획득 범위를 100% 증가합니다. (가젯 효과와 중복 가능)"
             },
@@ -928,7 +928,7 @@
             "description": {
                 "en": "Press 「Gadget Button」 whenever you like to activate a 'Powerful Boost'. Can be used only once per race. (Same effect as the 3rd boost of 'Triple Boost'; works separately from items)",
                 "jp": "好きな時に「ガジェットボタン」を押すと、'強力なブースト'を発動する。レース中に1回だけ使用可能。('トリプルブースト'の3回目のブーストと同じ効果、アイテムとは別に機能)",
-                "kr": "원하는 타이밍에 「가젯 버튼」을 눌러 '강력한 부스트'를 발동합니다. 레이스 중 단 한 번만 사용할 수 있습니다. ('트리플 부스트'의 3번째 부스트와 같은 효과, 아이템과 별도로 기능)"
+                "kr": "원하는 타이밍에 「가젯 버튼」을 눌러 '강력한 부스트'를 발동합니다. 레이스 중 단 한 번만 사용할 수 있습니다. (「트리플 부스트」의 3번째 부스트와 같은 효과, 아이템과 별도로 기능)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 3,
@@ -960,9 +960,9 @@
                 "kr": "어택 대시"
             },
             "description": {
-                "en": "Land an item hit on another racer to trigger a dash. This dash works the same as the 'Boost' item: +25km/h boost for 2.67 seconds, and it ignores slowdown zones (offroad).",
+                "en": "Land an item hit on another racer to trigger a dash. This dash works the same as the 'Boost' item: +25km/h boost for 2.67 seconds, and it ignores slowdown zones (runoff).",
                 "jp": "アイテムをヒットさせるとダッシュします。このダッシュは「ブースト」アイテムと同じ効果で、2.67秒間+25km/hのブーストを得て、減速エリアを無効化します。",
-                "kr": "아이템을 명중시키면 대시합니다. 이 대시는 '부스트' 아이템과 같은 효과로, 2.67초 동안 +25km/h 부스트를 받고 감속 구역(런 오프)을 무효화합니다."
+                "kr": "아이템을 명중시키면 대시합니다. 이 대시는 「부스트」 아이템과 같은 효과로, 2.67초 동안 +25km/h 부스트를 받고 감속 구역(런 오프)을 무효화합니다."
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
@@ -979,9 +979,9 @@
                 ]
             },
             "effect": {
-                "en": "Trigger a 'Boost' item dash when an item hits (+25km/h for 2.67s, ignores offroad)",
+                "en": "Trigger a 'Boost' item dash when an item hits (+25km/h for 2.67s, ignores runoff)",
                 "jp": "アイテムヒット時、「ブースト」アイテムと同じダッシュ発動 (2.67秒間+25km/h、減速エリア無効)",
-                "kr": "아이템 명중 시, '부스트' 아이템과 같은 대시 발동 (2.67초 동안 +25km/h, 감속 구역 무시)"
+                "kr": "아이템 명중 시, 「부스트」 아이템과 같은 대시 발동 (2.67초 동안 +25km/h, 감속 구역 무시)"
             },
             "patch": {},
             "stat_table": null
@@ -1028,8 +1028,8 @@
                 "kr": "공중 드리프트 자유도 UP"
             },
             "description": {
-                "en": "In flight form, Air Drifts curve widely. Trigger a Charge Dash in the air drift's direction upon release. In flight form, all Drift Charge levels fill 1.7x faster.",
-                "jp": "飛行形態のエアドリフトが大きく曲がります。ドリフト解除時、ドリフトを切った方向へチャージダッシュが発動します。空中モードでは全段階のドリフトチャージが1.7倍速く溜まります。",
+                "en": "In Flight Form, Air Drifts curve widely. Trigger a Charge Boost in the air drift's direction upon release. In Flight Form, all Drift Charge levels fill 1.7x faster.",
+                "jp": "飛行フォームのエアドリフトが大きく曲がります。ドリフト解除時、ドリフトを切った方向へチャージダッシュが発動します。飛行フォームでは全段階のドリフトチャージが1.7倍速く溜まります。",
                 "kr": "비행 형태의 공중 드리프트가 크게 휘어집니다. 드리프트 해제 시, 드리프트를 꺾은 방향으로 차지 대시가 발동합니다. 비행 모드에서는 모든 단계의 드리프트 차지가 1.7배 빠르게 모입니다."
             },
             "gadget_type": "Technique Upgrade",
@@ -1047,8 +1047,8 @@
                 ]
             },
             "effect": {
-                "en": "Air Drifts curve widely in flight form + Trigger a Charge Dash in the air drift's direction upon release + 1.7x charge speed at all levels in flight form",
-                "jp": "飛行形態の空中ドリフトが大きく曲がる + ドリフト解除時、ドリフトした方向へチャージダッシュ発動 + 空中モードで全段階のチャージ速度1.7倍",
+                "en": "Air Drifts curve widely in Flight Form + Trigger a Charge Boost in the air drift's direction upon release + 1.7x charge speed at all levels in Flight Form",
+                "jp": "飛行フォームの空中ドリフトが大きく曲がる + ドリフト解除時、ドリフトした方向へチャージダッシュ発動 + 飛行フォームで全段階のチャージ速度1.7倍",
                 "kr": "비행 형태의 공중 드리프트가 크게 휘어짐 + 드리프트 해제 시 드리프트한 방향으로 차지 대시 발동 + 비행 모드에서 모든 단계의 차지 속도 1.7배"
             },
             "patch": {
@@ -1066,8 +1066,8 @@
                 "kr": "차지 점프 자유도 UP"
             },
             "description": {
-                "en": "While Charge Jumping in water form, left and right Air Tricks gain more distance. In water form, all Drift Charge levels fill 1.7x faster.",
-                "jp": "水上でチャージジャンプした時、左右入力でエアトリックを行うとその方向へ少し移動する。水上モードでは全段階のドリフトチャージが1.7倍速く溜まります。",
+                "en": "While Charge Jumping in Water Form, left and right Air Tricks gain more distance. In Water Form, all Drift Charge levels fill 1.7x faster.",
+                "jp": "水上でチャージジャンプした時、左右入力でエアトリックを行うとその方向へ少し移動する。水上フォームでは全段階のドリフトチャージが1.7倍速く溜まります。",
                 "kr": "수상 모드 중 차지 점프 중에 좌우 입력으로 에어 트릭을 하면 해당 방향으로 조금 이동합니다. 수상 모드에서는 모든 단계의 드리프트 차지가 1.7배 빠르게 모입니다."
             },
             "gadget_type": "Technique Upgrade",
@@ -1085,8 +1085,8 @@
                 ]
             },
             "effect": {
-                "en": "Increase air trick travel distance during charge jump in water mode + 1.7x charge speed at all levels in water form",
-                "jp": "水上モードのチャージジャンプ中、エアトリックの移動距離の増加 + 水上モードで全段階のチャージ速度1.7倍",
+                "en": "Increase air trick travel distance during charge jump in Water Form + 1.7x charge speed at all levels in Water Form",
+                "jp": "水上フォームのチャージジャンプ中、エアトリックの移動距離の増加 + 水上フォームで全段階のチャージ速度1.7倍",
                 "kr": "수상 모드의 차지 점프 중, 에어 트릭의 이동 거리 증가 + 수상 모드에서 모든 단계의 차지 속도 1.7배"
             },
             "patch": {
@@ -1106,7 +1106,7 @@
             "description": {
                 "en": "Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. (Top speed held for 4 seconds)",
                 "jp": "3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。（最高速度 4秒維持）",
-                "kr": "3번 이상 에어트릭을 성공하면 2초동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (최고 속도 4초 유지)"
+                "kr": "3번 이상 에어 트릭을 성공하면 2초 동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (최고 속도 4초 유지)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
@@ -1125,7 +1125,7 @@
             "effect": {
                 "en": "Upon 3 or more successful air tricks: 2-second invincibility + Lv4 Air Trick Boost",
                 "jp": "3回以上エアトリック成功時、2秒間無敵 ＋ Lv4エアトリックブースト",
-                "kr": "3번 이상 에어트릭을 성공 시, 2초동안 무적 + Lv4 에어 트릭 부스트"
+                "kr": "3번 이상 에어 트릭 성공 시 2초 동안 무적 + Lv4 에어 트릭 부스트"
             },
             "patch": {},
             "stat_table": null
@@ -1163,7 +1163,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "저스트 착지 성공 시 최고속도 상승 시간이 에어 트릭 횟수에 따라 더 길어지도록 강화 ( 0.5초 → 에어 트릭 1/2/3회 이상: 0.5/0.75/1초 )"
+                    "kr": "저스트 착지 성공 시 최고 속도 상승 시간이 에어 트릭 횟수에 따라 더 길어지도록 강화 (0.5초 → 에어 트릭 1/2/3회 이상: 0.5/0.75/1초)"
                 }
             },
             "stat_table": null
@@ -1176,7 +1176,7 @@
                 "kr": "고속 에어 트릭"
             },
             "description": {
-                "en": "Air trick speed is increased by 37.5%. ( Can be stacked with gadget effects )",
+                "en": "Air trick speed is increased by 37.5%. (Can be stacked with gadget effects)",
                 "jp": "エアトリック速度が37.5%増加します。(ガジェット効果とネスト可能)",
                 "kr": "에어 트릭 속도가 37.5% 빨라집니다. (가젯 효과와 중첩 가능)"
             },
@@ -1202,7 +1202,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "에어 트릭 회전 속도 상승 효과 조정 ( 1.25배 → 1.375배 )"
+                    "kr": "에어 트릭 회전 속도 상승 효과 조정 (1.25배 → 1.375배)"
                 }
             },
             "stat_table": null
@@ -1215,7 +1215,7 @@
                 "kr": "초고속 에어 트릭"
             },
             "description": {
-                "en": "Air trick speed is increased by 75%. ( Can be stacked with gadget effects )",
+                "en": "Air trick speed is increased by 75%. (Can be stacked with gadget effects)",
                 "jp": "エアトリック速度が75%増加します。(ガジェット効果とネスト可能)",
                 "kr": "에어 트릭 속도가 75% 빨라집니다. (가젯 효과와 중첩 가능)"
             },
@@ -1250,8 +1250,8 @@
             },
             "description": {
                 "en": "Collide with other machines to Boost. (0.5s boost, 25km/h speed boost) (Duration stacks with Collision Boost) (Note: X @thetakappa__)",
-                "jp": "他のマシーンとぶつかった時、0.5秒ダッシュし、25km/hの速度アップを得る（ぶつかりダッシュと重複時は効果時間を加算）（参考：X @thetakappa__）",
-                "kr": "다른 머신과 충돌 시, 0.5초동안 25km/h 가속합니다. (범프 대시와 중복 시 지속 시간 합산) (참고 : X @thetakappa__)"
+                "jp": "他のマシンとぶつかった時、0.5秒ダッシュし、25km/hの速度アップを得る（ぶつかりダッシュと重複時は効果時間を加算）（参考：X @thetakappa__）",
+                "kr": "다른 머신과 충돌 시, 0.5초 동안 25km/h 가속합니다. (범프 대시와 중복 시 지속 시간 합산) (참고: X @thetakappa__)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 1,
@@ -1271,7 +1271,7 @@
             "effect": {
                 "en": "When colliding with another machine, accelerate to 25 km/h for 0.5s.",
                 "jp": "他のマシンと衝突すると、0.5秒間25km/h加速",
-                "kr": "다른 머신과 충돌 시, 0.5초동안 25km/h 가속"
+                "kr": "다른 머신과 충돌 시, 0.5초 동안 25km/h 가속"
             },
             "patch": {},
             "stat_table": null
@@ -1285,8 +1285,8 @@
             },
             "description": {
                 "en": "Collide with other machines to Boost. (1.7s boost, 25km/h speed boost) (Duration stacks with Mini Collision Boost) (Note: X @thetakappa__)",
-                "jp": "他のマシーンとぶつかった時、1.7秒ダッシュし、25km/hの速度アップを得る（ぶつかりダッシュミニと重複時は効果時間を加算）（参考：X @thetakappa__）",
-                "kr": "다른 머신과 충돌 시, 1.7초동안 25km/h 가속합니다. (범프 대시 미니와 중복 시 지속 시간 합산) (참고 : X @thetakappa__)"
+                "jp": "他のマシンとぶつかった時、1.7秒ダッシュし、25km/hの速度アップを得る（ぶつかりダッシュミニと重複時は効果時間を加算）（参考：X @thetakappa__）",
+                "kr": "다른 머신과 충돌 시, 1.7초 동안 25km/h 가속합니다. (범프 대시 미니와 중복 시 지속 시간 합산) (참고: X @thetakappa__)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
@@ -1305,16 +1305,16 @@
             "effect": {
                 "en": "When colliding with another machine, accelerate to 25 km/h for 1.7s.",
                 "jp": "他のマシンと衝突すると、1.7秒間25km/h加速",
-                "kr": "다른 머신과 충돌 시, 1.7초동안 25km/h 가속"
+                "kr": "다른 머신과 충돌 시, 1.7초 동안 25km/h 가속"
             },
             "patch": {
                 "v1.3.1":{
                     "en": "Increased the duration of the Collision Boost.(0.25s → 0.5s)",
                     "jp": "ぶつかりダッシュの継続時間を長くしました。(0.25s → 0.5s)",
-                    "kr": "범프 대시 지속 시간을 늘렸습니다. ( 0.25초 → 0.5초 )"
+                    "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
-                    "kr": "대시 지속 시간 조정 ( 0.5초 → 1.7초 )"
+                    "kr": "대시 지속 시간 조정 (0.5초 → 1.7초)"
                 }
             },
             "stat_table": null
@@ -1354,7 +1354,7 @@
                 "v1.4.1":{
                     "en": "Now knocks other Machines further away. The knockback effect when racing with a \"low Power stat\" has been increased.",
                     "jp": "相手を弾き飛ばす効果を強化しました。特に「自分のパワーが低い」状態で使った時の効果を強化しています。",
-                    "kr": "상대를 튕겨 내는 효과를 강화했습니다. 특히 「자신의 파워가 낮은」상태에서 사용했을 때의 효과를 강화했습니다."
+                    "kr": "상대를 튕겨 내는 효과를 강화했습니다. 특히 '자신의 파워가 낮은' 상태에서 사용했을 때의 효과를 강화했습니다."
                 }
             },
             "stat_table": null
@@ -1369,9 +1369,9 @@
                 "kr": "퍼스트 패스트 차지 미니"
             },
             "description": {
-                "en": "Level 1 Drift Charge fills 20% faster. (Note: X @thetakappa__)",
+                "en": "Lv1 Drift Charge fills 20% faster. (Note: X @thetakappa__)",
                 "jp": "ドリフト時のチャージ1段階目を20%高速化する（参考：X @thetakappa__）",
-                "kr": "드리프트 차지 1단계가 20% 빨리 채워집니다. (참고 : X @thetakappa__)"
+                "kr": "드리프트 차지 1단계가 20% 빨리 채워집니다. (참고: X @thetakappa__)"
             },
             "gadget_type": "Charge Upgrade",
             "slots": 1,
@@ -1389,7 +1389,7 @@
                 ]
             },
             "effect": {
-                "en": "Increase the speed of Level 1 Drift Charge by 20%.",
+                "en": "Increase the speed of Lv1 Drift Charge by 20%.",
                 "jp": "1段階ドリフトチャージ速度20%増加",
                 "kr": "1단계 드리프트 차지 속도를 20% 증가"
             },
@@ -1404,7 +1404,7 @@
                 "kr": "퍼스트 패스트 차지"
             },
             "description": {
-                "en": "Level 1 Drift Charge fills 70% faster.",
+                "en": "Lv1 Drift Charge fills 70% faster.",
                 "jp": "ドリフト時のチャージ1段階目を70%高速化する",
                 "kr": "드리프트 차지 1단계가 70% 빨리 채워집니다."
             },
@@ -1423,13 +1423,13 @@
                 ]
             },
             "effect": {
-                "en": "Increase the speed of Level 1 Drift Charge by 70%.",
+                "en": "Increase the speed of Lv1 Drift Charge by 70%.",
                 "jp": "1段階ドリフトチャージ速度70%増加",
                 "kr": "1단계 드리프트 차지 속도를 70% 증가"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "차지 속도 조정 ( 1.4배 → 1.7배 )\n의도치 않게 효과가 약해지던 오류 수정"
+                    "kr": "차지 속도 조정 (1.4배 → 1.7배)\n의도치 않게 효과가 약해지던 오류 수정"
                 }
             },
             "stat_table": null
@@ -1442,7 +1442,7 @@
                 "kr": "세컨드 패스트 차지"
             },
             "description": {
-                "en": "Level 2 Drift Charge fills 50% faster.",
+                "en": "Lv2 Drift Charge fills 50% faster.",
                 "jp": "ドリフト時のチャージ2段階目を50%高速化する",
                 "kr": "드리프트 차지 2단계가 50% 빨리 채워집니다."
             },
@@ -1461,7 +1461,7 @@
                 ]
             },
             "effect": {
-                "en": "Increase the speed of Level 2 Drift Charge by 50%.",
+                "en": "Increase the speed of Lv2 Drift Charge by 50%.",
                 "jp": "2段階ドリフトチャージ速度50%増加",
                 "kr": "2단계 드리프트 차지 속도를 50% 증가"
             },
@@ -1476,7 +1476,7 @@
                 "kr": "서드 패스트 차지"
             },
             "description": {
-                "en": "Level 3 Drift Charge fills 50% faster.",
+                "en": "Lv3 Drift Charge fills 50% faster.",
                 "jp": "ドリフト時のチャージ3段階目を50%高速化する",
                 "kr": "드리프트 차지 3단계가 50% 빨리 채워집니다."
             },
@@ -1495,7 +1495,7 @@
                 ]
             },
             "effect": {
-                "en": "Increase the speed of Level 3 Drift Charge by 50%.",
+                "en": "Increase the speed of Lv3 Drift Charge by 50%.",
                 "jp": "3段階ドリフトチャージ速度50%増加",
                 "kr": "3단계 드리프트 차지 속도를 50% 증가"
             },
@@ -1510,7 +1510,7 @@
                 "kr": "포스 패스트 차지"
             },
             "description": {
-                "en": "Adds a 4th level to Drift Charge, and Level 4 Drift Charge fills 70% faster.",
+                "en": "Adds a 4th level to Drift Charge, and Lv4 Drift Charge fills 70% faster.",
                 "jp": "Lv4ドリフトを追加し、ドリフト時のチャージ4段階目を70%高速化する",
                 "kr": "4단계 드리프트가 추가되며, 드리프트 차지 4단계가 70% 빨리 채워집니다."
             },
@@ -1529,7 +1529,7 @@
                 ]
             },
             "effect": {
-                "en": "Adds a 4th level to Drift Charge. Increase the speed of Level 4 Drift Charge by 70%.",
+                "en": "Adds a 4th level to Drift Charge. Increase the speed of Lv4 Drift Charge by 70%.",
                 "jp": "Lv4ドリフトを追加。4段階ドリフトチャージ速度70%増加",
                 "kr": "4단계 드리프트 추가. 4단계 드리프트 차지 속도를 70% 증가"
             },
@@ -1544,7 +1544,7 @@
                 "kr": "얼티밋 차지"
             },
             "description": {
-                "en": "Adds a 4th level to Drift Charge. Become invincible when using a Charge Level 4 Boost. (1.5 seconds)",
+                "en": "Adds a 4th level to Drift Charge. Become invincible when using a Lv4 Charge Boost. (1.5 seconds)",
                 "jp": "Lv4ドリフトを追加。Lv4ドリフトチャージを使用すると、約1.5秒間無敵になります。",
                 "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (최고 속도 4초 유지), 발동 중 약 1.5초 동안 무적입니다."
             },
@@ -1563,7 +1563,7 @@
                 ]
             },
             "effect": {
-                "en": "Adds a 4th level to Drift Charge. Become invincible while Level 4 Boost. (1.5 seconds)",
+                "en": "Adds a 4th level to Drift Charge. Become invincible while Lv4 Boost. (1.5 seconds)",
                 "jp": "Lv4ドリフトを追加。 Lv4ダッシュを使用すると、約1.5秒間無敵。",
                 "kr": "4단계 드리프트 추가. 4단계 대시 시, 1.5초간 무적"
             },
@@ -1571,7 +1571,7 @@
                 "v1.3.1":{
                     "en": "Reduced the invincibility duration. (3s → 1.5s)",
                     "jp": "無敵時間を短くしました。(3s → 1.5s)",
-                    "kr": "무적 시간을 줄였습니다. ( 3초 → 1.5초 )"
+                    "kr": "무적 시간을 줄였습니다. (3초 → 1.5초)"
                 },
                 "v2.0.0":{
                     "en": "Lv4 charge lighting effect is now exclusive to Ultimate Charge.",
@@ -1589,7 +1589,7 @@
                 "kr": "사이클론 차지 대시"
             },
             "description": {
-                "en": "Adds a 4th level to Drift Charge. Charge Level 4 Boosts are faster and last longer (top speed held for 4 seconds), and negate offroad (slowdown zones).",
+                "en": "Adds a 4th level to Drift Charge. Lv4 Charge Boosts are faster and last longer (top speed held for 4 seconds), and negate runoff (slowdown zones).",
                 "jp": "Lv4ドリフトを追加。Lv4ドリフトチャージのダッシュは速く持続時間が長くなり（最高速度4秒維持）、減速エリアを無効化します。",
                 "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (최고 속도 4초 유지), 발동 중 감속 구역(런 오프)을 무효화합니다."
             },
@@ -1608,7 +1608,7 @@
                 ]
             },
             "effect": {
-                "en": "Adds a 4th level to Drift Charge. Lv4 Drift Boosts negate offroad.",
+                "en": "Adds a 4th level to Drift Charge. Lv4 Drift Boosts negate runoff.",
                 "jp": "Lv4ドリフトを追加。Lv4ダッシュ時、減速エリア無効。",
                 "kr": "4단계 드리프트 추가. 4단계 대시 시, 감속 구역 무시"
             },
@@ -1624,8 +1624,8 @@
             },
             "description": {
                 "en": "Releasing the drift immediately after charging grants a momentary +40km/h boost and +10km/h Additional Speed for 1.0 seconds, on top of the drift boost acceleration. (Based on Sonic Speed)",
-                "jp": "チャージ直後にドリフトを解除した際、ドリフトブースト加速に加えて、瞬間的な+40km/hのブースト加速と1.0秒間+10km/hの追加速度を付与します。（ソニックスピード基準）",
-                "kr": "차지 즉시 드리프트를 해제하였을 때, 드리프트 부스트 가속에 더해 순간 +40km/h 부스트 가속과 1.0초 동안 +10km/h 추가 속도를 부여합니다. (소닉 스피드 기준)"
+                "jp": "チャージ直後にドリフトを解除した際、ドリフトチャージダッシュ加速に加えて、瞬間的な+40km/hのブースト加速と1.0秒間+10km/hの追加速度を付与します。（ソニックスピード基準）",
+                "kr": "차지 즉시 드리프트를 해제하였을 때, 드리프트 차지 대시 가속에 더해 순간 +40km/h 부스트 가속과 1.0초 동안 +10km/h 추가 속도를 부여합니다. (소닉 스피드 기준)"
             },
             "gadget_type": "Charge Upgrade",
             "slots": 2,
@@ -1648,12 +1648,12 @@
             },
             "patch": {
                 "v1.4.1":{
-                    "en": "Slightly increased the duration of the boost caused by a perfect charge. ( ?? → 0.5s )",
-                    "jp": "ジャスト解放成功時に発生する加速効果の持続時間を、わずかに延長しました。( ?? → 0.5秒 )",
-                    "kr": "타이밍을 맞춰 해제에 성공하면 발생하는 가속 효과의 지속 시간이 조금 연장되었습니다. ( ?? → 0.5초 )"
+                    "en": "Slightly increased the duration of the boost caused by a perfect charge. (?? → 0.5s)",
+                    "jp": "ジャスト解放成功時に発生する加速効果の持続時間を、わずかに延長しました。(?? → 0.5秒)",
+                    "kr": "타이밍을 맞춰 해제에 성공하면 발생하는 가속 효과의 지속 시간이 조금 연장되었습니다. (?? → 0.5초)"
                 },
                 "v2.0.0": {
-                    "kr": "저스트 차지 대시 성공 시 최고속도 상승 시간 조정 ( 0.5초 → 1.0초 )"
+                    "kr": "저스트 차지 대시 성공 시 최고 속도 상승 시간 조정 (0.5초 → 1.0초)"
                 }
             },
             "stat_table": null
@@ -1701,7 +1701,7 @@
             },
             "description": {
                 "en": "Drift becomes slippery, but charge speed increases by 30% at all levels from Lv1 to Lv4. (Land form only; stacks with various Fast Charge gadgets)",
-                "jp": "ドリフトが滑るようになる代わりに、Lv1～Lv4全ての段階でチャージ速度が30%増加します。（地上モード限定、各種ファストチャージと重複可能）",
+                "jp": "ドリフトが滑るようになる代わりに、Lv1～Lv4全ての段階でチャージ速度が30%増加します。（地上フォーム限定、各種ファストチャージと重複可能）",
                 "kr": "드리프트가 미끄러지게 되는 대신에 Lv1~Lv4까지 모든 단계에서 충전 속도가 30% 증가합니다. (지상 모드 한정, 각종 패스트 차지와 중복 가능)"
             },
             "gadget_type": "Charge Upgrade",
@@ -1720,7 +1720,7 @@
             },
             "effect": {
                 "en": "Drift becomes slippery, but Drift charge speed increases by 30%. (Land form only)",
-                "jp": "ドリフトが滑る代わりに、ドリフトチャージ速度30%増加（地上モード限定）",
+                "jp": "ドリフトが滑る代わりに、ドリフトチャージ速度30%増加（地上フォーム限定）",
                 "kr": "드리프트가 미끄러워지는 대신, 드리프트 차지 속도 30% 증가 (지상 모드 한정)"
             },
             "patch": {
@@ -1739,7 +1739,7 @@
             },
             "description": {
                 "en": "While drifting, you decelerate by 10km/h, but charge speed increases by 70% at all levels from Lv1 to Lv4. (Land form only; stacks with various Fast Charge gadgets)",
-                "jp": "ドリフト中に10km/h減速してしまう代わりに、Lv1～Lv4全ての段階でチャージ速度が70%増加します。（地上モード限定、各種ファストチャージと重複可能）",
+                "jp": "ドリフト中に10km/h減速してしまう代わりに、Lv1～Lv4全ての段階でチャージ速度が70%増加します。（地上フォーム限定、各種ファストチャージと重複可能）",
                 "kr": "드리프트중에 10km/h 감속해 버리는 대신에 Lv1~Lv4까지 모든 단계에서 충전 속도가 70% 증가합니다. (지상 모드 한정, 각종 패스트 차지와 중복 가능)"
             },
             "gadget_type": "Charge Upgrade",
@@ -1758,7 +1758,7 @@
             },
             "effect": {
                 "en": "While drifting, decelerate by 10km/h, but Drift charge speed increases by 70%. (Land form only)",
-                "jp": "ドリフトすると10km/h減速する代わりに、ドリフトチャージ速度70%増加（地上モード限定）",
+                "jp": "ドリフトすると10km/h減速する代わりに、ドリフトチャージ速度70%増加（地上フォーム限定）",
                 "kr": "드리프트하면 10km/h 감속하는 대신, 드리프트 차지 속도 70% 증가 (지상 모드 한정)"
             },
             "patch": {
@@ -1768,7 +1768,7 @@
                     "kr": "드리프트를 하지 않아도 약간의 감속이 발생하는 오류를 수정했습니다."
                 },
                 "v2.0.0": {
-                    "kr": "차지 속도 조정 ( 1.5배 → 1.7배 )"
+                    "kr": "차지 속도 조정 (1.5배 → 1.7배)"
                 }
             },
             "stat_table": null
@@ -2101,8 +2101,8 @@
             },
             "description": {
                 "en": "Slightly increases Speed. Speed Machines get additional stat adjustments. (If two of the same type of tuner are equipped, the effect will be duplicated.)",
-                "jp": "スピードをわずかに上げる。スピードマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "스피드를 약간 올립니다. 스피드 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "スピードをわずかに上げる。スピードマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "스피드를 약간 올립니다. 스피드 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2120,8 +2120,8 @@
             },
             "effect": {
                 "en": "Increase speed by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけスピード増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 스피드 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけスピード増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 스피드 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2130,7 +2130,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2159,8 +2159,8 @@
             },
             "description": {
                 "en": "Slightly increases Speed. Speed Machines get additional stat adjustments.",
-                "jp": "スピードをわずかに上げる。スピードマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "스피드를 약간 올립니다. 스피드 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "スピードをわずかに上げる。スピードマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "스피드를 약간 올립니다. 스피드 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2178,8 +2178,8 @@
             },
             "effect": {
                 "en": "Increase speed by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけスピード増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 스피드 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけスピード増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 스피드 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2188,7 +2188,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2217,8 +2217,8 @@
             },
             "description": {
                 "en": "Slightly increases Acceleration. Acceleration Machines get additional stat adjustments.",
-                "jp": "アクセルをわずかに上げる。アクセルマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "액셀을 약간 올립니다. 액셀 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "アクセルをわずかに上げる。アクセルマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "액셀을 약간 올립니다. 액셀 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2236,8 +2236,8 @@
             },
             "effect": {
                 "en": "Increase acceleration by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけアクセル増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 액셀 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけアクセル増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 액셀 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2246,7 +2246,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2275,8 +2275,8 @@
             },
             "description": {
                 "en": "Slightly increases Acceleration. Acceleration Machines get additional stat adjustments.",
-                "jp": "アクセルをわずかに上げる。アクセルマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "액셀을 약간 올립니다. 액셀 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "アクセルをわずかに上げる。アクセルマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "액셀을 약간 올립니다. 액셀 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2294,8 +2294,8 @@
             },
             "effect": {
                 "en": "Increase acceleration by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけアクセル増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 액셀 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけアクセル増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 액셀 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2304,7 +2304,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2333,8 +2333,8 @@
             },
             "description": {
                 "en": "Slightly increases Handling. Handling Machines get additional stat adjustments.",
-                "jp": "ハンドリングをわずかに上げる。ハンドリングマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "핸들링을 약간 올립니다. 핸들링 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "ハンドリングをわずかに上げる。ハンドリングマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "핸들링을 약간 올립니다. 핸들링 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2352,8 +2352,8 @@
             },
             "effect": {
                 "en": "Increase handling by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけハンドリング増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 핸들링 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけハンドリング増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 핸들링 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2362,7 +2362,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2391,8 +2391,8 @@
             },
             "description": {
                 "en": "Slightly increases Handling. Handling Machines get additional stat adjustments.",
-                "jp": "ハンドリングをわずかに上げる。ハンドリングマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "핸들링을 약간 올립니다. 핸들링 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "ハンドリングをわずかに上げる。ハンドリングマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "핸들링을 약간 올립니다. 핸들링 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2410,8 +2410,8 @@
             },
             "effect": {
                 "en": "Increase handling by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけハンドリング増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 핸들링 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけハンドリング増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 핸들링 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2420,7 +2420,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2449,8 +2449,8 @@
             },
             "description": {
                 "en": "Slightly increases Power. Power Machines get additional stat adjustments.",
-                "jp": "パワーをわずかに上げる。パワーマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "파워를 약간 올립니다. 파워 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "パワーをわずかに上げる。パワーマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "파워를 약간 올립니다. 파워 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2468,8 +2468,8 @@
             },
             "effect": {
                 "en": "Increase power by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけパワー増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 파워 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけパワー増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 파워 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2478,7 +2478,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2507,8 +2507,8 @@
             },
             "description": {
                 "en": "Slightly increases Power. Power Machines get additional stat adjustments.",
-                "jp": "パワーをわずかに上げる。パワーマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "파워를 약간 올립니다. 파워 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "パワーをわずかに上げる。パワーマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "파워를 약간 올립니다. 파워 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2526,8 +2526,8 @@
             },
             "effect": {
                 "en": "Increase power by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけパワー増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 파워 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけパワー増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 파워 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2536,7 +2536,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2565,8 +2565,8 @@
             },
             "description": {
                 "en": "Slightly increases Boost. Boost Machines get additional stat adjustments.",
-                "jp": "ダッシュをわずかに上げる。ダッシュマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "대시를 약간 올립니다. 대시 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "ダッシュをわずかに上げる。ダッシュマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "대시를 약간 올립니다. 대시 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2584,8 +2584,8 @@
             },
             "effect": {
                 "en": "Increase boost by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけダッシュ増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 대시 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけダッシュ増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 대시 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2594,7 +2594,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2623,8 +2623,8 @@
             },
             "description": {
                 "en": "Slightly increases Boost. Boost Machines get additional stat adjustments.",
-                "jp": "ダッシュをわずかに上げる。ダッシュマシーンは追加のステータス調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
-                "kr": "대시를 약간 올립니다. 대시 머신은 추가 스탯 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
+                "jp": "ダッシュをわずかに上げる。ダッシュマシンは追加のパラメータ調整を受ける。(同系統のチューンを2つ装備すると効果が重複する。)",
+                "kr": "대시를 약간 올립니다. 대시 머신은 추가 파라미터 조정을 받습니다. (동일 종류의 튠을 2개 장착하면 효과가 중복됩니다.)"
             },
             "gadget_type": "Stat Upgrade",
             "slots": 1,
@@ -2642,8 +2642,8 @@
             },
             "effect": {
                 "en": "Increase boost by specified number (stat change when wearing the same type of machine)",
-                "jp": "指定された数値だけダッシュ増加 (同じタイプのマシン使用時はパラメーター変化)",
-                "kr": "지정된 수치만큼 대시 증가 ( 동일한 종류의 머신 착용 시 스탯 변화 )"
+                "jp": "指定された数値だけダッシュ増加 (同じタイプのマシン使用時はパラメータ変化)",
+                "kr": "지정된 수치만큼 대시 증가 (같은 타입 머신 사용 시 파라미터 변화)"
             },
             "patch": {
                 "v1.4.1": {
@@ -2652,7 +2652,7 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
-                    "kr": "머신 타입 불일치 시 스탯 상승량 조정 ( +8 → +15 )"
+                    "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
             "stat_table": {
@@ -2683,7 +2683,7 @@
             },
             "description": {
                 "en": "Gain +7 in all stats each time you take damage. (Upgrade Effect is applied)",
-                "jp": "ダメージを受けた時、全パラメーター +7。(アップグレード効果が適用されます.)",
+                "jp": "ダメージを受けた時、全パラメータ +7。(アップグレード効果が適用されます.)",
                 "kr": "대미지를 받을 때마다 모든 파라미터 +7. (업그레이드 이펙트가 적용됩니다.)"
             },
             "gadget_type": "Power Up",
@@ -2702,7 +2702,7 @@
             },
             "effect": {
                 "en": "Gain +7 in all stats each time you take damage.",
-                "jp": "ダメージを受けた時、全パラメーター +7",
+                "jp": "ダメージを受けた時、全パラメータ +7",
                 "kr": "대미지를 받을 때마다 모든 파라미터 +7"
             },
             "patch": {},
@@ -2725,7 +2725,7 @@
             },
             "description": {
                 "en": "Gain +7 in all stats each time you get land an item hit. (Upgrade Effect is applied)",
-                "jp": "アイテムヒット的中時、全パラメーター +7。(アップグレード効果が適用されます.)",
+                "jp": "アイテムヒット的中時、全パラメータ +7。(アップグレード効果が適用されます.)",
                 "kr": "아이템 명중 적중 시 모든 파라미터 +7. (업그레이드 이펙트가 적용됩니다.)"
             },
             "gadget_type": "Power Up",
@@ -2744,7 +2744,7 @@
             },
             "effect": {
                 "en": "Gain +7 in all stats each time you get land an item hit.",
-                "jp": "アイテムヒット的中時、全パラメーター +7",
+                "jp": "アイテムヒット的中時、全パラメータ +7",
                 "kr": "아이템 명중 적중 시 모든 파라미터 +7"
             },
             "patch": {},
@@ -2767,7 +2767,7 @@
             },
             "description": {
                 "en": "Gain +1 in all stats each time you bump another player. (Upgrade Effect is applied)",
-                "jp": "他のレーサーとぶつかるごとに全パラメーター +1。(アップグレード効果が適用されます.)",
+                "jp": "他のレーサーとぶつかるごとに全パラメータ +1。(アップグレード効果が適用されます.)",
                 "kr": "다른 레이서와 충돌할 때마다 모든 파라미터 +1. (업그레이드 이펙트가 적용됩니다.)"
             },
             "gadget_type": "Power Up",
@@ -2786,7 +2786,7 @@
             },
             "effect": {
                 "en": "Gain +1 in all stats each time you bump another player.",
-                "jp": "他のレーサーとぶつかるごとに全パラメーター +1",
+                "jp": "他のレーサーとぶつかるごとに全パラメータ +1",
                 "kr": "다른 레이서와 충돌할 때마다 모든 파라미터 +1"
             },
             "patch": {},
@@ -2809,7 +2809,7 @@
             },
             "description": {
                 "en": "Gain +1 in all stats each time you gain 15 rings. (Upgrade Effect is applied)",
-                "jp": "リングを15個獲得するごとに全パラメーター +1。(アップグレード効果が適用されます.)",
+                "jp": "リングを15個獲得するごとに全パラメータ +1。(アップグレード効果が適用されます.)",
                 "kr": "링을 15개 획득할 때마다 모든 파라미터 +1. (업그레이드 이펙트가 적용됩니다.)"
             },
             "gadget_type": "Power Up",
@@ -2828,24 +2828,24 @@
             },
             "effect": {
                 "en": "Gain +1 in all stats each time you gain 15 rings.",
-                "jp": "リングを15個獲得するごとに全パラメーター +1",
+                "jp": "リングを15個獲得するごとに全パラメータ +1",
                 "kr": "링을 15개 획득할 때마다 모든 파라미터 +1."
             },
             "time_trial": {
                 "description": {
                     "en": "Gain +1 in all stats each time you gain 10 rings. (Upgrade Effect is applied)",
-                    "jp": "リングを10個獲得するごとに全パラメーター +1。(アップグレード効果が適用されます.)",
+                    "jp": "リングを10個獲得するごとに全パラメータ +1。(アップグレード効果が適用されます.)",
                     "kr": "링을 10개 획득할 때마다 모든 파라미터 +1. (업그레이드 이펙트가 적용됩니다.)"
                 },
                 "effect": {
                     "en": "Gain +1 in all stats each time you gain 10 rings.",
-                    "jp": "リングを10個獲得するごとに全パラメーター +1",
+                    "jp": "リングを10個獲得するごとに全パラメータ +1",
                     "kr": "링을 10개 획득할 때마다 모든 파라미터 +1."
                 }
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "진화에 필요한 링 개수 조정 ( 10개 → 15개 )\n타임 트라이얼에서는 기존과 동일 ( 10개 )"
+                    "kr": "진화에 필요한 링 개수 조정 (10개 → 15개)\n타임 트라이얼에서는 기존과 동일 (10개)"
                 }
             },
             "stat_table": {
@@ -2867,8 +2867,8 @@
             },
             "description": {
                 "en": "+20 to all stats during Lap 1.",
-                "jp": "LAP1の間、すべてのパラメータを+20。",
-                "kr": "LAP 1 동안 모든 스탯을 20 올립니다."
+                "jp": "LAP 1の間、すべてのパラメータを+20。",
+                "kr": "LAP 1 동안 모든 파라미터를 20 올립니다."
             },
             "gadget_type": "Power Up",
             "slots": 1,
@@ -2886,15 +2886,15 @@
                 ]
             },
             "effect": {
-                "en": "All stat +20 (during LAP 1)",
-                "jp": "全パラメーター +20 ( LAP 1 の間 )",
-                "kr": "모든 스탯 +20 ( LAP 1 동안 )"
+                "en": "All stats +20 (during Lap 1)",
+                "jp": "全パラメータ +20 (LAP 1の間)",
+                "kr": "모든 파라미터 +20 (LAP 1 동안)"
             },
             "patch": {
                 "v1.4.1":{
-                    "en": "All stat bonus increased ( +10 → +20 )",
-                    "jp": "すべてのパラメータの上昇値を強化 ( +10 → +20 )",
-                    "kr": "모든 성능 상승치 상향 ( +10 → +20 )"
+                    "en": "All stat bonus increased (+10 → +20)",
+                    "jp": "すべてのパラメータの上昇値を強化 (+10 → +20)",
+                    "kr": "모든 성능 상승치 상향 (+10 → +20)"
                 }
             },
             "stat_table": {
@@ -2916,8 +2916,8 @@
             },
             "description": {
                 "en": "+60 to all stats during Lap 1.",
-                "jp": "LAP1の間、すべてのパラメータを+60。",
-                "kr": "LAP 1 동안 모든 스탯을 60 올립니다."
+                "jp": "LAP 1の間、すべてのパラメータを+60。",
+                "kr": "LAP 1 동안 모든 파라미터를 60 올립니다."
             },
             "gadget_type": "Power Up",
             "slots": 2,
@@ -2934,15 +2934,15 @@
                 ]
             },
             "effect": {
-                "en": "All stat +60 (during LAP 1)",
-                "jp": "全パラメーター +60 ( LAP 1 の間 )",
-                "kr": "모든 스탯 +60 ( LAP 1 동안 )"
+                "en": "All stats +60 (during Lap 1)",
+                "jp": "全パラメータ +60 (LAP 1の間)",
+                "kr": "모든 파라미터 +60 (LAP 1 동안)"
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "All stat bonus increased ( +20 → +60 )",
-                    "jp": "すべてのパラメータの上昇値を強化 ( +20 → +60 )",
-                    "kr": "모든 성능 상승치 상향 ( +20 → +60 )"
+                    "en": "All stat bonus increased (+20 → +60)",
+                    "jp": "すべてのパラメータの上昇値を強化 (+20 → +60)",
+                    "kr": "모든 성능 상승치 상향 (+20 → +60)"
                 }
             },
             "stat_table": {
@@ -2963,9 +2963,9 @@
                 "kr": "슬로 스타터"
             },
             "description": {
-                "en": "+20 to all stats during Lap 3.",
-                "jp": "LAP3の間、すべてのパラメータを+20。",
-                "kr": "LAP 3 동안 모든 스탯을 20 올립니다."
+                "en": "+20 to all stats during Final Lap.",
+                "jp": "ファイナルラップの間、すべてのパラメータを+20。",
+                "kr": "파이널 랩 동안 모든 파라미터를 20 올립니다."
             },
             "gadget_type": "Power Up",
             "slots": 2,
@@ -2982,15 +2982,15 @@
                 ]
             },
             "effect": {
-                "en": "All stat +20 (during LAP 3)",
-                "jp": "全パラメーター +20 ( LAP 3 の間 )",
-                "kr": "모든 스탯 +20 ( LAP 3 동안 )"
+                "en": "All stats +20 (during Final Lap)",
+                "jp": "全パラメータ +20 (ファイナルラップの間)",
+                "kr": "모든 파라미터 +20 (파이널 랩 동안)"
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "All stat bonus increased ( +10 → +20 )",
-                    "jp": "すべてのパラメータの上昇値を強化 ( +10 → +20 )",
-                    "kr": "모든 성능 상승치 상향 ( +10 → +20 )"
+                    "en": "All stat bonus increased (+10 → +20)",
+                    "jp": "すべてのパラメータの上昇値を強化 (+10 → +20)",
+                    "kr": "모든 성능 상승치 상향 (+10 → +20)"
                 }
             },
             "stat_table": {
@@ -3011,9 +3011,9 @@
                 "kr": "슈퍼 슬로 스타터"
             },
             "description": {
-                "en": "+60 to all stats during Lap 3.",
-                "jp": "LAP3の間、すべてのパラメータを+60。",
-                "kr": "LAP 3 동안 모든 스탯을 60 올립니다."
+                "en": "+60 to all stats during Final Lap.",
+                "jp": "ファイナルラップの間、すべてのパラメータを+60。",
+                "kr": "파이널 랩 동안 모든 파라미터를 60 올립니다."
             },
             "gadget_type": "Power Up",
             "slots": 3,
@@ -3030,15 +3030,15 @@
                 ]
             },
             "effect": {
-                "en": "All stat +60 (during LAP 3)",
-                "jp": "全パラメーター +60 ( LAP 3 の間 )",
-                "kr": "모든 스탯 +60 ( LAP 3 동안 )"
+                "en": "All stats +60 (during Final Lap)",
+                "jp": "全パラメータ +60 (ファイナルラップの間)",
+                "kr": "모든 파라미터 +60 (파이널 랩 동안)"
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "All stat bonus increased ( +20 → +60 )",
-                    "jp": "すべてのパラメータの上昇値を強化 ( +20 → +60 )",
-                    "kr": "모든 성능 상승치 상향 ( +20 → +60 )"
+                    "en": "All stat bonus increased (+20 → +60)",
+                    "jp": "すべてのパラメータの上昇値を強化 (+20 → +60)",
+                    "kr": "모든 성능 상승치 상향 (+20 → +60)"
                 }
             },
             "stat_table": {
@@ -3063,7 +3063,7 @@
             "description": {
                 "en": "When hit by 'Rocket Punch', 'Homing Punch', 'Slicer', you lose one item instead of taking damage. (If you have no items, you will take damage normally.)",
                 "jp": "'ロケットパンチ'、'ホーミングパンチ'、'カッター'の攻撃を受けた際、ダメージを受ける代わりにアイテムを1つ失います。（アイテムを持っていない場合は通常通りダメージを受けます。）",
-                "kr": "'로켓 펀치', '호밍 펀치', '커터'의 공격을 받았을 때, 아이템을 하나 잃는 것으로 대미지를 받는 것을 대신합니다.(아이템이 없는 경우에는 정상적으로 대미지를 받습니다.)"
+                "kr": "「로켓 펀치」, 「호밍 펀치」, 「커터」의 공격을 받았을 때, 아이템을 하나 잃는 것으로 대미지를 받는 것을 대신합니다.(아이템이 없는 경우에는 정상적으로 대미지를 받습니다.)"
             },
             "gadget_type": "Support",
             "slots": 2,
@@ -3082,7 +3082,7 @@
             "effect": {
                 "en": "When hit by 'Rocket Punch', 'Homing Punch', or 'Slicer', lose 1 item instead of taking damage",
                 "jp": "「ロケットパンチ, ホーミングパンチ, カッター」の攻撃を受けた際、アイテムを1つ失うことでダメージを無効化",
-                "kr": "'로켓 펀치', '호밍 펀치', '커터'의 공격을 받았을 때, 아이템 1개 잃기로 대미지를 대체"
+                "kr": "「로켓 펀치」, 「호밍 펀치」, 「커터」의 공격을 받았을 때, 아이템 1개 잃기로 대미지를 대체"
             },
             "patch": {},
             "stat_table": null
@@ -3154,7 +3154,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "피격 후 무적 시간 조정 ( 8초 → 10초 )"
+                    "kr": "피격 후 무적 시간 조정 (8초 → 10초)"
                 }
             },
             "stat_table": null
@@ -3249,7 +3249,7 @@
             "description": {
                 "en": "After falling off course, get a 'Double Boost'. (Can get 2 Double Boost items if you use the Damage Support Kit simultaneously.)",
                 "jp": "コースから落下した後、'ダブルブースト'を獲得する。(ダメージサポートキットと重複すると、'ダブルブースト'を2つ獲得できる。)",
-                "kr": "코스에서 떨어져서 복귀하면 '더블 부스트'를 획득합니다. (대미지 서포트 키트와 중복해 '더블 부스트' 2개 획득 가능)"
+                "kr": "코스에서 떨어져서 복귀하면 「더블 부스트」를 획득합니다. (대미지 서포트 키트와 중복해 「더블 부스트」 2개 획득 가능)"
             },
             "gadget_type": "Support",
             "slots": 1,
@@ -3268,7 +3268,7 @@
             "effect": {
                 "en": "Get a 'Double Boost' when falling off course",
                 "jp": "コースから落下した後、'ダブルブースト'獲得",
-                "kr": "코스에서 떨어지면 '더블 부스트' 획득"
+                "kr": "코스에서 떨어지면 「더블 부스트」 획득"
             },
             "patch": {
                 "v2.0.0": {
@@ -3372,8 +3372,8 @@
             },
             "description": {
                 "en": "Become invincible for some time when the race 3rd lap. (20 seconds)",
-                "jp": "レースのLAP3開始時、約20秒間無敵状態になります。",
-                "kr": "레이스의 LAP 3 시작 시, 20초 동안 무적 상태가 됩니다."
+                "jp": "レースのファイナルラップ開始時、約20秒間無敵状態になります。",
+                "kr": "레이스의 파이널 랩 시작 시, 20초 동안 무적 상태가 됩니다."
             },
             "gadget_type": "Support",
             "slots": 2,
@@ -3391,8 +3391,8 @@
             },
             "effect": {
                 "en": "Become invincible for 20 seconds when the 3rd lap starts",
-                "jp": "LAP3開始時、20秒 無敵",
-                "kr": "LAP 3 시작 시, 20초 동안 무적"
+                "jp": "ファイナルラップ開始時、20秒 無敵",
+                "kr": "파이널 랩 시작 시, 20초 동안 무적"
             },
             "patch": {},
             "stat_table": null
@@ -3441,7 +3441,7 @@
             "description": {
                 "en": "Prevents items from being dropped. (Does not apply to 'Item frenzy time' and item loss caused by 'Substitute Item'), Item redistribution by Dark Chao only applies to empty item slots.",
                 "jp": "カッターやスライムなどによるアイテムロストを防ぐガジェット。(無限アイテムフィーバー, 「みがわりアイテム」によるアイテムロストには適用されません。), ダークチャオによるアイテムの再分配は、空のアイテムスロットに対してのみ行われます。",
-                "kr": "커터나 슬라임, 웨이트 등에 의해 아이템이 떨어지지 않도록 합니다. 무한 아이템 피버, 「디코이 아이템」에 의한 소실에는 적용되지 않습니다. 다크챠오에 의한 아이템 재분배는 빈 아이템 슬롯에 대해서만 이루어집니다."
+                "kr": "커터·슬라임·웨이트 등의 공격을 받아도 아이템을 떨어뜨리지 않습니다. 무한 아이템 피버나 「디코이 아이템」의 효과로 아이템이 사라지는 경우에는 적용되지 않으며, 「다크챠오」의 아이템 재분배는 빈 아이템 슬롯에만 적용됩니다."
             },
             "gadget_type": "Support",
             "slots": 2,
@@ -3466,7 +3466,7 @@
                 "v1.4.1":{
                     "en": "Changed so that when attacked by Dark Chao, only empty item slots are affected.\nChanged to prevent losing items from 'an attack locked on to you'.\n*This Gadget's effect does not apply to forced item changes caused by Boost Frenzy.",
                     "jp": "ダークチャオを受けたとき、アイテムスロットが空いているところだけ抽選するように変更しました。\n「プレイヤーの頭上に出る赤いリングの攻撃」によるアイテムロストを防げるように変更しました。\n※「ブーストフィーバー」によるアイテム強制変更には効果が適用されません。",
-                    "kr": "다크챠오의 공격을 받으면 빈 아이템 슬롯에서만 추첨이 진행되도록 변경했습니다.\n'플레이어 위에 출현하는 레드 링의 공격'으로 아이템 소실을 방어 가능하도록 변경했습니다.\n※'부스트 피버'에 의한 아이템 강제 변경에는 효과가 적용되지 않습니다."
+                    "kr": "「다크챠오」의 공격을 받으면 빈 아이템 슬롯에서만 추첨이 진행되도록 변경했습니다.\n'플레이어 위에 출현하는 레드 링의 공격'으로 아이템을 잃는 것도 방어할 수 있도록 변경했습니다.\n※ 「부스트 피버」의 아이템 강제 변경에는 효과가 적용되지 않습니다."
                 }
             },
             "stat_table": null
@@ -3479,9 +3479,9 @@
                 "kr": "퀵 리커버"
             },
             "description": {
-                "en": "Hit stun after being attacked is shortened by 92%. (Normal hit stun 7f, 6f for Acceleration type) (Note: X @thetakappa__)",
+                "en": "Hit stun after being attacked is shortened by 92%. (Normal hit stun 7f, 6f for Acceleration Type) (Note: X @thetakappa__)",
                 "jp": "攻撃を受けた後の被弾硬直時間が92%短縮される。(通常被弾時の硬直時間 7f、アクセルタイプは6f)（参考：X @thetakappa__）",
-                "kr": "공격을 받은 후 피격 경직 시간이 92% 단축됩니다. (일반 피격 시 경직 시간 7f, 액셀 타입은 6f) (참고 : X @thetakappa__)"
+                "kr": "공격을 받은 후 피격 경직 시간이 92% 단축됩니다. (일반 피격 시 경직 시간 7f, 액셀 타입은 6f) (참고: X @thetakappa__)"
             },
             "gadget_type": "Support",
             "slots": 3,
@@ -3498,7 +3498,7 @@
                 ]
             },
             "effect": {
-                "en": "92% shorter hit stun (7f, 6f for Acceleration type)",
+                "en": "92% shorter hit stun (7f, 6f for Acceleration Type)",
                 "jp": "被弾硬直時間92%短縮 (7f、アクセルタイプ6f)",
                 "kr": "피격 경직 시간 92% 단축 (7f, 액셀 타입 6f)"
             },
@@ -3519,9 +3519,9 @@
                 "kr": "퀵 리커버 미니"
             },
             "description": {
-                "en": "Hit stun after being attacked is shortened by 40%. (Normal hit stun 55f, 26f for Acceleration type) (Note: X @thetakappa__)",
+                "en": "Hit stun after being attacked is shortened by 40%. (Normal hit stun 55f, 26f for Acceleration Type) (Note: X @thetakappa__)",
                 "jp": "攻撃を受けた後の被弾硬直時間が40%短縮される。(通常被弾時の硬直時間 55f、アクセルタイプは26f)（参考：X @thetakappa__）",
-                "kr": "공격을 받은 후 피격 경직 시간이 40% 단축됩니다. (일반 피격 시 경직 시간 55f, 액셀 타입은 26f) (참고 : X @thetakappa__)"
+                "kr": "공격을 받은 후 피격 경직 시간이 40% 단축됩니다. (일반 피격 시 경직 시간 55f, 액셀 타입은 26f) (참고: X @thetakappa__)"
             },
             "gadget_type": "Support",
             "slots": 1,
@@ -3539,7 +3539,7 @@
                 ]
             },
             "effect": {
-                "en": "40% shorter hit stun (55f, 26f for Acceleration type)",
+                "en": "40% shorter hit stun (55f, 26f for Acceleration Type)",
                 "jp": "被弾硬直時間40%短縮 (55f、アクセルタイプ26f)",
                 "kr": "피격 경직 시간 40% 단축 (55f, 액셀 타입 26f)"
             },
@@ -3556,7 +3556,7 @@
             "description": {
                 "en": "Reduces the number of Rings lost when taking damage by 30%. (Also halves the number of Rings lost by \"Ring Steal\")",
                 "jp": "ダメージを受けて落下するリングの数を30%減らします。「リングスティール」によるリング奪取も半分に減少します。",
-                "kr": "대미지를 받아 떨어지는 링의 개수를 30% 줄입니다. 「링 스틸」에 의한 링 손실도 절반으로 감소합니다."
+                "kr": "대미지를 받아 떨어지는 링의 개수를 30% 줄입니다. 「링 스틸」로 빼앗기는 링도 절반으로 줄어듭니다."
             },
             "gadget_type": "Support",
             "slots": 1,
@@ -3581,7 +3581,7 @@
                 "v1.3.1":{
                     "en": "Halved the number of Rings lost by \"Ring Steal\"",
                     "jp": "「リングスティール」によるリング奪取を半分に減少しました。",
-                    "kr": "「링 스틸」에 의한 링 손실을 절반으로 감소했습니다."
+                    "kr": "「링 스틸」로 빼앗기는 링을 절반으로 줄였습니다."
                 },
                 "v1.4.1":{
                     "en": "Changed to '1 slot' gadget",
@@ -3589,7 +3589,7 @@
                     "kr": "필요 가젯 슬롯 수를 '1개'로 변경했습니다."
                 },
                 "v2.0.0": {
-                    "kr": "피격 시 떨어뜨리는 링 감소 효과 조정 ( 50% → 30% )"
+                    "kr": "피격 시 떨어뜨리는 링 감소 효과 조정 (50% → 30%)"
                 }
             },
             "stat_table": null
@@ -3602,7 +3602,7 @@
                 "kr": "런 오프 강행 돌파"
             },
             "description": {
-                "en": "Gain +30km/h while driving through offroad (slowdown zones). Only applies when you are not already ignoring offroad.",
+                "en": "Gain +30km/h while driving through runoff (slowdown zones). Only applies when you are not already ignoring runoff.",
                 "jp": "ランオフ（減速エリア）走行中は+30km/h速くなります。（ブーストアイテムなどで減速エリアを無効化している間は適用されない）",
                 "kr": "감속 구역(런 오프)을 달리는 동안 +30km/h 빨라집니다. (부스트 아이템 등으로 감속 구역을 무시하는 중에는 적용되지 않음)"
             },
@@ -3621,7 +3621,7 @@
                 ]
             },
             "effect": {
-                "en": "+30km/h while offroad (not applied while offroad immune)",
+                "en": "+30km/h in runoff (not applied while ignoring runoff)",
                 "jp": "ランオフ走行中+30km/h（減速エリア無効中は適用外）",
                 "kr": "감속 구역(런 오프) 주행 중 +30km/h (감속 구역 무시 중에는 미적용)"
             },
@@ -3663,7 +3663,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "소환에 필요한 링 개수 조정 ( 40개 → 30개 )"
+                    "kr": "소환에 필요한 링 개수 조정 (40개 → 30개)"
                 }
             },
             "stat_table": null
@@ -3676,7 +3676,7 @@
                 "kr": "때때로 획득 아이템 2배"
             },
             "description": {
-                "en": "Occasionally get double the items. ( 50% chance )",
+                "en": "Occasionally get double the items. (50% chance)",
                 "jp": "時々アイテムを2倍獲得する。(50%の確率)",
                 "kr": "때때로 아이템을 2배 획득합니다. (50% 확률)"
             },
@@ -3730,8 +3730,8 @@
             },
             "effect": {
                 "en": "All stats -10, get double the items",
-                "jp": "全パラメーター -10, アイテムを2倍獲得",
-                "kr": "모든 스탯 -10, 아이템 2배 획득"
+                "jp": "全パラメータ -10, アイテムを2倍獲得",
+                "kr": "모든 파라미터 -10, 아이템 2배 획득"
             },
             "patch": {},
             "stat_table": {
@@ -3965,7 +3965,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "필요 슬롯 수 조정 ( 3슬롯 → 2슬롯 )"
+                    "kr": "필요 슬롯 수 조정 (3슬롯 → 2슬롯)"
                 }
             },
             "stat_table": null
@@ -3978,7 +3978,7 @@
                 "kr": "위스프 확률 UP"
             },
             "description": {
-                "en": "Boost, Laser, Drill, Bomb, Void items appear more often. ( 1.5x increase in appearance rate per wisp item )",
+                "en": "Boost, Laser, Drill, Bomb, Void items appear more often. (1.5x increase in appearance rate per wisp item)",
                 "jp": "ブースト・レーザー・ドリル・ボム・ヴォイドの5種が入手しやすくなるガジェット。(ウィスプアイテム1つにつき1.5倍増加)",
                 "kr": "부스트, 레이저, 드릴, 폭탄봇, 보이드 5종류의 위스프 아이템이 더 자주 등장합니다. (위스프 아이템 1개당 1.5배 증가)"
             },
@@ -4003,9 +4003,9 @@
             },
             "patch": {
                 "v1.2.0":{
-                    "en": "Wisp items appearance rate correction value changed. ( ×4 → ×1.5 )",
-                    "jp": "ウィスプアイテム出現率補正値を変更しました。( ×4 → ×1.5 )",
-                    "kr": "위스프 아이템 확률 보정 수치 변경 ( ×4 → ×1.5 )"
+                    "en": "Wisp items appearance rate correction value changed. (×4 → ×1.5)",
+                    "jp": "ウィスプアイテム出現率補正値を変更しました。(×4 → ×1.5)",
+                    "kr": "위스프 아이템 확률 보정 수치 변경 (×4 → ×1.5)"
                 }
             },
             "stat_table": null
@@ -4045,7 +4045,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "오모챠오가 링을 흩뿌리는 시간 조정 ( 8초 → 10초 )"
+                    "kr": "오모챠오가 링을 흩뿌리는 시간 조정 (8초 → 10초)"
                 }
             },
             "stat_table": null
@@ -4060,7 +4060,7 @@
             "description": {
                 "en": "Start the race with 'Boost'. (Boost +10)",
                 "jp": "'ブースト'を持ってレースを始める。 (ダッシュ +10)",
-                "kr": "'부스트'를 가지고 레이스를 시작합니다. (대시 +10)"
+                "kr": "「부스트」를 가지고 레이스를 시작합니다. (대시 +10)"
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 1,
@@ -4079,7 +4079,7 @@
             "effect": {
                 "en": "Start the race with 'Boost', Boost +10",
                 "jp": "'ブースト'を持ってレース開始, ダッシュ +10",
-                "kr": "'부스트'를 가지고 레이스 시작, 대시 +10"
+                "kr": "「부스트」를 가지고 레이스 시작, 대시 +10"
             },
             "patch": {
                 "v2.0.0": {
@@ -4106,7 +4106,7 @@
             "description": {
                 "en": "Start the race with 'Double Boost'. 'Double Boost' will appear in Item Boxes.",
                 "jp": "'ダブルブースト'を持ってレースを始める。'ダブルブースト'はアイテムボックスに出現する。",
-                "kr": "'더블 부스트'를 가지고 레이스를 시작합니다. '더블 부스트'가 아이템 박스에 등장합니다."
+                "kr": "「더블 부스트」를 가지고 레이스를 시작합니다. 「더블 부스트」가 아이템 박스에 등장합니다."
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 2,
@@ -4125,7 +4125,7 @@
             "effect": {
                 "en": "Start the race with 'Double Boost'. 'Double Boost' appears in Item Boxes.",
                 "jp": "'ダブルブースト'を持ってレースを始める。'ダブルブースト'はアイテムボックスに出現する。",
-                "kr": "'더블 부스트'를 가지고 레이스를 시작, '더블 부스트'가 아이템 박스에 등장"
+                "kr": "「더블 부스트」를 가지고 레이스를 시작, 「더블 부스트」가 아이템 박스에 등장"
             },
             "patch": {},
             "stat_table": null
@@ -4140,7 +4140,7 @@
             "description": {
                 "en": "Start the race with 'Dark Chao'.",
                 "jp": "'ダークチャオ'を持ってレースを始める。",
-                "kr": "'다크챠오'를 가지고 레이스를 시작합니다."
+                "kr": "「다크챠오」를 가지고 레이스를 시작합니다."
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 1,
@@ -4159,7 +4159,7 @@
             "effect": {
                 "en": "Start the race with 'Dark Chao'",
                 "jp": "'ダークチャオ'を持ってレースを始める。",
-                "kr": "'다크챠오'를 가지고 레이스를 시작"
+                "kr": "「다크챠오」를 가지고 레이스를 시작"
             },
             "patch": {},
             "stat_table": null
@@ -4174,7 +4174,7 @@
             "description": {
                 "en": "Start the race with 'Warp Ring'. 'Warp Ring' will appear in Item Boxes.",
                 "jp": "'ワープリング'を持ってレースを始める。'ワープリング'はアイテムボックスに出現する。",
-                "kr": "'워프 링'을 가지고 레이스를 시작합니다. '워프 링'이 아이템 박스에 등장합니다."
+                "kr": "「워프 링」을 가지고 레이스를 시작합니다. 「워프 링」이 아이템 박스에 등장합니다."
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 2,
@@ -4193,18 +4193,18 @@
             "effect": {
                 "en": "Start the race with 'Warp Ring'. 'Warp Ring' appears in Item Boxes.",
                 "jp": "'ワープリング'を持ってレースを始める。'ワープリング'はアイテムボックスに出現する。",
-                "kr": "'워프 링'을 가지고 레이스를 시작, '워프 링'이 아이템 박스에 등장"
+                "kr": "「워프 링」을 가지고 레이스를 시작, 「워프 링」이 아이템 박스에 등장"
             },
             "patch": {
                 "v1.1.2": {
                     "en": "Due to a bug caused by the use of the Warp Ring during the ONT, restricted the use of the gadget 'Warp Ring Specialist' in World Match and Festa.",
                     "jp": "ONTにてワープリング使用による不具合が発生したため、ワールドマッチおよびフェスタでガジェット「ワープリング追加」の使用を制限。",
-                    "kr": "오픈 네트워크 테스트 중에 워프 링 사용으로 인한 오류가 발생하여, 월드 매치 및 페스타에서 가젯 '워프 링 추가'의 사용 제한"
+                    "kr": "오픈 네트워크 테스트 중 「워프 링」 사용 시 오류가 발생하여, 「월드 매치」 및 페스타에서 가젯 「워프 링 추가」의 사용을 제한했습니다."
                 },
                 "v1.3.1": {
                     "en": "Fixed an issue where using the 'Warp Ring' item let players 'perform major course shortcuts' or 'jump several positions at once'. Usable in offline play and Friend Matches. Not usable in online play.",
                     "jp": "アイテム「ワープリング」使用時の「コースを大きくショートカットする」「順位をとびぬけて引き上げる」不具合を修正。オフラインプレイおよびフレンドマッチで使用可能。オンラインプレイでは使用不可。",
-                    "kr": "아이템 '워프 링' 사용 시 '코스를 크게 건너뛰거나', '순위가 대폭 상승하는' 오류 수정. 오프라인 플레이 및 친구 매치에서 사용 가능. 온라인 플레이에서는 사용 불가."
+                    "kr": "아이템 「워프 링」 사용 시 코스를 크게 건너뛰거나 순위가 대폭 상승하는 오류를 수정했습니다. 오프라인 플레이 및 친구 매치에서만 사용할 수 있으며, 온라인 플레이에서는 사용할 수 없습니다."
                 }
             },
             "stat_table": null
@@ -4219,7 +4219,7 @@
             "description": {
                 "en": "'Rocket Punch' becomes bigger and appears more often. (2.5x increase in size, 10x increase in appearance rate) (Handling +10)",
                 "jp": "'ロケットパンチ'が2.5倍大きくなり合わせやすくなり、登場確率が10倍増加します。 ('ホーミングパンチ'は巨大化しない。) (ハンドリング +10)",
-                "kr": "'로켓 펀치'가 2.5배 커지고, 등장 확률이 10배 증가합니다. ('호밍 펀치'는 거대화하지 않습니다.) (핸들링 +10)"
+                "kr": "「로켓 펀치」가 2.5배 커지고, 등장 확률이 10배 증가합니다. (「호밍 펀치」는 거대화하지 않습니다.) (핸들링 +10)"
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 1,
@@ -4238,7 +4238,7 @@
             "effect": {
                 "en": "'Rocket Punch' becomes bigger (2.5x increase in size), appearance rate increased (10x increase), Handling +10",
                 "jp": "'ロケットパンチ'の2.5倍巨大化, 登場確率10倍増加, ハンドリング +10",
-                "kr": "'로켓 펀치' 2.5배 거대화, 등장 확률 10배 증가, 핸들링 +10"
+                "kr": "「로켓 펀치」 2.5배 거대화, 등장 확률 10배 증가, 핸들링 +10"
             },
             "patch": {
                 "v2.0.0": {
@@ -4265,7 +4265,7 @@
             "description": {
                 "en": "'Spiked Iron Ball' becomes bigger and appears more often. (2.5x increase in size, 10x increase in appearance rate) (Speed +10)",
                 "jp": "'トゲ鉄球'が2.5倍大きくなり、登場確率が10倍増加します。 (スピード +10)",
-                "kr": "'가시 철구'가 2.5배 커지고, 등장 확률이 10배 증가합니다. (스피드 +10)"
+                "kr": "「가시 철구」가 2.5배 커지고, 등장 확률이 10배 증가합니다. (스피드 +10)"
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 1,
@@ -4284,7 +4284,7 @@
             "effect": {
                 "en": "'Spiked Iron Ball' becomes bigger and appears more often. (2.5x increase in size, 10x increase in appearance rate), Speed +10",
                 "jp": "'トゲ鉄球'の2.5倍巨大化, トゲ鉄球出現率10倍増加, スピード +10",
-                "kr": "'가시 철구' 2.5배 거대화, 등장 확률 10배 증가, 스피드 +10"
+                "kr": "「가시 철구」 2.5배 거대화, 등장 확률 10배 증가, 스피드 +10"
             },
             "patch": {
                 "v2.0.0": {
@@ -4311,7 +4311,7 @@
             "description": {
                 "en": "'Bomb' charges faster and appears more often. (70% increase in charge speed, 10x increase in appearance rate) (Handling +10)",
                 "jp": "'ボム'が占める速度が70%増加し、登場確率が10倍増加します。 (ハンドリング +10)",
-                "kr": "'폭탄봇'이 차지 속도가 70% 증가하고, 등장 확률이 10배 증가합니다. (핸들링 +10)"
+                "kr": "「폭탄봇」이 차지 속도가 70% 증가하고, 등장 확률이 10배 증가합니다. (핸들링 +10)"
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 1,
@@ -4330,7 +4330,7 @@
             "effect": {
                 "en": "'Bomb' charges faster and appears more often. (70% increase in charge speed, 10x increase in appearance rate), Handling +10",
                 "jp": "'ボム'充電速度70%増加, ボム出現率10倍増加, ハンドリング +10",
-                "kr": "'폭탄봇' 차지 속도 70% 증가, 등장 확률 10배 증가, 핸들링 +10"
+                "kr": "「폭탄봇」 차지 속도 70% 증가, 등장 확률 10배 증가, 핸들링 +10"
             },
             "patch": {
                 "v2.0.0": {
@@ -4357,7 +4357,7 @@
             "description": {
                 "en": "Start the race with 'Monster Truck'.",
                 "jp": "'モンスタートラック'を持ってレースを始める。",
-                "kr": "'몬스터 트럭'을 가지고 레이스를 시작합니다."
+                "kr": "「몬스터 트럭」을 가지고 레이스를 시작합니다."
             },
             "gadget_type": "Upgrade/Add Item",
             "slots": 3,
@@ -4376,7 +4376,7 @@
             "effect": {
                 "en": "Start the race with 'Monster Truck'.",
                 "jp": "'モンスタートラック'を持ってレースを始める。",
-                "kr": "'몬스터 트럭'을 가지고 레이스를 시작합니다."
+                "kr": "「몬스터 트럭」을 가지고 레이스를 시작합니다."
             },
             "patch": {},
             "stat_table": null
@@ -4392,7 +4392,7 @@
             },
             "description": {
                 "en": "A kit that applies 「Lv1 Quick Charge」 + 「Lv2 Quick Charge」 effect. and 'Handling +3' effect.",
-                "jp": "「ファーストファストチャージ」, 「セカンドファストチャージ」が適用され、ハンドリングパラメーター +3 増加します。",
+                "jp": "「ファーストファストチャージ」, 「セカンドファストチャージ」が適用され、ハンドリングパラメータ +3 増加します。",
                 "kr": "「퍼스트 패스트 차지」, 「세컨드 패스트 차지」가 적용되며, 핸들링 파라미터 +3 증가합니다."
             },
             "gadget_type": "Standard Kit",
@@ -4411,7 +4411,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "「퍼스트 패스트 차지」 차지 속도 조정 ( 1.4배 → 1.7배 )\n「퍼스트 패스트 차지」 의도치 않게 효과가 약해지던 오류 수정"
+                    "kr": "「퍼스트 패스트 차지」 차지 속도 조정 (1.4배 → 1.7배)\n「퍼스트 패스트 차지」 의도치 않게 효과가 약해지던 오류 수정"
                 }
             },
             "stat_table": {
@@ -4451,9 +4451,9 @@
                 "kr": "아이템 한가득 키트"
             },
             "description": {
-                "en": "A kit that applies 「Inventory Plus」 effect, Gain 1 item at the start of Lap 2 and Lap 3",
-                "jp": "「アイテムストックプラス」が適用されLAP2、LAP3開始時にアイテムを1つ獲得します。",
-                "kr": "「아이템 스톡 플러스」의 효과가 적용되며, LAP2, LAP3 시작 시 아이템을 하나 획득합니다."
+                "en": "A kit that applies 「Inventory Plus」 effect, Gain 1 item at the start of Lap 2 and Final Lap",
+                "jp": "「アイテムストックプラス」が適用されLAP 2、ファイナルラップ開始時にアイテムを1つ獲得します。",
+                "kr": "「아이템 스톡 플러스」의 효과가 적용되며, LAP 2, 파이널 랩 시작 시 아이템을 하나 획득합니다."
             },
             "gadget_type": "Standard Kit",
             "slots": 3,
@@ -4470,9 +4470,9 @@
                 ]
             },
             "effect": {
-                "en": "「Inventory Plus」 + 「Gain 1 item at the start of Lap 2 and Lap 3」",
-                "jp": "「アイテムストックプラス」 + 「LAP2、LAP3開始時にアイテムを1つ獲得」",
-                "kr": "「아이템 스톡 플러스」 + 「LAP2, LAP3 시작 시 아이템을 하나 획득」"
+                "en": "「Inventory Plus」 + 「Gain 1 item at the start of Lap 2 and Final Lap」",
+                "jp": "「アイテムストックプラス」 + 「LAP 2、ファイナルラップ開始時にアイテムを1つ獲得」",
+                "kr": "「아이템 스톡 플러스」 + 「LAP 2, 파이널 랩 시작 시 아이템을 하나 획득」"
             },
             "patch": {},
             "stat_table": null,
@@ -4554,8 +4554,8 @@
             },
             "description": {
                 "en": "A kit that includes 「Ring Range UP」, 「Ring Gain Mini Boost」. Speed Machines get stat adjustments.",
-                "jp": "「リング獲得範囲アップ」, 「リングゲットダッシュミニ」を内包する。 スピードマシーンはステータス調整を受ける。",
-                "kr": "「링 획득 범위 UP」, 「링 획득 대시 미니」를 포함하는 키트입니다. 스피드 머신은 스탯 조정을 받습니다."
+                "jp": "「リング獲得範囲アップ」, 「リングゲットダッシュミニ」を内包する。 スピードマシンはパラメータ調整を受ける。",
+                "kr": "「링 획득 범위 UP」, 「링 획득 대시 미니」를 포함하는 키트입니다. 스피드 머신은 파라미터 조정을 받습니다."
             },
             "gadget_type": "Machine Type Kit",
             "slots": 3,
@@ -4573,7 +4573,7 @@
             },
             "effect": {
                 "en": "「Ring Range UP」 + 「Ring Gain Mini Boost」 + 「stat adjustment if Speed Machine」",
-                "jp": "「リング獲得範囲アップ」 + 「リングゲットダッシュミニ」 + 「スピードマシンの場合はパラメーター調整」",
+                "jp": "「リング獲得範囲アップ」 + 「リングゲットダッシュミニ」 + 「スピードマシンの場合はパラメータ調整」",
                 "kr": "「링 획득 범위 UP」 + 「링 획득 대시 미니」 + 「스피드 머신일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4615,9 +4615,9 @@
                 "kr": "액셀 머신 키트"
             },
             "description": {
-                "en": "A kit that includes 「Quick Recovery」. (86% shorter hit stun, normal hit stun 13f, 6f for Acceleration type) Acceleration Machines get stat adjustments.",
-                "jp": "「クイックリカバー」を内包するキット。（被弾硬直時間86%短縮、通常被弾時の硬直時間 13f、アクセルタイプは6f） アクセルマシンはステータス調整を受ける。",
-                "kr": "「퀵 리커버」를 포함하는 키트입니다. (피격 경직 시간 86% 단축, 일반 피격 시 경직 시간 13f, 액셀 타입은 6f) 액셀 머신은 스탯 조정을 받습니다."
+                "en": "A kit that includes 「Quick Recovery」. (86% shorter hit stun, normal hit stun 13f, 6f for Acceleration Type) Acceleration Machines get stat adjustments.",
+                "jp": "「クイックリカバー」を内包するキット。（被弾硬直時間86%短縮、通常被弾時の硬直時間 13f、アクセルタイプは6f） アクセルマシンはパラメータ調整を受ける。",
+                "kr": "「퀵 리커버」를 포함하는 키트입니다. (피격 경직 시간 86% 단축, 일반 피격 시 경직 시간 13f, 액셀 타입은 6f) 액셀 머신은 파라미터 조정을 받습니다."
             },
             "gadget_type": "Machine Type Kit",
             "slots": 3,
@@ -4634,8 +4634,8 @@
                 ]
             },
             "effect": {
-                "en": "「Quick Recovery」(86% shorter hit stun, 13f, 6f for Acceleration type) + 「Acceleration Machine stat adjustment」",
-                "jp": "「クイックリカバー」（被弾硬直時間86%短縮、13f、アクセルタイプ6f） + 「アクセルマシンの場合はパラメーター調整」",
+                "en": "「Quick Recovery」(86% shorter hit stun, 13f, 6f for Acceleration Type) + 「Acceleration Machine stat adjustment」",
+                "jp": "「クイックリカバー」（被弾硬直時間86%短縮、13f、アクセルタイプ6f） + 「アクセルマシンの場合はパラメータ調整」",
                 "kr": "「퀵 리커버」(피격 경직 시간 86% 단축, 13f, 액셀 타입 6f) + 「액셀 머신일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4650,7 +4650,7 @@
                     "kr": "공격당한 후 다시 움직일 수 있기까지의 시간을 더욱 단축하였습니다. (정확한 수치 제보 부탁드립니다)"
                 },
                 "v2.0.0": {
-                    "kr": "일반 대미지를 받은 뒤의 행동 불능 시간 단축 ( 피격 경직 시간: 다른 타입 13f, 액셀 타입 6f )"
+                    "kr": "일반 대미지를 받은 뒤의 행동 불능 시간 단축 (피격 경직 시간: 다른 타입 13f, 액셀 타입 6f)"
                 }
             },
             "stat_table": {
@@ -4683,7 +4683,7 @@
             },
             "description": {
                 "en": "A kit that includes 「Ultimate Charge」. Handling Machines get stat adjustments.",
-                "jp": "「アルティメットチャージ」を内包する。ハンドリングマシンはパラメーター調整を受ける。",
+                "jp": "「アルティメットチャージ」を内包する。ハンドリングマシンはパラメータ調整を受ける。",
                 "kr": "「얼티밋 차지」를 포함하는 키트입니다. 핸들링 머신은 파라미터 조정을 받습니다."
             },
             "gadget_type": "Machine Type Kit",
@@ -4702,7 +4702,7 @@
             },
             "effect": {
                 "en": "「Ultimate Charge」 + 「Handling Machine stat adjustment」",
-                "jp": "「アルティメットチャージ」 + 「ハンドリングマシンの場合はパラメーター調整」",
+                "jp": "「アルティメットチャージ」 + 「ハンドリングマシンの場合はパラメータ調整」",
                 "kr": "「얼티밋 차지」 + 「핸들링 머신일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4742,7 +4742,7 @@
             },
             "description": {
                 "en": "A kit that includes 「Collision Boost」. Power Machines get stat adjustments.",
-                "jp": "「ぶつかりダッシュ」を内包する。パワーマシーンはパラメーター調整を受ける。",
+                "jp": "「ぶつかりダッシュ」を内包する。パワーマシンはパラメータ調整を受ける。",
                 "kr": "「범프 대시」를 포함하는 키트입니다. 파워 머신은 파라미터 조정을 받습니다."
             },
             "gadget_type": "Machine Type Kit",
@@ -4761,7 +4761,7 @@
             },
             "effect": {
                 "en": "「Collision Boost」 + 「Power Machine stat adjustment」",
-                "jp": "「ぶつかりダッシュ」 + 「パワーマシンの場合はパラメーター調整」",
+                "jp": "「ぶつかりダッシュ」 + 「パワーマシンの場合はパラメータ調整」",
                 "kr": "「범프 대시」 + 「파워 머신일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4773,10 +4773,10 @@
                 "v1.3.1":{
                     "en": "Increased the duration of the Collision Boost.(0.25s → 0.5s)",
                     "jp": "ぶつかりダッシュの継続時間を長くしました。(0.25s → 0.5s)",
-                    "kr": "범프 대시 지속 시간을 늘렸습니다. ( 0.25초 → 0.5초 )"
+                    "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
-                    "kr": "「범프 대시」 대시 지속 시간 조정 ( 0.5초 → 1.7초 )"
+                    "kr": "「범프 대시」 대시 지속 시간 조정 (0.5초 → 1.7초)"
                 }
             },
             "stat_table": {
@@ -4809,7 +4809,7 @@
             },
             "description": {
                 "en": "A kit that grants 'Charge Level × 2' Rings when using a Drift Charge Boost. Boost Machines get stat adjustments.",
-                "jp": "ドリフトチャージダッシュ時に「チャージレベル × 2個」のリングを獲得するキット。ダッシュマシーンはパラメーター調整を受ける。",
+                "jp": "ドリフトチャージダッシュ時に「チャージレベル × 2個」のリングを獲得するキット。ダッシュマシンはパラメータ調整を受ける。",
                 "kr": "드리프트 차지 대시를 하면 차치 레벨 × 링 2개를 획득하는 키트입니다. 대시 머신은 파라미터 조정을 받습니다."
             },
             "gadget_type": "Machine Type Kit",
@@ -4828,7 +4828,7 @@
             },
             "effect": {
                 "en": "「Drift Boost Bounty」(Charge Level × 2 Rings) + 「Boost Machine stat adjustment」",
-                "jp": "「ドリフトチャージダッシュボーナス」（チャージレベル × リング2個） + 「ダッシュマシンの場合はパラメーター調整」",
+                "jp": "「ドリフトチャージダッシュボーナス」（チャージレベル × リング2個） + 「ダッシュマシンの場合はパラメータ調整」",
                 "kr": "「드리프트 차지 대시 보너스」(차지레벨 × 2개 링) + 「대시 머신일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4870,8 +4870,8 @@
             },
             "description": {
                 "en": "A kit that includes 「Invincible Start」 and 「Starting Boost Bounty」. Speed characters get stat adjustments",
-                "jp": "「無敵スタート」, 「スタート成功ボーナス」を内包するキャラキット。スピードタイプのキャラクターはステータス調整を受ける。",
-                "kr": "「무적 스타트」, 「스타트 성공 보너스」를 포함하는 캐릭터 키트입니다. 스피드 캐릭터일 경우 스탯 조정을 받습니다."
+                "jp": "「無敵スタート」, 「スタート成功ボーナス」を内包するキャラキット。スピードタイプのキャラクターはパラメータ調整を受ける。",
+                "kr": "「무적 스타트」, 「스타트 성공 보너스」를 포함하는 캐릭터 키트입니다. 스피드 캐릭터일 경우 파라미터 조정을 받습니다."
             },
             "gadget_type": "Character Type Kit",
             "slots": 3,
@@ -4892,12 +4892,12 @@
             },
             "effect": {
                 "en": "「Invincible Start」 + 「Starting Boost Bounty」 + 「Speed Character stat adjustment」",
-                "jp": "「無敵スタート」 + 「スタート成功ボーナス」 + 「スピードタイプのキャラクターはパラメーター調整を受ける」",
+                "jp": "「無敵スタート」 + 「スタート成功ボーナス」 + 「スピードタイプのキャラクターはパラメータ調整を受ける」",
                 "kr": "「무적 스타트」 + 「스타트 성공 보너스」 + 「스피드 캐릭터일 경우 파라미터 조정」"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "스피드 캐릭터일 경우 파라미터 조정 변경 ( 스피드 +7 / 액셀 -5 → 스피드 +3 )"
+                    "kr": "스피드 캐릭터일 경우 파라미터 조정 변경 (스피드 +7 / 액셀 -5 → 스피드 +3)"
                 }
             },
             "stat_table": {
@@ -4920,8 +4920,8 @@
             },
             "description": {
                 "en": "A kit that includes 「Ring Gain Boost」, 「Slipstream Bounty」. Acceleration characters get stat adjustments.",
-                "jp": "「リングゲットダッシュ」, 「スリップストリームボーナス」を内包するキャラキット。アクセルタイプのキャラクターはステータス調整を受ける。",
-                "kr": "「링 획득 대시」, 「슬립스트림 보너스」를 포함하는 캐릭터 키트입니다. 액셀 타입의 캐릭터는 스탯 조정을 받습니다."
+                "jp": "「リングゲットダッシュ」, 「スリップストリームボーナス」を内包するキャラキット。アクセルタイプのキャラクターはパラメータ調整を受ける。",
+                "kr": "「링 획득 대시」, 「슬립스트림 보너스」를 포함하는 캐릭터 키트입니다. 액셀 타입의 캐릭터는 파라미터 조정을 받습니다."
             },
             "gadget_type": "Character Type Kit",
             "slots": 3,
@@ -4942,7 +4942,7 @@
             },
             "effect": {
                 "en": "「Slipstream Bounty」 + 「Ring Gain Boost」 + 「Acceleration Character stat adjustment」",
-                "jp": "「スリップストリームボーナス」 + 「リングゲットダッシュ」 + 「アクセルタイプのキャラクターはパラメーター調整を受ける」",
+                "jp": "「スリップストリームボーナス」 + 「リングゲットダッシュ」 + 「アクセルタイプのキャラクターはパラメータ調整を受ける」",
                 "kr": "「슬립스트림 보너스」 + 「링 획득 대시」 + 「액셀 캐릭터일 경우 파라미터 조정」"
             },
             "patch": {
@@ -4952,7 +4952,7 @@
                     "kr": "이 키트에서 「링 스틸 미니」 효과를 제거했습니다."
                 },
                 "v2.0.0": {
-                    "kr": "「슬립스트림 보너스」 링 획득 간격 조정 ( 0.5초 → 0.6초 )\n「링 획득 대시」 최고속도 상승량 조정 ( +15km/h → +17km/h )\n액셀 캐릭터일 경우 파라미터 조정 변경 ( 액셀 +7 / 대시 -5 → 액셀 +3 )"
+                    "kr": "「슬립스트림 보너스」 링 획득 간격 조정 (0.5초 → 0.6초)\n「링 획득 대시」 최고 속도 상승량 조정 (+15km/h → +17km/h)\n액셀 캐릭터일 경우 파라미터 조정 변경 (액셀 +7 / 대시 -5 → 액셀 +3)"
                 }
             },
             "stat_table": {
@@ -4988,7 +4988,7 @@
             },
             "description": {
                 "en": "A kit that includes 「Ring Thief」 and 「Mini Ring Thief」. Handling characters get stat adjustments.",
-                "jp": "「リングスティール」, 「リングスティールミニ」を内包するキャラキット。ハンドリングタイプのキャラクターはパラメーター調整を受ける。",
+                "jp": "「リングスティール」, 「リングスティールミニ」を内包するキャラキット。ハンドリングタイプのキャラクターはパラメータ調整を受ける。",
                 "kr": "「링 스틸」, 「링 스틸 미니」를 포함하는 캐릭터 키트입니다. 핸들링 타입의 캐릭터는 파라미터 조정을 받습니다."
             },
             "gadget_type": "Character Type Kit",
@@ -5010,12 +5010,12 @@
             },
             "effect": {
                 "en": "「Ring Thief」 + 「Mini Ring Thief」 + 「Handling Character stat adjustment」",
-                "jp": "「リングスティール」 + 「リングスティールミニ」 + 「ハンドリングタイプのキャラクターはパラメーター調整を受ける」",
+                "jp": "「リングスティール」 + 「リングスティールミニ」 + 「ハンドリングタイプのキャラクターはパラメータ調整を受ける」",
                 "kr": "「링 스틸」 + 「링 스틸 미니」 + 「핸들링 캐릭터일 경우 파라미터 조정」"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "「링 스틸」 빼앗는 링 개수 조정 ( 5개 → 8개, 키트 합계 7개 → 10개 )\n핸들링 캐릭터일 경우 파라미터 조정 변경 ( 핸들링 +7 / 스피드 -5 → 핸들링 +3 )"
+                    "kr": "「링 스틸」 빼앗는 링 개수 조정 (5개 → 8개, 키트 합계 7개 → 10개)\n핸들링 캐릭터일 경우 파라미터 조정 변경 (핸들링 +7 / 스피드 -5 → 핸들링 +3)"
                 }
             },
             "stat_table": {
@@ -5051,7 +5051,7 @@
             },
             "description": {
                 "en": "A kit that includes 「Extended Slipstream」 and 「Collision Boost」. Power characters get stat adjustments.",
-                "jp": "「ぶつかりダッシュ」, 「ロングスリップストリーム」を内包するキャラキット。パワータイプのキャラクターはパラメーター調整を受ける。",
+                "jp": "「ぶつかりダッシュ」, 「ロングスリップストリーム」を内包するキャラキット。パワータイプのキャラクターはパラメータ調整を受ける。",
                 "kr": "「범프 대시」, 「롱 슬립스트림」을 포함하는 캐릭터 키트입니다. 파워 타입의 캐릭터는 파라미터 조정을 받습니다."
             },
             "gadget_type": "Character Type Kit",
@@ -5073,17 +5073,17 @@
             },
             "effect": {
                 "en": "「Extended Slipstream」 + 「Collision Boost」 + 「Power Character stat adjustment」",
-                "jp": "「ロングスリップストリーム」 + 「ぶつかりダッシュ」 + 「パワータイプのキャラクターはパラメーター調整を受ける」",
+                "jp": "「ロングスリップストリーム」 + 「ぶつかりダッシュ」 + 「パワータイプのキャラクターはパラメータ調整を受ける」",
                 "kr": "「롱 슬립스트림」 + 「범프 대시」 + 「파워 캐릭터일 경우 파라미터 조정」"
             },
             "patch": {
                 "v1.3.1":{
                     "en": "Increased the duration of the Collision Boost.(0.25s → 0.5s)",
                     "jp": "ぶつかりダッシュの継続時間を長くしました。(0.25s → 0.5s)",
-                    "kr": "범프 대시 지속 시간을 늘렸습니다. ( 0.25초 → 0.5초 )"
+                    "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
-                    "kr": "「범프 대시」 대시 지속 시간 조정 ( 0.5초 → 1.7초 )\n파워 캐릭터일 경우 파라미터 조정 변경 ( 파워 +7 / 핸들링 -5 → 파워 +3 )"
+                    "kr": "「범프 대시」 대시 지속 시간 조정 (0.5초 → 1.7초)\n파워 캐릭터일 경우 파라미터 조정 변경 (파워 +7 / 핸들링 -5 → 파워 +3)"
                 }
             },
             "stat_table": {
@@ -5119,7 +5119,7 @@
             },
             "description": {
                 "en": "A kit that includes 「Air Trick Bounty」 and 「Air Trick Expert」. Boost characters get stat adjustments. (Boost Type Characters only)",
-                "jp": "「エアトリックボーナス」, 「超高速エアトリック」を内包する。ダッシュタイプのキャラクターはパラメーター調整を受ける。",
+                "jp": "「エアトリックボーナス」, 「超高速エアトリック」を内包する。ダッシュタイプのキャラクターはパラメータ調整を受ける。",
                 "kr": "「에어 트릭 보너스」, 「초고속 에어 트릭」을 포함하는 캐릭터 키트입니다. 대시 타입의 캐릭터는 파라미터 조정을 받습니다."
             },
             "gadget_type": "Character Type Kit",
@@ -5141,12 +5141,12 @@
             },
             "effect": {
                 "en": "「Air Trick Bounty」 + 「Air Trick Expert」 + 「Boost Character stat adjustment」",
-                "jp": "「エアトリックボーナス」 + 「超高速エアトリック」 + 「ダッシュタイプのキャラクターはパラメーター調整を受ける」",
+                "jp": "「エアトリックボーナス」 + 「超高速エアトリック」 + 「ダッシュタイプのキャラクターはパラメータ調整を受ける」",
                 "kr": "「에어 트릭 보너스」 + 「초고속 에어 트릭」 + 「대시 캐릭터일 경우 파라미터 조정」"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "대시 캐릭터일 경우 파라미터 조정 변경 ( 대시 +7 / 파워 -5 → 대시 +3 )"
+                    "kr": "대시 캐릭터일 경우 파라미터 조정 변경 (대시 +7 / 파워 -5 → 대시 +3)"
                 }
             },
             "stat_table": {
@@ -5184,8 +5184,8 @@
             },
             "description": {
                 "en": "A kit that makes 'Rocket Punch' and 'Spiked Iron Ball' giant and doubles the effect radius of 'Magnet'. All stats increase by +20 during Lap 1.",
-                "jp": "「ロケットパンチ」「トゲ鉄球」を巨大化し、「マグネット」の効果範囲を2倍に広げるキットです。LAP1の間、全パラメーターが+20上昇します。",
-                "kr": "'로켓 펀치', '가시 철구'를 거대화하고 '마그넷'의 효과 범위를 2배로 넓히는 키트입니다. LAP 1 동안 모든 파라미터 +20 증가합니다."
+                "jp": "「ロケットパンチ」「トゲ鉄球」を巨大化し、「マグネット」の効果範囲を2倍に広げるキットです。LAP 1の間、全パラメータが+20上昇します。",
+                "kr": "「로켓 펀치」, 「가시 철구」를 거대화하고 「마그넷」의 효과 범위를 2배로 넓히는 키트입니다. LAP 1 동안 모든 파라미터 +20 증가합니다."
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -5273,7 +5273,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "「고속 에어 트릭」 에어 트릭 회전 속도 상승 효과 조정 ( 1.25배 → 1.375배 )"
+                    "kr": "「고속 에어 트릭」 에어 트릭 회전 속도 상승 효과 조정 (1.25배 → 1.375배)"
                 }
             },
             "stat_table": null,
@@ -5328,7 +5328,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "「저스트 차지 대시」 최고속도 상승 시간 조정 ( 0.5초 → 1.0초 )"
+                    "kr": "「저스트 차지 대시」 최고 속도 상승 시간 조정 (0.5초 → 1.0초)"
                 }
             },
             "stat_table": null,
@@ -5383,7 +5383,7 @@
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "「슬립스트림 보너스」 링 획득 간격 조정 ( 0.5초 → 0.6초 )"
+                    "kr": "「슬립스트림 보너스」 링 획득 간격 조정 (0.5초 → 0.6초)"
                 }
             },
             "stat_table": null,
@@ -5465,8 +5465,8 @@
             },
             "description": {
                 "en": "A kit that includes 「Boost Starter」, 「Double Boost Specialist」, and 「Runoff Mini Bounty」(While ignoring runoff zones, gain 2 rings every 0.24 seconds). Increases Boost stat by +10.",
-                "jp": "「最初からブースト」, 「ダブルブースト追加」, 「ランオフボーナスミニ」(ランオフエリアを無視している間、0.24秒ごとにリングを2個獲得)を内包するキット。ダッシュパラメーター+10。",
-                "kr": "「처음부터 부스트」, 「더블 부스트 추가」, 「런 오프 보너스 미니」(런오프 구역을 무시하는 중이라면 0.24초 동안 링 2개씩 획득)를 포함하는 키트입니다. 대시 파라미터 +10 증가합니다. "
+                "jp": "「最初からブースト」, 「ダブルブースト追加」, 「ランオフボーナスミニ」(ランオフエリアを無視している間、0.24秒ごとにリングを2個獲得)を内包するキット。ダッシュパラメータ+10。",
+                "kr": "「처음부터 부스트」, 「더블 부스트 추가」, 「런 오프 보너스 미니」(런 오프 구역을 무시하는 중이라면 0.24초 동안 링 2개씩 획득)를 포함하는 키트입니다. 대시 파라미터 +10 증가합니다."
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -5488,7 +5488,7 @@
             "effect": {
                 "en": "「Boost Starter」 + 「Double Boost Specialist」 + 「Runoff Mini Bounty」(While ignoring runoff zones, gain 2 rings every 0.24 seconds) + 「Boost +10」",
                 "jp": "「最初からブースト」 + 「ダブルブースト追加」 + 「ランオフボーナスミニ」(ランオフエリアを無視している間、0.24秒ごとにリングを2個獲得) + 「ダッシュ +10」",
-                "kr": "「처음부터 부스트」 + 「더블 부스트 추가」 + 「런 오프 보너스 미니」(런오프 구역을 무시하는 중이라면 0.24초 동안 링 2개씩 획득) + 「대시 +10」"
+                "kr": "「처음부터 부스트」 + 「더블 부스트 추가」 + 「런 오프 보너스 미니」(런 오프 구역을 무시하는 중이라면 0.24초 동안 링 2개씩 획득) + 「대시 +10」"
             },
             "patch": {
                 "v2.0.0": {
@@ -5530,9 +5530,9 @@
                 "kr": "스핀 대시 키트"
             },
             "description": {
-                "en": "A kit that recreates the 'Spin Dash'. When equipped, the drift charge method changes to 'button mashing', the duration of charge dashes increases by 5x (up to 20 seconds), and grip cornering during a charge dash is improved. However, you slow down by 25km/h over 2.5 seconds while drifting. (Note: Gadget Data Excel Sheet by Yoshister)",
+                "en": "A kit that recreates the 'Spin Dash'. When equipped, the drift charge method changes to 'button mashing', the duration of charge boosts increases by 5x (up to 20 seconds), and grip cornering during a charge boost is improved. However, you slow down by 25km/h over 2.5 seconds while drifting. (Note: Gadget Data Excel Sheet by Yoshister)",
                 "jp": "「スピンダッシュ」を再現するキットです。装着するとドリフトのチャージ方式が「ボタン連打式」に切り替わり、チャージダッシュの持続時間が5倍に増加し（最大20秒）、チャージダッシュ中のグリップ走行の旋回力が増加します。代わりに、ドリフト時2.5秒かけて徐々に25km/h減速します。（参考：ガジェットデータ Excelシート by Yoshister）",
-                "kr": "「스핀 대시」를 재현하는 키트입니다. 착용하면 드리프트 차지 방식이 '버튼 연타식'으로 전환되며, 차지 대시의 지속 시간이 5배 증가하고(최대 20초), 차지 대시 중 그립 주행 선회력이 증가합니다. 대신 드리프트 시 2.5초에 걸쳐 25km/h 감속됩니다. (참고 : 가젯 데이터 Excel 시트 by Yoshister)"
+                "kr": "「스핀 대시」를 재현하는 키트입니다. 장착하면 드리프트 차지 방식이 '버튼 연타식'으로 전환되며, 차지 대시의 지속 시간이 5배 증가하고(최대 20초), 차지 대시 중 그립 주행 선회력이 증가합니다. 대신 드리프트 시 2.5초에 걸쳐 25km/h 감속됩니다. (참고: 가젯 데이터 Excel 시트 by Yoshister)"
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -5552,7 +5552,7 @@
                 ]
             },
             "effect": {
-                "en": "「Button Mash Charge」 + 「5x Charge Dash Duration (up to 20s)」 + 「Increased Grip Cornering during Charge Dash」 + 「Slow down by -25km/h over 2.5s when drifting」",
+                "en": "「Button Mash Charge」 + 「5x Charge Boost Duration (up to 20s)」 + 「Increased Grip Cornering during Charge Boost」 + 「Slow down by -25km/h over 2.5s when drifting」",
                 "jp": "「ボタン連打式チャージ」 + 「チャージダッシュ持続時間5倍増加（最大20秒）」 + 「チャージダッシュ中のグリップ走行旋回力増加」 + 「ドリフト時2.5秒かけて徐々に25km/h減速」",
                 "kr": "「버튼 연타식 차지」 + 「차지 대시 지속 시간 5배 증가 (최대 20초)」 + 「차지 대시 중 그립 주행 선회력 증가」 + 「드리프트 시 2.5초에 걸쳐 25km/h 감속」"
             },
@@ -5565,8 +5565,8 @@
             "kit_include": {
                 "en": [
                     "Button Mash Charge",
-                    "5x Charge Dash Duration",
-                    "Increased Grip Cornering during Charge Dash",
+                    "5x Charge Boost Duration",
+                    "Increased Grip Cornering during Charge Boost",
                     "Slow down by -25km/h over 2.5s when drifting"
                 ],
                 "jp": [
@@ -5737,7 +5737,7 @@
                 "v1.4.1":{
                     "en": "Now knocks other Machines further away. The knockback effect when racing with a \"low Power stat\" has been increased.",
                     "jp": "相手を弾き飛ばす効果を強化しました。特に「自分のパワーが低い」状態で使った時の効果を強化しています。",
-                    "kr": "상대를 튕겨 내는 효과를 강화했습니다. 특히 「자신의 파워가 낮은」상태에서 사용했을 때의 효과를 강화했습니다."
+                    "kr": "상대를 튕겨 내는 효과를 강화했습니다. 특히 '자신의 파워가 낮은' 상태에서 사용했을 때의 효과를 강화했습니다."
                 }
             },
             "stat_table": null,
@@ -5764,8 +5764,8 @@
                 "kr": "공중 강화 키트"
             },
             "description": {
-                "en": "A kit that includes 「Dash Panel Bounty」 and 「Air Drift Mobility UP」 and 「+20 to all stats when in Plane form」. A kit for improving performance in flight form.",
-                "jp": "「ダッシュパネルボーナス」, 「空中ドリフト自由度アップ」, 「空中モードで全パラメーター+20」を内包するキット。",
+                "en": "A kit that includes 「Dash Panel Bounty」 and 「Air Drift Mobility UP」 and 「+20 to all stats when in Flight Form」. A kit for improving performance in Flight Form.",
+                "jp": "「ダッシュパネルボーナス」, 「空中ドリフト自由度アップ」, 「飛行フォームで全パラメータ+20」を内包するキット。",
                 "kr": "「대시 패널 보너스」,「공중 드리프트 자유도 UP」,「비행 모드에서 모든 파라미터 +20」를 포함하는 키트입니다."
             },
             "gadget_type": "Advanced Kit",
@@ -5786,13 +5786,13 @@
                 ]
             },
             "effect": {
-                "en": "「Dash Panel Bounty」 + 「Air Drift Mobility UP」 + 「+20 all stats when in Plane form」",
-                "jp": "「ダッシュパネルボーナス」 + 「空中ドリフト自由度アップ」 + 「空中モードで全パラメーター+20」",
+                "en": "「Dash Panel Bounty」 + 「Air Drift Mobility UP」 + 「+20 all stats when in Flight Form」",
+                "jp": "「ダッシュパネルボーナス」 + 「空中ドリフト自由度アップ」 + 「飛行フォームで全パラメータ+20」",
                 "kr": "「대시 패널 보너스」 + 「공중 드리프트 자유도 UP」 + 「비행 모드에서 모든 파라미터 +20」"
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "Flight form stat bonus increased from +10 to +20.",
+                    "en": "Flight Form stat bonus increased from +10 to +20.",
                     "jp": "飛行フォームのときにすべてのパラメータが増加する効果について、増加量を+10 → +20に変更しました。",
                     "kr": "비행 모드일 때 모든 성능이 증가하는 효과의 증가량을 +10 → +20으로 변경했습니다."
                 },
@@ -5835,8 +5835,8 @@
                 "kr": "수상 강화 키트"
             },
             "description": {
-                "en": "A kit that includes 「Air Trick Expert」 and 「Charge Jump Mobility UP」 and 「+20 to all stats when in Boat form」. A kit for improving performance in water form.",
-                "jp": "「超高速エアトリック」, 「チャージジャンプ自由度アップ」, 「水上モードで全パラメーター+20」を内包するキット。",
+                "en": "A kit that includes 「Air Trick Expert」 and 「Charge Jump Mobility UP」 and 「+20 to all stats when in Water Form」. A kit for improving performance in Water Form.",
+                "jp": "「超高速エアトリック」, 「チャージジャンプ自由度アップ」, 「水上フォームで全パラメータ+20」を内包するキット。",
                 "kr": "「초고속 에어 트릭」,「차지 점프 자유도 UP」,「수상 모드에서 모든 파라미터 +20」 를 포함하는 키트입니다."
             },
             "gadget_type": "Advanced Kit",
@@ -5857,13 +5857,13 @@
                 ]
             },
             "effect": {
-                "en": "「Air Trick Expert」 + 「Charge Jump Mobility UP」 + 「+20 all stats when in Boat form」",
-                "jp": "「超高速エアトリック」 + 「チャージジャンプ自由度アップ」 + 「水上モードで全パラメーター+20」",
+                "en": "「Air Trick Expert」 + 「Charge Jump Mobility UP」 + 「+20 all stats when in Water Form」",
+                "jp": "「超高速エアトリック」 + 「チャージジャンプ自由度アップ」 + 「水上フォームで全パラメータ+20」",
                 "kr": "「초고속 에어 트릭」 + 「차지 점프 자유도 UP」 + 「수상 모드에서 모든 파라미터 +20」"
             },
             "patch": {
                 "v1.4.1": {
-                    "en": "Water form stat bonus increased from +10 to +20.",
+                    "en": "Water Form stat bonus increased from +10 to +20.",
                     "jp": "水上フォームのときにすべてのパラメータが増加する効果について、増加量を+10 → +20に変更しました。",
                     "kr": "수상 모드일 때 모든 성능이 증가하는 효과의 증가량을 +10 → +20으로 변경했습니다."
                 },
@@ -5906,9 +5906,9 @@
                 "kr": "올라운드 키트"
             },
             "description": {
-                "en": "A kit that includes 「Maximum Traction」, 「Power Through」, and 「+20 to all stats when in Plane and Boat form」. Increases Handling stat by +10.",
-                "jp": "「グリップ力強化」, 「ランオフごり押し」, 「空中/水上モードで全パラメーター+20」を内包するキット。ハンドリングパラメーター+10。",
-                "kr": "「접지력 강화」, 「런 오프 강행 돌파」, 「공중/수상 모드에서 모든 파라미터 +20」를 포함하는 키트입니다. 핸들링 파라미터 +10 증가합니다. "
+                "en": "A kit that includes 「Maximum Traction」, 「Power Through」, and 「+20 to all stats when in Flight and Water Form」. Increases Handling stat by +10.",
+                "jp": "「グリップ力強化」, 「ランオフごり押し」, 「空中/水上フォームで全パラメータ+20」を内包するキット。ハンドリングパラメータ+10。",
+                "kr": "「접지력 강화」, 「런 오프 강행 돌파」, 「비행/수상 모드에서 모든 파라미터 +20」를 포함하는 키트입니다. 핸들링 파라미터 +10 증가합니다."
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -5928,9 +5928,9 @@
                 ]
             },
             "effect": {
-                "en": "「Maximum Traction」 + 「Power Through」 + 「+20 to all stats when in Plane and Boat form」 + 「Handling +10」",
-                "jp": "「グリップ力強化」 + 「ランオフごり押し」 + 「空中/水上モードで全パラメーター+20」 + 「ハンドリング +10」",
-                "kr": "「접지력 강화」 + 「런 오프 강행 돌파」 + 「공중/수상 모드에서 모든 파라미터 +20」 + 「핸들링 +10」"
+                "en": "「Maximum Traction」 + 「Power Through」 + 「+20 to all stats when in Flight and Water Form」 + 「Handling +10」",
+                "jp": "「グリップ力強化」 + 「ランオフごり押し」 + 「空中/水上フォームで全パラメータ+20」 + 「ハンドリング +10」",
+                "kr": "「접지력 강화」 + 「런 오프 강행 돌파」 + 「비행/수상 모드에서 모든 파라미터 +20」 + 「핸들링 +10」"
             },
             "patch": {
                 "v2.0.0": {
@@ -5979,9 +5979,9 @@
                 "kr": "대량 위스프 키트"
             },
             "description": {
-                "en": "A kit that includes 「Inventory Plus」, 「Wisp Chance UP」, and 「Gain 1 item at the start of Lap 2 and Lap 3」.",
-                "jp": "「アイテムストックプラス」, 「ウィスプ確率アップ」, 「LAP2、LAP3開始時にアイテムを1つ獲得」を内包するキット。",
-                "kr": "「아이템 스톡 플러스」, 「위스프 확률 UP」, 「LAP2, LAP3 시작 시 아이템을 하나 획득」을 포함하는 키트입니다."
+                "en": "A kit that includes 「Inventory Plus」, 「Wisp Chance UP」, and 「Gain 1 item at the start of Lap 2 and Final Lap」.",
+                "jp": "「アイテムストックプラス」, 「ウィスプ確率アップ」, 「LAP 2、ファイナルラップ開始時にアイテムを1つ獲得」を内包するキット。",
+                "kr": "「아이템 스톡 플러스」, 「위스프 확률 UP」, 「LAP 2, 파이널 랩 시작 시 아이템을 하나 획득」을 포함하는 키트입니다."
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -6001,9 +6001,9 @@
                 ]
             },
             "effect": {
-                "en": "「Inventory Plus」 + 「Wisp Chance UP」 + 「Gain 1 item at the start of Lap 2 and Lap 3」",
-                "jp": "「アイテムストックプラス」 + 「ウィスプ確率アップ」 + 「LAP2、LAP3開始時にアイテムを1つ獲得」",
-                "kr": "「아이템 스톡 플러스」 + 「위스프 확률 UP」 + 「LAP2, LAP3 시작 시 아이템을 하나 획득」"
+                "en": "「Inventory Plus」 + 「Wisp Chance UP」 + 「Gain 1 item at the start of Lap 2 and Final Lap」",
+                "jp": "「アイテムストックプラス」 + 「ウィスプ確率アップ」 + 「LAP 2、ファイナルラップ開始時にアイテムを1つ獲得」",
+                "kr": "「아이템 스톡 플러스」 + 「위스프 확률 UP」 + 「LAP 2, 파이널 랩 시작 시 아이템을 하나 획득」"
             },
             "patch": {},
             "stat_table": null,
@@ -6011,17 +6011,17 @@
                 "en": [
                     "Inventory Plus",
                     "Wisp Chance UP",
-                    "Gain 1 item at the start of Lap 2 and Lap 3"
+                    "Gain 1 item at the start of Lap 2 and Final Lap"
                 ],
                 "jp": [
                     "アイテムストックプラス",
                     "ウィスプ確率アップ",
-                    "LAP2、LAP3開始時にアイテムを1つ獲得"
+                    "LAP 2、ファイナルラップ開始時にアイテムを1つ獲得"
                 ],
                 "kr": [
                     "아이템 스톡 플러스",
                     "위스프 확률 UP",
-                    "LAP2, LAP3 시작 시 아이템을 하나 획득"
+                    "LAP 2, 파이널 랩 시작 시 아이템을 하나 획득"
                 ]
             }
         },
@@ -6033,9 +6033,9 @@
                 "kr": "후반 추격 키트"
             },
             "description": {
-                "en": "A kit that includes 「130 Ring Limit」 and 「Gain 2 items at the start of Lap 3」.",
-                "jp": "「リング上限130」, 「LAP3開始時にアイテムを2つ獲得」を内包するキット。",
-                "kr": "「링 상한 130」, 「LAP3 시작 시 아이템을 2개 획득」을 포함하는 키트입니다."
+                "en": "A kit that includes 「130 Ring Limit」 and 「Gain 2 items at the start of Final Lap」.",
+                "jp": "「リング上限130」, 「ファイナルラップ開始時にアイテムを2つ獲得」を内包するキット。",
+                "kr": "「링 상한 130」, 「파이널 랩 시작 시 아이템을 2개 획득」을 포함하는 키트입니다."
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -6055,13 +6055,13 @@
                 ]
             },
             "effect": {
-                "en": "「130 Ring Limit」 + 「Gain 2 items at the start of Lap 3」",
-                "jp": "「リング上限130」 + 「LAP3開始時にアイテムを2つ獲得」",
-                "kr": "「링 상한 130」 + 「LAP3 시작 시 아이템을 2개 획득」"
+                "en": "「130 Ring Limit」 + 「Gain 2 items at the start of Final Lap」",
+                "jp": "「リング上限130」 + 「ファイナルラップ開始時にアイテムを2つ獲得」",
+                "kr": "「링 상한 130」 + 「파이널 랩 시작 시 아이템을 2개 획득」"
             },
             "patch": {
                 "v2.0.0": {
-                    "kr": "링 획득 상한 조정 ( 110개 → 130개 )"
+                    "kr": "링 획득 상한 조정 (110개 → 130개)"
                 }
             },
             "stat_table": null,
@@ -6295,7 +6295,7 @@
             },
             "description": {
                 "en": "Adds a 4th level to Drift Charge. Colliding with other racers during a Lv4 Drift Boost damages them for -20 Rings. (Unknown)",
-                "jp": "Lv4ドリフトを追加します。Lv4ドリフトダッシュ中に他のレーサーとぶつかると、相手にリング-20のダメージを与えます。(未確認)",
+                "jp": "Lv4ドリフトを追加します。Lv4ドリフトチャージダッシュ中に他のレーサーとぶつかると、相手にリング-20のダメージを与えます。(未確認)",
                 "kr": "4단계 드리프트를 추가합니다. 4단계 대시 중 다른 레이서와 충돌하면 상대에게 링 -20개의 피해를 줍니다. (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6329,7 +6329,7 @@
             },
             "description": {
                 "en": "Upon landing a jump in boat form, knock away other Machines. (Unknown)",
-                "jp": "水上モードでチャージジャンプした後、地面に着地すると他のマシンを押し出します。(未確認)",
+                "jp": "水上フォームでチャージジャンプした後、地面に着地すると他のマシンを押し出します。(未確認)",
                 "kr": "수상 모드에서 차지 점프 후 땅에 착지하면 다른 머신을 밀어냅니다. (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6348,7 +6348,7 @@
             },
             "effect": {
                 "en": "Upon landing a jump in boat form, knock away other Machines. (Unknown)",
-                "jp": "水上モードでチャージジャンプした後、地面に着地すると他のマシンを押し出します。(未確認)",
+                "jp": "水上フォームでチャージジャンプした後、地面に着地すると他のマシンを押し出します。(未確認)",
                 "kr": "수상 모드에서 차지 점프 후 땅에 착지하면 다른 머신을 밀어냅니다. (미확정)"
             },
             "patch": {},
@@ -6803,8 +6803,8 @@
                 "kr": "Hyper Charge Drift(미확정)"
             },
             "description": {
-                "en": "Drift Charge speed is doubled, but you slow down while drifting in Ground Mode. (-3km/h per second, up to -30km/h) (Slot cost unknown) (Unknown)",
-                "jp": "ドリフトチャージ速度が2倍になる代わりに、地上モードでドリフト中に減速します。(毎秒3km/hずつ、最大30km/h)(スロット数不明)(未確認)",
+                "en": "Drift Charge speed is doubled, but you slow down while drifting in Car Form. (-3km/h per second, up to -30km/h) (Slot cost unknown) (Unknown)",
+                "jp": "ドリフトチャージ速度が2倍になる代わりに、地上フォームでドリフト中に減速します。(毎秒3km/hずつ、最大30km/h)(スロット数不明)(未確認)",
                 "kr": "드리프트 차지 속도가 2배가 되는 대신, 지상 모드에서 드리프트 중 감속합니다. (초당 3km/h씩, 최대 30km/h) (슬롯 수 불명) (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6837,8 +6837,8 @@
                 "kr": "Air Trick Quick Charge(미확정)"
             },
             "description": {
-                "en": "Fill 0.5 levels of the Drift Charge gauge when performing an Air Trick in Ground Mode. (Once per jump) (Slot cost unknown) (Unknown)",
-                "jp": "地上モードでエアトリックを行うと、ドリフトチャージゲージが0.5段階溜まります。(ジャンプ1回につき1回)(スロット数不明)(未確認)",
+                "en": "Fill 0.5 levels of the Drift Charge gauge when performing an Air Trick in Car Form. (Once per jump) (Slot cost unknown) (Unknown)",
+                "jp": "地上フォームでエアトリックを行うと、ドリフトチャージゲージが0.5段階溜まります。(ジャンプ1回につき1回)(スロット数不明)(未確認)",
                 "kr": "지상 모드에서 에어 트릭을 하면 드리프트 차지 게이지가 0.5단계 채워집니다. (점프 1번에 1회) (슬롯 수 불명) (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6871,8 +6871,8 @@
                 "kr": "Air Trick Evolution(미확정)"
             },
             "description": {
-                "en": "Gain +1 to all parameters every 2 Air Tricks. (Unknown)",
-                "jp": "エアトリックを2回行うたびに全パラメーター+1。(未確認)",
+                "en": "Gain +1 to all stats every 2 Air Tricks. (Unknown)",
+                "jp": "エアトリックを2回行うたびに全パラメータ+1。(未確認)",
                 "kr": "에어 트릭을 2번 할 때마다 모든 파라미터 +1. (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6890,8 +6890,8 @@
                 ]
             },
             "effect": {
-                "en": "All parameters +1 every 2 Air Tricks (Unknown)",
-                "jp": "エアトリック2回ごとに全パラメーター+1(未確認)",
+                "en": "All stats +1 every 2 Air Tricks (Unknown)",
+                "jp": "エアトリック2回ごとに全パラメータ+1(未確認)",
                 "kr": "에어 트릭 2번마다 모든 파라미터 +1(미확정)"
             },
             "patch": {},
@@ -6905,8 +6905,8 @@
                 "kr": "Dash Panel Evolution(미확정)"
             },
             "description": {
-                "en": "Gain +1 to all parameters each time you touch a Dash Panel. (Unknown)",
-                "jp": "ダッシュパネルに触れるたびに全パラメーター+1。(未確認)",
+                "en": "Gain +1 to all stats each time you touch a Dash Panel. (Unknown)",
+                "jp": "ダッシュパネルに触れるたびに全パラメータ+1。(未確認)",
                 "kr": "대시 패널을 지날 때마다 모든 파라미터 +1. (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6924,8 +6924,8 @@
                 ]
             },
             "effect": {
-                "en": "All parameters +1 per Dash Panel (Unknown)",
-                "jp": "ダッシュパネルごとに全パラメーター+1(未確認)",
+                "en": "All stats +1 per Dash Panel (Unknown)",
+                "jp": "ダッシュパネルごとに全パラメータ+1(未確認)",
                 "kr": "대시 패널마다 모든 파라미터 +1(미확정)"
             },
             "patch": {},
@@ -6939,8 +6939,8 @@
                 "kr": "Morph Power Up(미확정)"
             },
             "description": {
-                "en": "Gain +20 to all parameters when transforming into Air Mode or Water Mode. (Unknown)",
-                "jp": "空中モード・水上モードに変形すると全パラメーター+20。(未確認)",
+                "en": "Gain +20 to all stats when transforming into Flight Form or Water Form. (Unknown)",
+                "jp": "飛行フォーム・水上フォームに変形すると全パラメータ+20。(未確認)",
                 "kr": "비행 모드·수상 모드로 변형하면 모든 파라미터 +20. (미확정)"
             },
             "gadget_type": "Dummy",
@@ -6958,8 +6958,8 @@
                 ]
             },
             "effect": {
-                "en": "All parameters +20 in Air/Water Mode (Unknown)",
-                "jp": "空中・水上モードで全パラメーター+20(未確認)",
+                "en": "All stats +20 in Flight/Water Form (Unknown)",
+                "jp": "空中・水上フォームで全パラメータ+20(未確認)",
                 "kr": "비행·수상 모드에서 모든 파라미터 +20(미확정)"
             },
             "patch": {},
@@ -6975,7 +6975,7 @@
             "description": {
                 "en": "20% chance to get two items from item boxes. (Unknown)",
                 "jp": "アイテムボックスから20%の確率でアイテムを2個獲得します。(未確認)",
-                "kr": "아이템 상자에서 20% 확률로 아이템을 2개 획득합니다. (미확정)"
+                "kr": "아이템 박스에서 20% 확률로 아이템을 2개 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 1,
@@ -7007,9 +7007,9 @@
                 "kr": "Final Dark Chao(미확정)"
             },
             "description": {
-                "en": "Get a 「Dark Chao」 at the start of Lap 3. (Unknown)",
-                "jp": "LAP3開始時に「ダークチャオ」を獲得します。(未確認)",
-                "kr": "3랩 시작 시 「다크챠오」를 획득합니다. (미확정)"
+                "en": "Get a 「Dark Chao」 at the start of Final Lap. (Unknown)",
+                "jp": "ファイナルラップ開始時に「ダークチャオ」を獲得します。(未確認)",
+                "kr": "파이널 랩 시작 시 「다크챠오」를 획득합니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 2,
@@ -7026,9 +7026,9 @@
                 ]
             },
             "effect": {
-                "en": "Get a Dark Chao at the start of Lap 3 (Unknown)",
-                "jp": "LAP3開始時に「ダークチャオ」獲得(未確認)",
-                "kr": "3랩 시작 시 「다크챠오」 획득(미확정)"
+                "en": "Get a Dark Chao at the start of Final Lap (Unknown)",
+                "jp": "ファイナルラップ開始時に「ダークチャオ」獲得(未確認)",
+                "kr": "파이널 랩 시작 시 「다크챠오」 획득(미확정)"
             },
             "patch": {},
             "stat_table": null
@@ -7401,7 +7401,7 @@
             "description": {
                 "en": "Only the icon exists; its effect data has not been found. (Unknown)",
                 "jp": "アイコンのみ存在し、効果データは見つかっていません。(未確認)",
-                "kr": "아이콘만 존재하며, 효과 데이터는 확인되지 않았습니다. (미확정)"
+                "kr": "아이콘만 있으며, 효과 데이터는 확인되지 않았습니다. (미확정)"
             },
             "gadget_type": "Dummy",
             "slots": 3,

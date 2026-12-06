@@ -365,7 +365,7 @@
     "metaAnalysisDetails": {
       "en": "Details",
       "jp": "詳細",
-      "kr": "자세히보기"
+      "kr": "자세히 보기"
     },
     "metaAnalysisDetailsTitle": {
       "en": "{cluster}",
@@ -420,7 +420,7 @@
     "metaAnalysisPartTire": {
       "en": "Tire",
       "jp": "タイヤ",
-      "kr": "바퀴"
+      "kr": "타이어"
     },
     "metaAnalysisTypeFilterAll": {
       "en": "All",
@@ -440,7 +440,7 @@
     "metaAnalysisTireNoBoostNote": {
       "en": "(No {type}-type tire parts — not counted)",
       "jp": "（{type}タイプにタイヤパーツが無いため集計なし）",
-      "kr": "({type} 타입은 바퀴 파츠가 없기 때문에 집계 X)"
+      "kr": "({type} 타입은 타이어 파츠가 없기 때문에 집계 X)"
     },
     "metaAnalysisTabBuilds": {
       "en": "Builds",
@@ -508,9 +508,9 @@
       "kr": "빌드 도구"
     },
     "metaAnalysisLoadBuild": {
-      "en": "Load into my build",
+      "en": "Load into My Build",
       "jp": "マイビルドに読み込む",
-      "kr": "내 빌드로 불러오기"
+      "kr": "나의 빌드로 불러오기"
     },
     "metaAnalysisLoadBuildShort": {
       "en": "Load",
@@ -602,7 +602,7 @@
     "gadgetRecommendedNote": {
       "en": "Tier updates may lag slightly. Check Legend Competition and WCS tabs for event meta builds.",
       "jp": "ティア反映はやや遅れる場合があります。「レジェンドコンペ」「世界大会」タブで大会メタビルドを確認できます。",
-      "kr": "티어 반영은 다소 지연될 수 있습니다. 「레전드 대회」「WCS」 탭에서 대회 메타 빌드를 확인하세요."
+      "kr": "티어 반영은 다소 지연될 수 있습니다. 대회 메타 빌드는 「레전드 대회」·「WCS」 탭에서 확인할 수 있습니다."
     },
     "gadgetRecommendedFlagWinnerHint": {
       "en": "WCS Winner",
@@ -835,9 +835,9 @@
         "kr": "그랑프리"
       },
       "timeTrial": {
-        "en": "Time attack",
-        "jp": "タイムアタック",
-        "kr": "타임어택"
+        "en": "Time Trial",
+        "jp": "タイムトライアル",
+        "kr": "타임 트라이얼"
       },
       "sonic": {
         "en": "Sonic Speed",
@@ -915,7 +915,7 @@
         "kr": "LAP 1"
       },
       "mapMusicTrackFinal": {
-        "en": "Final lap",
+        "en": "Final Lap",
         "jp": "ファイナル",
         "kr": "파이널"
       },

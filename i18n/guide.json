@@ -7,7 +7,7 @@
     },
     "miniTabs": {
       "parameter": {
-        "en": "Parameter",
+        "en": "Stats",
         "jp": "パラメータ",
         "kr": "파라미터"
       },
@@ -29,7 +29,7 @@
     },
     "miniTabsMobile": {
       "parameter": {
-        "en": "Parameter",
+        "en": "Stats",
         "jp": "パラメータ",
         "kr": "파라미터"
       },
@@ -122,7 +122,7 @@
       "exampleTitle": {
         "en": "Examples by level",
         "jp": "レベル別の例示",
-        "kr": "레벨 별 예시"
+        "kr": "레벨별 예시"
       },
       "showLevelVideo": {
         "en": "Show example",

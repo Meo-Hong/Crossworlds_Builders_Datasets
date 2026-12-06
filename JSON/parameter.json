@@ -6,9 +6,9 @@
             "kr": "스피드"
         },
         "description":{
-            "en": "A parameter that affects the machine's top speed.",
+            "en": "A stat that affects the machine's top speed.",
             "jp": "マシンの最高速度に影響を与えるパラメータです。",
-            "kr": "머신의 최고속도에 영향을 주는 파라미터입니다."
+            "kr": "머신의 최고 속도에 영향을 주는 파라미터입니다."
         },
         "detail":{
             "en": [
@@ -24,7 +24,7 @@
                 "100で頭打ちになり、100を超えても速くなりません。（スピード100 = +5km/h）",
                 "スピードによる速度は「基本速度」なので、追加速度の上限（+38km/h）やブーストの上限（+40km/h）に引っかかりません。（Speed Document by Yoshister 基準）",
                 "リング0枚と100枚の差は約14km/hとはるかに大きく、チャージダッシュやスリップストリーム、ダッシュパネルの影響も大きいため、対戦では優先度が高くないパラメータです。",
-                "一方でタイムアタックでは軽視できません。上位記録にはスピードタイプのキャラを乗せた構成が多く、ダッシュ・ハンドリング・スピードのバランスが重要です。",
+                "一方でタイムトライアルでは軽視できません。上位記録にはスピードタイプのキャラを乗せた構成が多く、ダッシュ・ハンドリング・スピードのバランスが重要です。",
                 "以下の動画は（左：スピード0、右：スピード100）の違いです。リング100枚の状態で、スピード0 = 194~195km/h、スピード100 = 199~200km/hです。（v1.3.1で撮影）"
             ],
             "kr": [
@@ -32,8 +32,8 @@
                 "100에서 멈추며, 100을 넘겨도 더 빨라지지 않습니다. (스피드 100 = +5km/h)",
                 "스피드로 얻는 속도는 '기본 속도'라서, 추가 속도 상한(+38km/h)과 부스트 상한(+40km/h)에 걸리지 않습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
                 "링 0개와 100개의 차이가 약 14km/h로 훨씬 크고, 차지 대시·슬립스트림·대시 패널의 영향도 커서 대전에서는 우선순위가 높지 않은 파라미터입니다.",
-                "반대로 타임어택에서는 무시하기 어렵습니다. 상위 기록에는 스피드 타입 캐릭터를 태운 구성이 많고, 대시·핸들링·스피드의 균형이 중요합니다.",
-                "아래 예시 영상은 (왼쪽 : 스피드 0, 오른쪽 : 스피드 100)의 차이입니다. 링 100개 기준 스피드 0 = 194~195km/h, 스피드 100 = 199~200km/h입니다. (v1.3.1 촬영)"
+                "반대로 타임 트라이얼에서는 무시하기 어렵습니다. 상위 기록에는 스피드 타입 캐릭터를 태운 구성이 많고, 대시·핸들링·스피드의 균형이 중요합니다.",
+                "아래 예시 영상은 (왼쪽: 스피드 0, 오른쪽: 스피드 100)의 차이입니다. 링 100개 기준 스피드 0 = 194~195km/h, 스피드 100 = 199~200km/h입니다. (v1.3.1 촬영)"
             ]
         },
         "note_links" : [
@@ -52,7 +52,7 @@
             "kr": "액셀"
         },
         "description":{
-            "en": "A parameter that affects how quickly the machine builds up to its top speed.",
+            "en": "A stat that affects how quickly the machine builds up to its top speed.",
             "jp": "マシンが最高速度まで加速する速さに影響を与えるパラメータです。",
             "kr": "머신이 최고 속도까지 올라가는 빠르기에 영향을 주는 파라미터입니다."
         },
@@ -60,8 +60,8 @@
             "en": [
                 "The higher it is, the faster you reach top speed. You also recover faster after hitting a wall or driving over a slowdown area.",
                 "It does not shorten the stun after getting hit. It only shortens the time from when you start accelerating again to reaching top speed. (Accel 20 vs 28: about 0.1 seconds per hit)",
-                "Your speed inside run-off (slowdown) areas also goes up very slightly.",
-                "While the 'Perfect Charge Boost' effect is active, your run-off speed rises from about 125~127 km/h to 132~136 km/h, and with Accel 100 it reaches the 180 km/h range regardless of machine type. If you have already slowed down inside the run-off area, it only rises to 140 km/h. (@Src_Higurin on X)",
+                "Your speed inside runoff (slowdown) areas also goes up very slightly.",
+                "While the 'Perfect Charge Boost' effect is active, your runoff speed rises from about 125~127 km/h to 132~136 km/h, and with Accel 100 it reaches the 180 km/h range regardless of machine type. If you have already slowed down inside the runoff area, it only rises to 140 km/h. (@Src_Higurin on X)",
                 "It widens the green (success) zone of the Start Boost gauge. The example image below (Left: Accel 9, Right: Accel 100) is taken from atwiki.",
                 "This game has a hidden 'gear shift' system that is not shown on screen.",
                 "There is a bug where certain Accel ranges actually make you reach top speed more slowly. Check the 'Acceleration stat table' reference below.",
@@ -80,12 +80,12 @@
             "kr": [
                 "높을수록 최고 속도에 빨리 도달합니다. 벽에 부딪히거나 감속 구역을 밟은 뒤에도 빨리 회복합니다.",
                 "피격 후 경직 시간은 줄어들지 않습니다. 다시 가속을 시작한 뒤 최고 속도까지 오르는 시간만 줄어듭니다. (액셀 20과 28의 차이는 피격 1회당 약 0.1초)",
-                "감속 구역(런오프) 안에서 달리는 속도도 아주 조금 오릅니다.",
-                "「저스트 차지 대시」 효과 중에는 런오프 구역 속도가 약 125~127km/h에서 132~136km/h로 오르고, 액셀 100이면 머신 타입과 상관없이 180km/h대까지 오릅니다. 단, 런오프 안에서 이미 감속한 상태라면 140km/h까지만 오릅니다. (X · @Src_Higurin)",
-                "스타트 대시 게이지의 초록 범위(성공 범위)가 넓어집니다. 아래 예시 사진(왼쪽 : 액셀 9, 오른쪽 : 액셀 100)은 atwiki에서 가져왔습니다.",
+                "감속 구역(런 오프) 안에서 달리는 속도도 아주 조금 오릅니다.",
+                "「저스트 차지 대시」 효과 중에는 런 오프 구역 속도가 약 125~127km/h에서 132~136km/h로 오르고, 액셀 100이면 머신 타입과 상관없이 180km/h대까지 오릅니다. 단, 런 오프 안에서 이미 감속한 상태라면 140km/h까지만 오릅니다. (X · @Src_Higurin)",
+                "스타트 대시 게이지의 초록 범위(성공 범위)가 넓어집니다. 아래 예시 사진(왼쪽: 액셀 9, 오른쪽: 액셀 100)은 atwiki에서 가져왔습니다.",
                 "이 게임에는 화면에 보이지 않는 '기어 변속' 시스템이 있습니다.",
-                "특정 액셀 구간에서는 오히려 최고 속도에 늦게 도달하는 버그가 있습니다. 아래 '액셀 수치 테이블' 참고 자료를 확인하세요.",
-                "아래 예시 영상은 (왼쪽 : 액셀 0, 오른쪽 : 액셀 100)의 차이입니다. (v1.3.1 촬영)"
+                "특정 액셀 구간에서는 오히려 최고 속도에 늦게 도달하는 버그가 있습니다. 아래 '액셀 수치 테이블' 참고 자료를 확인하면 됩니다.",
+                "아래 예시 영상은 (왼쪽: 액셀 0, 오른쪽: 액셀 100)의 차이입니다. (v1.3.1 촬영)"
             ]
         },
         "note_links" : [
@@ -107,9 +107,9 @@
             "kr": "핸들링"
         },
         "description":{
-            "en": "A parameter that determines the machine's cornering. The higher the value, the sharper you can turn, and left/right steering during a drift becomes easier.",
+            "en": "A stat that determines the machine's cornering. The higher the value, the sharper you can turn, and left/right steering during a drift becomes easier.",
             "jp": "マシンのコーナリングを決定するパラメータです。数値が高いほどより鋭く曲がることができ、ドリフト時の左右の操作が容易になります。",
-            "kr": "머신의 코너링을 결정하는 파라미터 입니다. 수치가 높을수록 더 많이 꺾을 수 있고, 드리프트 시 좌우 조작이 쉬워집니다."
+            "kr": "머신의 코너링을 결정하는 파라미터입니다. 수치가 높을수록 더 많이 꺾을 수 있고, 드리프트 시 좌우 조작이 쉬워집니다."
         },
         "detail":{
             "en": [
@@ -132,9 +132,9 @@
                 "높을수록 더 많이 꺾이고, 드리프트 중 스틱으로 각도를 세밀하게 조절하기 쉬워집니다.",
                 "차이를 영상으로 보여 주기는 어렵지만, 「하이퍼 링 엔진」처럼 핸들링이 크게 오르면 바로 체감됩니다.",
                 "너무 높아도 문제입니다. '핸들링 머신 + 핸들링 캐릭터'처럼 높게 맞추면 스틱을 안쪽이나 중립에 둬도 너무 많이 꺾입니다. 바깥으로 꺾는 일이 늘어 차지가 느려지고, 직선 드리프트도 어려워집니다.",
-                "보통은 40~60 정도가 다루기 쉽습니다. 코스와 자신의 감각에 맞게 조절하세요.",
+                "보통은 40~60 정도가 다루기 쉽습니다. 코스와 자신의 감각에 맞게 조절하는 것이 좋습니다.",
                 "핸들링 수치 자체는 차지 속도에 영향이 없습니다. 차지는 드리프트 방향으로 깊게 꺾을수록 빨라지는데, 핸들링은 꺾는 양만 바꿀 뿐입니다.",
-                "핸들링이 높다고 코너를 빨리 도는 것은 아닙니다. 핸들링 타입 머신이 코너에서 빠른 건 머신 타입 보정 덕분입니다. (드리프트 중 +2km/h, 부스트 중 +4km/h)"
+                "핸들링이 높다고 코너를 빨리 도는 것은 아닙니다. 핸들링 타입 머신이 코너에서 빠른 것은 머신 타입 보정 덕분입니다. (드리프트 중 +2km/h, 부스트 중 +4km/h)"
             ]
         },
         "note_links": [
@@ -148,7 +148,7 @@
             "kr": "파워"
         },
         "description":{
-            "en": "A parameter that decides who loses rings when machines collide, and how easily you get pushed around.",
+            "en": "A stat that decides who loses rings when machines collide, and how easily you get pushed around.",
             "jp": "マシン同士がぶつかった時にリングを落とすかどうかと、押されにくさに影響するパラメータです。",
             "kr": "머신끼리 부딪혔을 때 링을 잃는지와 잘 밀리는지에 영향을 주는 파라미터입니다."
         },
@@ -180,8 +180,8 @@
                 "상위권이 같은 메타 머신을 쓰는 레이스에서는, 파워가 조금 더 높은 캐릭터나 파츠를 쓰면 링 싸움에서 유리합니다.",
                 "피격 후 회복 속도에는 영향이 없습니다.",
                 "파워 타입 머신이 벽에 부딪혀도 링을 잃지 않고 대시 타입이 2개를 잃는 것은 머신 타입 특성이며, 파워 수치와는 관계없습니다.",
-                "「스핀 드리프트」로 튕겨내는 힘은 v1.4.1에서 특히 자신의 파워가 낮을 때 강해지도록 조정되었습니다. (공식 패치 노트)",
-                "아래 예시 영상은 (왼쪽 : 파워가 다른 경우, 오른쪽 : 파워가 같은 경우)의 차이입니다. (v1.3.1 촬영)"
+                "「스핀 드리프트」로 튕겨 내는 힘은 v1.4.1에서 특히 자신의 파워가 낮을 때 강해지도록 조정되었습니다. (공식 패치 노트)",
+                "아래 예시 영상은 (왼쪽: 파워가 다른 경우, 오른쪽: 파워가 같은 경우)의 차이입니다. (v1.3.1 촬영)"
             ]
         },
         "example":[
@@ -201,14 +201,14 @@
             "kr": "대시"
         },
         "description":{
-            "en": "A parameter that affects the drift charge speed. It does not affect the length of the Charge Boost.",
+            "en": "A stat that affects the drift charge speed. It does not affect the length of the Charge Boost.",
             "jp": "ドリフトのチャージ速度に影響を与えるパラメータです。チャージダッシュの距離には影響しません。",
             "kr": "드리프트 차지 속도에 영향을 주는 파라미터입니다. 차지 대시의 길이에는 영향을 주지 않습니다."
         },
         "detail":{
             "en": [
                 "The higher it is, the faster your drift charge builds. It stops at 88; going above that has no effect.",
-                "It also applies to air drifts in Air Mode and charging in Water Mode.",
+                "It also applies to air drifts in Flight Form and charging in Water Form.",
                 "It does not change the length or speed of the Charge Boost. Unlike the official description, the boost is the same at the same level regardless of your Dash value.",
                 "Time to reach Lv4 is about 5.5 seconds at Dash 2 and about 3.6 seconds at Dash 88, roughly a 1.5x difference. The Lv1 → Lv2 step is less affected by Dash. See the 'Dash stat graph' reference below for details.",
                 "If you want faster charging, charge gadgets like 'Lv1 Quick Charge' are usually more efficient than 'Boost Tuner' or 'Boost Machine Kit'. Dash-type machines also hit the 88 cap quickly.",
@@ -217,7 +217,7 @@
             ],
             "jp": [
                 "高いほどドリフトのチャージが早く溜まります。88で頭打ちになり、それ以上は効果がありません。",
-                "空中モードの空中ドリフトや水上モードのチャージにも適用されます。",
+                "飛行フォームの空中ドリフトや水上フォームのチャージにも適用されます。",
                 "チャージダッシュの長さや速さは変わりません。公式の説明とは異なり、同じレベルならダッシュ値に関係なく同じです。",
                 "Lv4到達時間はダッシュ2で約5.5秒、ダッシュ88で約3.6秒と約1.5倍の差があります。1段階→2段階の区間はダッシュの影響が小さいです。詳しくは以下の「ダッシュ数値グラフ」の参考資料を見てください。",
                 "チャージを早くしたいなら、「ダッシュチューン」や「ダッシュマシンキット」より、「ファーストファストチャージ」などのチャージ強化ガジェットの方が基本的に効率的です。ダッシュタイプのマシンはすぐに88の上限に達します。",
@@ -228,10 +228,10 @@
                 "높을수록 드리프트 차지가 빨리 쌓입니다. 88에서 멈추며, 그 이상은 효과가 없습니다.",
                 "비행 모드의 공중 드리프트와 수상 모드의 차지에도 적용됩니다.",
                 "차지 대시의 길이와 속도는 바뀌지 않습니다. 공식 설명과 달리, 같은 레벨이면 대시 수치와 상관없이 같습니다.",
-                "Lv4 도달 시간은 대시 2에서 약 5.5초, 대시 88에서 약 3.6초로 약 1.5배 차이가 납니다. Lv1 → Lv2 구간은 대시의 영향을 적게 받습니다. 자세한 건 아래 '대시 수치 그래프' 참고 자료를 보세요.",
+                "Lv4 도달 시간은 대시 2에서 약 5.5초, 대시 88에서 약 3.6초로 약 1.5배 차이가 납니다. Lv1 → Lv2 구간은 대시의 영향을 적게 받습니다. 자세한 내용은 아래 '대시 수치 그래프' 참고 자료를 확인하면 됩니다.",
                 "차지를 빨리 하고 싶다면 「대시 튠」이나 「대시 머신 키트」보다 「퍼스트 패스트 차지」 같은 차지 강화 가젯이 보통 더 효율적입니다. 대시 타입 머신은 88 상한에 금방 걸립니다.",
                 "머신 선택이 고민되면, 쓰고 싶은 타입 중 대시가 높은 것, 그중에서 파워가 높은 것을 고르면 무난합니다.",
-                "아래 예시 영상은 (왼쪽 : 대시 2, 오른쪽 : 대시 100)의 차이입니다. (v1.3.1 촬영)"
+                "아래 예시 영상은 (왼쪽: 대시 2, 오른쪽: 대시 100)의 차이입니다. (v1.3.1 촬영)"
             ]
         },
         "note_links": [

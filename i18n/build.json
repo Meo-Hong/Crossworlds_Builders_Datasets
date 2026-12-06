@@ -27,8 +27,8 @@
     },
     "statSectionTitle": {
       "en": "Stat Changes",
-      "jp": "ステータス変化",
-      "kr": "스탯 변화"
+      "jp": "パラメータ変化",
+      "kr": "파라미터 변화"
     },
     "effectTitle": {
       "en": "Effect",
@@ -128,7 +128,7 @@
     "viewDetails": {
       "en": "View details",
       "jp": "詳細を見る",
-      "kr": "자세히보기"
+      "kr": "자세히 보기"
     },
     "descriptionDetail": {
       "en": "Description (detail)",
@@ -233,7 +233,7 @@
     "gadgetRemoveNotice": {
       "en": "(Click a gadget to remove it individually)",
       "jp": "（ガジェットをクリックすると個別に削除できます）",
-      "kr": "(가젯을 누르면 개별 삭제가 가능합니다)"
+      "kr": "(가젯을 누르면 개별 삭제할 수 있습니다)"
     },
     "appliedGadgetEffectsTitle": {
       "en": "Applied Gadget Effects",
@@ -357,17 +357,12 @@
     "selectType": {
       "en": "Select Machine Type",
       "jp": "マシンタイプを選択してください",
-      "kr": "머신 타입을 선택하세요"
+      "kr": "머신 타입 선택"
     },
     "changeType": {
       "en": "Change Type",
       "jp": "タイプ変更",
       "kr": "타입 변경"
-    },
-    "sortLabel": {
-      "en": "Sort",
-      "jp": "並び替え",
-      "kr": "정렬"
     },
     "sortLabel": {
       "en": "Sort",
@@ -468,8 +463,8 @@
   "machineTypeTableHeader": {
     "stat": {
       "en": "Stat",
-      "jp": "ステータス",
-      "kr": "능력치"
+      "jp": "パラメータ",
+      "kr": "파라미터"
     },
     "tendency": {
       "en": "Tendency",
@@ -480,8 +475,8 @@
   "statTable": {
     "not": {
       "en": "Default Stats",
-      "jp": "基本ステータス",
-      "kr": "기본 스탯"
+      "jp": "基本パラメータ",
+      "kr": "기본 파라미터"
     },
     "equal": {
       "en": "Matching Type",
