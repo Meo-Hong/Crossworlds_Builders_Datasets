@@ -3709,20 +3709,20 @@
                     "description":{
                         "en" : [
                             "This run-off shortcut is in the last beach section, after you come back from the stone ruins and head for the finish line.",
-                            "Cut across the grass on the inside of the left-hand corner, then keep going straight over the patterned shallow water (run-off area) by the shore to head right into the finish line.",
-                            "Both parts are run-off areas, so you need a boost to get through without losing speed.",
+                            "Where the dirt road bends left, do not follow it. Go straight across the grass (run-off area) to join the wooden deck road along the shore right away.",
+                            "The grass is a run-off area, so you need to be in the 'Ignore run-off' state, such as from a boost, to get through without losing speed.",
                             "Since this is the very last section of the course, it is especially useful for a comeback on the Final Lap."
                         ],
                         "jp" : [
                             "石造りの遺跡区間から戻り、ゴールへ向かうコース最後の海岸区間にあるランオフショートカットです。",
-                            "左コーナーの内側の芝生を横切り、そのまま海岸沿いの模様が描かれた浅瀬（ランオフ区間）をまっすぐ進むと、ゴールへ一直線に入れます。",
-                            "どちらもランオフ区間なので、速度を落とさずに抜けるにはブーストが必要です。",
+                            "ダートの道が左へ曲がる地点でコースに沿って曲がらず、そのまま直進して芝生（ランオフ区間）を横切ると、海岸沿いの木製デッキの道にすぐ合流できます。",
+                            "芝生はランオフ区間なので、速度を落とさずに抜けるにはブーストなどで「ランオフ無視」判定の状態になっている必要があります。",
                             "コースの最後の区間なので、ファイナルラップで逆転を狙うときに特に役立ちます。"
                         ],
                         "kr" : [
                             "석조 유적 구간에서 돌아와 결승선으로 향하는 코스 마지막 해안 구간의 런오프 숏컷입니다.",
-                            "왼쪽으로 꺾이는 코너 안쪽의 잔디를 가로지르고, 이어서 바닷가의 무늬가 깔린 얕은 물(런오프 구간)을 곧게 달리면 결승선으로 바로 들어갈 수 있습니다.",
-                            "두 곳 모두 런오프 구간이기 때문에 속도를 잃지 않고 지나가려면 부스트가 필요합니다.",
+                            "흙길이 왼쪽으로 꺾이는 지점에서 코스를 따라 돌지 않고 그대로 직진해 잔디(런오프 구간)를 가로지르면, 해안의 나무 데크 길로 바로 합류할 수 있습니다.",
+                            "잔디는 런오프 구간이기 때문에 속도를 잃지 않고 지나가려면 부스트 등으로 '런오프 무시' 판정 상태가 되어 있어야 합니다.",
                             "코스의 마지막 구간이므로 파이널 랩에서 역전을 노릴 때 특히 유용합니다."
                         ]
                     },
