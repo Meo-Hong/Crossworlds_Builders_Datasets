@@ -1753,9 +1753,9 @@
                 "kr": "스타터"
             },
             "description": {
-                "en": "+40 to all stats during Lap 1. (The in-game description says +30, but the actual effect is +40) (Note: X @thetakappa__)",
-                "jp": "LAP 1の間、すべてのパラメータを+40。(ゲーム内の説明では+30と表記されているが、実際の性能は+40)（参考：X @thetakappa__）",
-                "kr": "LAP 1 동안 모든 파라미터를 40 올립니다. (인게임 설명에는 +30으로 표기되어 있으나, 실제 성능은 +40) (참고: X @thetakappa__)"
+                "en": "+40 to all stats during Lap 1.",
+                "jp": "LAP 1の間、すべてのパラメータを+40。",
+                "kr": "LAP 1 동안 모든 파라미터를 40 올립니다."
             },
             "gadget_type": "Power Up",
             "slots": 1,
