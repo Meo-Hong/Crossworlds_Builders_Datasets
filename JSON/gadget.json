@@ -4444,6 +4444,65 @@
             }
         },
         {
+            "id": "gadget_136",
+            "name": {
+                "en": "Drift Charge Kit 2",
+                "jp": "ドリフトチャージ短縮キット2",
+                "kr": "드리프트 차지 단축 키트 2"
+            },
+            "description": {
+                "en": "A kit that applies 「Mini Lv1 Quick Charge」 + 「Lv2 Quick Charge」 + 「Lv3 Quick Charge」 effect. and 'Handling +3' effect.",
+                "jp": "「ファーストファストチャージミニ」, 「セカンドファストチャージ」, 「サードファストチャージ」が適用され、ハンドリングパラメータ +3 増加します。",
+                "kr": "「퍼스트 패스트 차지 미니」, 「세컨드 패스트 차지」, 「서드 패스트 차지」가 적용되며, 핸들링 파라미터 +3 증가합니다."
+            },
+            "gadget_type": "Standard Kit",
+            "slots": 3,
+            "image": "gadget_136.png",
+            "unlock": {
+                "en": [
+                    "Earn 150 points in \"Bayonetta Festival\""
+                ],
+                "jp": [
+                    "「ベヨネッタフェスタ」で150ポイント獲得"
+                ],
+                "kr": [
+                    "「베요네타 페스타」에서 150 포인트 획득"
+                ]
+            },
+            "effect": {
+                "en": "「Mini Lv1 Quick Charge」 + 「Lv2 Quick Charge」 + 「Lv3 Quick Charge」 + 「Handling +3」",
+                "jp": "「ファーストファストチャージミニ」 + 「セカンドファストチャージ」 + 「サードファストチャージ」 + 「ハンドリング +3」",
+                "kr": "「퍼스트 패스트 차지 미니」 + 「세컨드 패스트 차지」 + 「서드 패스트 차지」 + 「핸들링 +3」"
+            },
+            "patch": {},
+            "stat_table": {
+                "not": {
+                    "speed": 0,
+                    "acceleration": 0,
+                    "handling": 3,
+                    "power": 0,
+                    "boost": 0
+                }
+            },
+            "kit_include": {
+                "en": [
+                    "Mini Lv1 Quick Charge",
+                    "Lv2 Quick Charge",
+                    "Lv3 Quick Charge"
+                ],
+                "jp": [
+                    "ファーストファストチャージミニ",
+                    "セカンドファストチャージ",
+                    "サードファストチャージ"
+                ],
+                "kr": [
+                    "퍼스트 패스트 차지 미니",
+                    "세컨드 패스트 차지",
+                    "서드 패스트 차지"
+                ]
+            }
+        },
+        {
             "id": "gadget_077",
             "name": {
                 "en": "Item Hoarder Kit",
@@ -7168,65 +7227,6 @@
             },
             "patch": {},
             "stat_table": null
-        },
-        {
-            "id": "gadget_332",
-            "name": {
-                "en": "Drift Charge Kit 2(Unknown)",
-                "jp": "Drift Charge Kit 2(未確認)",
-                "kr": "Drift Charge Kit 2(미확정)"
-            },
-            "description": {
-                "en": "A kit that includes 「Mini Lv1 Quick Charge」, 「Lv2 Quick Charge」, 「Lv3 Quick Charge」, and +3 Handling. (Unknown)",
-                "jp": "「ファーストファストチャージミニ」, 「セカンドファストチャージ」, 「サードファストチャージ」, ハンドリング+3を内包するキット。(未確認)",
-                "kr": "「퍼스트 패스트 차지 미니」, 「세컨드 패스트 차지」, 「서드 패스트 차지」, 핸들링 +3을 포함하는 키트입니다. (미확정)"
-            },
-            "gadget_type": "Dummy",
-            "slots": 3,
-            "image": "gadget_default_kit.png",
-            "unlock": {
-                "en": [
-                    "Dummy"
-                ],
-                "jp": [
-                    "ダミー"
-                ],
-                "kr": [
-                    "더미"
-                ]
-            },
-            "effect": {
-                "en": "「Mini Lv1 Quick Charge」 + 「Lv2 Quick Charge」 + 「Lv3 Quick Charge」 + 「+3 Handling」 (Unknown)",
-                "jp": "「ファーストファストチャージミニ」 + 「セカンドファストチャージ」 + 「サードファストチャージ」 + 「ハンドリング+3」(未確認)",
-                "kr": "「퍼스트 패스트 차지 미니」 + 「세컨드 패스트 차지」 + 「서드 패스트 차지」 + 「핸들링 +3」(미확정)"
-            },
-            "patch": {},
-            "stat_table": {
-                "not": {
-                    "speed": 0,
-                    "acceleration": 0,
-                    "handling": 3,
-                    "power": 0,
-                    "boost": 0
-                }
-            },
-            "kit_include": {
-                "en": [
-                    "Mini Lv1 Quick Charge",
-                    "Lv2 Quick Charge",
-                    "Lv3 Quick Charge"
-                ],
-                "jp": [
-                    "ファーストファストチャージミニ",
-                    "セカンドファストチャージ",
-                    "サードファストチャージ"
-                ],
-                "kr": [
-                    "퍼스트 패스트 차지 미니",
-                    "세컨드 패스트 차지",
-                    "서드 패스트 차지"
-                ]
-            }
         },
         {
             "id": "gadget_333",
