@@ -12,6 +12,7 @@
 | `i18n/` | UI 번역 (`en` / `jp` / `kr`) |
 | `JSON/` | 캐릭터, 가젯, 아이템, 머신, 맵 등 게임 데이터 |
 | `JSON/meta/` | 대회 라운드별 메타 데이터 |
+| `downloads/` | 내려받기용 측정 자료 (하이퍼 링 엔진 속도 측정 원본 · 출처: 한국의 rhymeorange, 보완 데이터 EN) |
 
 ## 메타 데이터 안내 (`JSON/meta/LC_round*.json`)
 
@@ -84,6 +85,7 @@ If you find a typo, translation issue, or wrong value, please open a PR.
 | `i18n/` | UI translations (`en` / `jp` / `kr`) |
 | `JSON/` | Game data: characters, gadgets, items, machines, maps |
 | `JSON/meta/` | Meta data per tournament round |
+| `downloads/` | Downloadable measurement data (Hyper Ring Engine speed test original · source: rhymeorange (Korea), supplementary data EN) |
 
 ### About the meta data (`JSON/meta/LC_round*.json`)
 
@@ -156,6 +158,7 @@ This is an unofficial fan project and is not affiliated with SEGA.
 | `i18n/` | UI 翻訳（`en` / `jp` / `kr`） |
 | `JSON/` | キャラクター、ガジェット、アイテム、マシン、マップなどのゲームデータ |
 | `JSON/meta/` | 大会ラウンドごとのメタデータ |
+| `downloads/` | ダウンロード用の測定資料（ハイパーリングエンジン速度測定の原本 · 出典：韓国のrhymeorange、補足データ EN） |
 
 ### メタデータについて（`JSON/meta/LC_round*.json`）
 

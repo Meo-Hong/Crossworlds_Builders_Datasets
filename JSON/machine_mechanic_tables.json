@@ -33,8 +33,8 @@
         "Drift Charge Boost and Air Trick Boost show orange (Lv1) / purple (Lv2) / blue (Lv3) / rainbow (Lv4) flames by level, while Additional Speed has no visual effect.",
         "Boosts and Base Speed build up gradually and decay at a set rate.",
         "A Perfect Boost grants a momentary +40km/h boost and +10km/h Additional Speed for 0.5 seconds at the same time.",
-        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
         "The in-game speedometer flickers between two whole numbers when the value has a decimal; the number it stays on longer is closer to the actual value.",
+        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
         "Based on the Speed Document by Yoshister."
       ],
       "jp": [
@@ -42,8 +42,8 @@
         "ドリフトチャージダッシュとエアトリックブーストは、レベルに応じてオレンジ色(Lv1) / 紫色(Lv2) / 青色(Lv3) / 虹色(Lv4)の炎が出ます。追加速度には目に見える効果がありません。",
         "ブーストと基本速度は徐々に上がり、一定の速度で徐々に下がります。",
         "ジャストダッシュは、瞬間的な+40km/hのブーストと0.5秒間+10km/hの追加速度を同時に得ます。",
-        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
         "ゲーム内の速度計は、小数点の値のとき2つの整数の間で点滅し、長く留まる方が実際の値に近いです。",
+        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
         "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
@@ -51,8 +51,8 @@
         "드리프트 차지 대시와 에어 트릭 부스트는 레벨에 따라 주황색(Lv1) / 자주색(Lv2) / 파란색(Lv3) / 무지개색(Lv4) 불꽃이 나오고, 추가 속도는 눈에 보이는 효과가 없습니다.",
         "부스트와 기본 속도는 서서히 올랐다가 일정한 속도로 서서히 줄어듭니다.",
         "저스트 대시는 순간 +40km/h 부스트와 0.5초 동안 +10km/h 추가 속도를 함께 받습니다.",
-        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
         "게임 속도계는 소수점 값일 때 두 정수 사이를 깜빡이며, 더 오래 머무는 쪽이 실제 값에 가깝습니다.",
+        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
         "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
     }
@@ -64,9 +64,9 @@
       "kr": "추가 속도 증가 표"
     },
     "title": {
-      "en": "Slipstream & Ring Boost additional speed increase",
-      "jp": "スリップストリーム・リングダッシュ追加速度上昇",
-      "kr": "슬립스트림 및 링 대시 추가 속도 증가 효과"
+      "en": "Slipstream & Ring Gain Boost additional speed increase",
+      "jp": "スリップストリーム・リングゲットダッシュ追加速度上昇",
+      "kr": "슬립스트림 및 링 획득 대시 추가 속도 증가 효과"
     },
     "columns": {
       "en": ["Type", "Additional speed effect"],
@@ -101,19 +101,19 @@
     },
     "notes": {
       "en": [
-        "When activated simultaneously, the speeds stack, and together with the speed boost from rings, they are subject to an additional speed cap.",
-        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
-        "In v2.0.0, 'Ring Gain Boost' (including the one in the Acceleration Character Kit) was raised from +15km/h to +17km/h."
+        "When activated simultaneously, the speeds stack, and together with the speed increase from ring count, they are subject to an additional speed cap.",
+        "In v2.0.0, 'Ring Gain Boost' (including the one in the Acceleration Character Kit) was raised from +15km/h to +17km/h.",
+        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps."
       ],
       "jp": [
-        "同時に発動すると速度が加算され、リングによる速度増加も含めた合計値に対して、追加速度の上限が存在します。",
-        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
-        "v2.0.0で「リングゲットダッシュ」（アクセルキャラキットを含む）が+15km/h → +17km/hに上方修正されました。"
+        "同時に発動すると速度が加算され、リング数による速度増加も含めた合計値に対して、追加速度の上限が存在します。",
+        "v2.0.0で「リングゲットダッシュ」（アクセルキャラキットを含む）が+15km/h → +17km/hに上方修正されました。",
+        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。"
       ],
       "kr": [
-        "동시에 활성화되면 속도가 합산되며, 링 보유 수에 따른 속도 증가분까지 합산된 전체 값에 추가 속도 상한이 적용됩니다.",
-        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
-        "v2.0.0에서 「링 획득 대시」(「액셀 캐릭터 키트」 포함)가 +15km/h → +17km/h로 상향되었습니다."
+        "동시에 활성화되면 속도가 합산되며, 링 개수에 따른 속도 증가까지 합산된 전체 값에 추가 속도 상한이 적용됩니다.",
+        "v2.0.0에서 「링 획득 대시」(「액셀 캐릭터 키트」 포함)가 +15km/h → +17km/h로 상향되었습니다.",
+        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다."
       ]
     }
   },
@@ -130,55 +130,331 @@
     },
     "rows": {
       "en": [
-        ["~99 rings", "+0.07km/h ~ per ring (7km/h at 99 rings)"],
-        ["100 rings or more", "+14km/h (7km/h at 100 rings, then X)"],
+        ["~99 rings", "About +0.07km/h per ring (about +7km/h at 99 rings)"],
+        ["100 rings or more", "+14km/h (+7km/h more on reaching 100 rings, then no further increase)"],
         ["0 ring", "\"Spin Down\" effect applied when hit"],
         ["On ring pickup", "+1km/h per ring (0.3 sec)"]
       ],
       "jp": [
-        ["~99 リング", "リングあたり0.07km/h ~ 増加 (99リングで7km/h増加)"],
-        ["100~ リング", "14km/h 増加 (100リングで7km/h増加, 以降X)"],
+        ["~99 リング", "リング1個あたり約0.07km/h増加 (99リングで約+7km/h)"],
+        ["100~ リング", "+14km/h (100リング到達で+7km/h追加, 以降増加なし)"],
         ["0 リング", "ヒット時に \"スピンダウン\" 効果適用"],
-        ["リング獲得時", "リング1個ごとに+1km/h (0.3秒)"]
+        ["リング獲得時", "リング1個あたり+1km/h (0.3秒)"]
       ],
       "kr": [
-        ["~99개까지", "링당 0.07km/h~씩 속도 증가 (99개 모을 시 7km/h 증가)"],
-        ["100개 이상", "+14km/h 속도 증가 (100링 도달 시 +7km/h 증가, 이후 X)"],
+        ["~99개까지", "링 1개당 약 0.07km/h씩 증가 (링 99개일 때 약 +7km/h)"],
+        ["100개 이상", "+14km/h (링 100개 도달 시 +7km/h 추가, 이후 증가 없음)"],
         ["0개", "피격 시 '스핀 다운' 효과 적용"],
-        ["링 획득 순간", "링 1개마다 +1km/h (0.3초)"]
+        ["링 획득 순간", "링 1개당 +1km/h (0.3초)"]
       ]
     },
     "notes": {
       "en": [
-        "Indicates the amount of speed increase gained upon acquiring rings.",
-        "This effect is applied together with Slipstream and Ring Boost. However, effects from Boosts, Dash Panels, and similar sources are applied separately.",
+        "Indicates the speed increase by ring count.",
+        "This effect is applied together with Slipstream and Ring Gain Boost. However, effects from Boosts, Dash Panels, and similar sources are applied separately.",
         "\"Spin Down\" refers to the phenomenon where your speed is drastically reduced while spinning upon taking damage. It primarily occurs when getting hit with 0 rings, or when struck by \"King Boom Boo\"'s attack.",
         "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps."
       ],
       "jp": [
-        "リングを獲得した際に増加する、速度の増加量を意味します。",
-        "「スリップストリーム」, 「リングダッシュ」と共に適用される効果です。ただし、ブーストやダッシュパネルなどは別途適用されます。",
+        "リング数に応じた速度の増加量を表します。",
+        "「スリップストリーム」・「リングゲットダッシュ」と共に適用される効果です。ただし、ブーストやダッシュパネルなどは別途適用されます。",
         "「スピンダウン」とは、被弾時にスピンしながら速度が大幅に減速する現象です。主にリング0個での被弾、または「キングブーブ」の攻撃を受けた際に発生します。",
         "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。"
       ],
       "kr": [
-        "링 보유 수에 따른 속도 증가량을 나타냅니다.",
-        "슬립스트림·링 대시와 함께 적용되는 효과입니다. 단, 부스트와 대시 패널 등은 별도로 적용됩니다.",
+        "링 개수에 따른 속도 증가량을 나타냅니다.",
+        "슬립스트림·링 획득 대시와 함께 적용되는 효과입니다. 단, 부스트와 대시 패널 등은 별도로 적용됩니다.",
         "'스핀 다운'은 피격 시 스핀하며 속도가 크게 줄어드는 현상입니다. 주로 링 0개 상태에서 피격되거나 「킹 부부」의 공격을 맞았을 때 발생합니다.",
         "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다."
       ]
     }
   },
+  "hyperRingEngineSpeed": {
+    "sectionTitle": {
+      "en": "Hyper Ring Engine speed test",
+      "jp": "ハイパーリングエンジン速度測定",
+      "kr": "하이퍼 링 엔진 속도 측정"
+    }
+  },
+  "hyperRingEngineEffect": {
+    "title": {
+      "en": "Effect summary",
+      "jp": "効果まとめ",
+      "kr": "효과 정리"
+    },
+    "columns": {
+      "en": ["Effect", "Increase"],
+      "jp": ["効果", "上昇量"],
+      "kr": ["효과", "증가량"]
+    },
+    "rows": {
+      "en": [
+        ["Top speed bonus", "+0.03km/h per ring (+3km/h at 100 rings, then no further increase)"],
+        ["Stat increase", "+1 to all stats per ring (stops at stat 100)"],
+        ["Top speed from stat increase", "+0.05km/h per 1 Speed (up to 0.05 × (100 − build Speed) km/h)"],
+        ["Total at 100 rings (build Speed 20)", "+7km/h (stat increase +4km/h + top speed bonus +3km/h)"]
+      ],
+      "jp": [
+        ["最高速度ボーナス", "リング1個あたり+0.03km/h (100リングで+3km/h, 以降増加なし)"],
+        ["パラメータ上昇", "リング1個あたり全パラメータ+1 (パラメータ100で停止)"],
+        ["パラメータ上昇による速度", "スピード1あたり+0.05km/h (最大 0.05 × (100 − ビルドのスピード)km/h)"],
+        ["100リング時の合計 (ビルドのスピード20)", "+7km/h (パラメータ上昇 +4km/h + 最高速度ボーナス +3km/h)"]
+      ],
+      "kr": [
+        ["최고 속도 보너스", "링 1개당 +0.03km/h (링 100개에서 +3km/h, 이후 증가 없음)"],
+        ["파라미터 증가", "링 1개당 모든 파라미터 +1 (파라미터 100에서 멈춤)"],
+        ["파라미터 증가로 오르는 속도", "스피드 1당 +0.05km/h (최대 0.05 × (100 − 빌드 스피드)km/h)"],
+        ["링 100개 합계 (빌드 스피드 20)", "+7km/h (파라미터 증가 +4km/h + 최고 속도 보너스 +3km/h)"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Applies only while holding 1 or more rings, and consumes 1 ring per second.",
+        "The top speed bonus is Additional Speed, and the top speed from stat increase is Base Speed, so they are calculated separately.",
+        "The lower your build Speed, the more top speed you gain from the stat increase. (build Speed 20 → up to +4km/h, build Speed 60 → up to +2km/h)",
+        "Based on Race Park. In Time Trial, the top speed bonus is a fixed +4km/h.",
+        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps."
+      ],
+      "jp": [
+        "リングを1つ以上持っているときのみ適用され、1秒にリングを1つ消費します。",
+        "最高速度ボーナスは「追加速度」、パラメータ上昇による速度は「基本速度」として別々に計算されます。",
+        "ビルドのスピードが低いほど、パラメータ上昇による速度が大きくなります。(ビルドのスピード20 → 最大+4km/h、ビルドのスピード60 → 最大+2km/h)",
+        "レースパーク基準です。タイムトライアルでは最高速度ボーナスが+4km/hで固定されます。",
+        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。"
+      ],
+      "kr": [
+        "링이 1개 이상 있을 때만 적용되며, 1초에 링 1개씩 소비합니다.",
+        "최고 속도 보너스는 '추가 속도', 파라미터 증가로 오르는 속도는 '기본 속도'로 따로 계산됩니다.",
+        "빌드 스피드가 낮을수록 파라미터 증가로 오르는 속도가 커집니다. (빌드 스피드 20 → 최대 +4km/h, 빌드 스피드 60 → 최대 +2km/h)",
+        "레이스 파크 기준입니다. 타임 트라이얼에서는 최고 속도 보너스가 +4km/h로 고정됩니다.",
+        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다."
+      ]
+    }
+  },
+  "hyperRingEngineCharts": [
+    {
+      "title": {
+        "en": "Top speed by ring count",
+        "jp": "リング数別の最高速度",
+        "kr": "링 개수별 최고 속도"
+      },
+      "xLabel": {
+        "en": "Rings",
+        "jp": "リング数",
+        "kr": "링 개수"
+      },
+      "yLabel": {
+        "en": "Top speed (km/h)",
+        "jp": "最高速度 (km/h)",
+        "kr": "최고 속도 (km/h)"
+      },
+      "xTooltip": {
+        "en": "{x} rings",
+        "jp": "{x}リング",
+        "kr": "링 {x}개"
+      },
+      "x": { "min": 0, "max": 120, "step": 20 },
+      "y": { "min": 180, "max": 205, "step": 5, "decimals": 1 },
+      "series": [
+        { "key": "measured", "kind": "dot", "tone": "ink", "label": { "en": "Measured", "jp": "測定値", "kr": "측정값" } },
+        { "key": "model", "kind": "line", "tone": "accent", "label": { "en": "Stat increase + top speed bonus", "jp": "パラメータ上昇 + 最高速度ボーナス", "kr": "파라미터 증가 + 최고 속도 보너스" } },
+        { "key": "statOnly", "kind": "line", "tone": "primary", "label": { "en": "Stat increase only", "jp": "パラメータ上昇のみ", "kr": "파라미터 증가만" } },
+        { "key": "noEffect", "kind": "line", "tone": "muted", "label": { "en": "No HRE effect", "jp": "HRE効果なし", "kr": "HRE 효과 없음" } }
+      ],
+      "points": [
+      { "x": 0, "noEffect": 182, "statOnly": 182, "model": 182, "measured": 182 },
+      { "x": 10, "noEffect": 182.7, "statOnly": 183.2, "model": 183.5, "measured": 184 },
+      { "x": 20, "noEffect": 183.4, "statOnly": 184.4, "model": 185, "measured": 185 },
+      { "x": 30, "noEffect": 184.1, "statOnly": 185.6, "model": 186.5, "measured": 187 },
+      { "x": 40, "noEffect": 184.8, "statOnly": 186.8, "model": 188, "measured": 188 },
+      { "x": 50, "noEffect": 185.5, "statOnly": 188, "model": 189.5, "measured": 190 },
+      { "x": 60, "noEffect": 186.2, "statOnly": 189.2, "model": 191, "measured": 191 },
+      { "x": 70, "noEffect": 186.9, "statOnly": 190.4, "model": 192.5, "measured": 193 },
+      { "x": 80, "noEffect": 187.6, "statOnly": 191.6, "model": 194, "measured": 194 },
+      { "x": 90, "noEffect": 188.3, "statOnly": 192.3, "model": 195, "measured": 195 },
+      { "x": 99, "noEffect": 188.93, "statOnly": 192.93, "model": 195.9, "measured": null },
+      { "x": 100, "noEffect": 196, "statOnly": 200, "model": 203, "measured": null },
+      { "x": 112, "noEffect": 196, "statOnly": 200, "model": 203, "measured": 203 }
+      ],
+      "notes": {
+        "en": [
+          "The step at 100 rings is the +7km/h ring speed bonus for reaching 100 rings."
+        ],
+        "jp": [
+          "100リングの段差は、100リング到達時のリング速度+7km/hです。"
+        ],
+        "kr": [
+          "링 100개 지점의 계단은 링 100개 도달 시 더해지는 링 속도 +7km/h입니다."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Top speed bonus (back-calc)",
+        "jp": "最高速度ボーナス (逆算)",
+        "kr": "최고 속도 보너스 (역산)"
+      },
+      "xLabel": {
+        "en": "Rings",
+        "jp": "リング数",
+        "kr": "링 개수"
+      },
+      "yLabel": {
+        "en": "Bonus (km/h)",
+        "jp": "ボーナス (km/h)",
+        "kr": "보너스 (km/h)"
+      },
+      "xTooltip": {
+        "en": "{x} rings",
+        "jp": "{x}リング",
+        "kr": "링 {x}개"
+      },
+      "x": { "min": 0, "max": 120, "step": 20 },
+      "y": { "min": 0, "max": 4, "step": 1, "decimals": 1 },
+      "series": [
+        { "key": "backCalc", "kind": "dot", "tone": "ink", "label": { "en": "Back-calc (measured − stat increase only)", "jp": "逆算値 (測定値 − パラメータ上昇のみ)", "kr": "역산값 (측정값 − 파라미터 증가만)" } },
+        { "key": "fit", "kind": "line", "tone": "accent", "label": { "en": "0.03km/h per ring", "jp": "リング1個あたり0.03km/h", "kr": "링 1개당 0.03km/h" } }
+      ],
+      "points": [
+      { "x": 0, "fit": 0, "backCalc": 0 },
+      { "x": 10, "fit": 0.3, "backCalc": 0.8 },
+      { "x": 20, "fit": 0.6, "backCalc": 0.6 },
+      { "x": 30, "fit": 0.9, "backCalc": 1.4 },
+      { "x": 40, "fit": 1.2, "backCalc": 1.2 },
+      { "x": 50, "fit": 1.5, "backCalc": 2 },
+      { "x": 60, "fit": 1.8, "backCalc": 1.8 },
+      { "x": 70, "fit": 2.1, "backCalc": 2.6 },
+      { "x": 80, "fit": 2.4, "backCalc": 2.4 },
+      { "x": 90, "fit": 2.7, "backCalc": 2.7 },
+      { "x": 100, "fit": 3, "backCalc": null },
+      { "x": 112, "fit": 3, "backCalc": 3 }
+      ],
+      "notes": {
+        "en": [
+          "Every back-calculated value stays within ±0.5 of the 0.03km/h-per-ring line."
+        ],
+        "jp": [
+          "すべての逆算値が、リング1個あたり0.03km/hの直線から±0.5以内に収まります。"
+        ],
+        "kr": [
+          "모든 역산값이 링 1개당 0.03km/h 직선에서 ±0.5 안에 들어옵니다."
+        ]
+      }
+    }
+  ],
+  "hyperRingEngineTest": {
+    "title": {
+      "en": "Top speed by ring count (Amy + Pink Cabriolet, build Speed 20)",
+      "jp": "リング数別の最高速度測定 (エミー + ピンクカブリオレ, ビルドのスピード20)",
+      "kr": "링 개수별 최고 속도 측정 (에이미 + 핑크 카브리올레, 빌드 스피드 20)"
+    },
+    "columns": {
+      "en": ["Rings", "Measured", "No HRE effect", "Stat increase only", "Top speed bonus (back-calc)"],
+      "jp": ["リング数", "測定値", "HRE効果なし", "パラメータ上昇のみ", "最高速度ボーナス (逆算)"],
+      "kr": ["링 개수", "측정값", "HRE 효과 없음", "파라미터 증가만", "최고 속도 보너스 (역산)"]
+    },
+    "rows": {
+      "en": [
+        ["0", "182", "182.0", "182.0", "0.0"],
+        ["10", "184", "182.7", "183.2", "+0.8"],
+        ["20", "185", "183.4", "184.4", "+0.6"],
+        ["30", "187", "184.1", "185.6", "+1.4"],
+        ["40", "188", "184.8", "186.8", "+1.2"],
+        ["50", "190", "185.5", "188.0", "+2.0"],
+        ["60", "191", "186.2", "189.2", "+1.8"],
+        ["70", "193", "186.9", "190.4", "+2.6"],
+        ["80", "194", "187.6", "191.6", "+2.4"],
+        ["90", "195", "188.3", "192.3", "+2.7"],
+        ["112", "203", "196.0", "200.0", "+3.0"]
+      ],
+      "jp": [
+        ["0", "182", "182.0", "182.0", "0.0"],
+        ["10", "184", "182.7", "183.2", "+0.8"],
+        ["20", "185", "183.4", "184.4", "+0.6"],
+        ["30", "187", "184.1", "185.6", "+1.4"],
+        ["40", "188", "184.8", "186.8", "+1.2"],
+        ["50", "190", "185.5", "188.0", "+2.0"],
+        ["60", "191", "186.2", "189.2", "+1.8"],
+        ["70", "193", "186.9", "190.4", "+2.6"],
+        ["80", "194", "187.6", "191.6", "+2.4"],
+        ["90", "195", "188.3", "192.3", "+2.7"],
+        ["112", "203", "196.0", "200.0", "+3.0"]
+      ],
+      "kr": [
+        ["0개", "182", "182.0", "182.0", "0.0"],
+        ["10개", "184", "182.7", "183.2", "+0.8"],
+        ["20개", "185", "183.4", "184.4", "+0.6"],
+        ["30개", "187", "184.1", "185.6", "+1.4"],
+        ["40개", "188", "184.8", "186.8", "+1.2"],
+        ["50개", "190", "185.5", "188.0", "+2.0"],
+        ["60개", "191", "186.2", "189.2", "+1.8"],
+        ["70개", "193", "186.9", "190.4", "+2.6"],
+        ["80개", "194", "187.6", "191.6", "+2.4"],
+        ["90개", "195", "188.3", "192.3", "+2.7"],
+        ["112개", "203", "196.0", "200.0", "+3.0"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Measured in Race Park. (unit: km/h)",
+        "No HRE effect = reference speed 181 + build Speed 20 (+1km/h) + ring speed. Stat increase only = that plus the top speed from stat increase.",
+        "Top speed bonus (back-calc) = measured − stat increase only. The speedometer shows whole numbers, so each row wobbles by about ±0.5.",
+        "Fitting all back-calculated values with one line gives 0.030~0.035km/h per ring and +3.0km/h at 100 rings, matching the official 'up to +3km/h'.",
+        "The last row was measured at 112 rings. Ring speed, stat increase and the top speed bonus all stop at 100, so it equals 100 rings.",
+        "Reference speed 181km/h is for 0 rings and Speed 0. Ring speed follows the 'Ring Gain Speed Increase' table (about +0.07km/h per ring, +7km/h on reaching 100 rings)."
+      ],
+      "jp": [
+        "レースパークで測定した値です。(単位 km/h)",
+        "HRE効果なし = 基準速度181 + ビルドのスピード20 (+1km/h) + リング速度、パラメータ上昇のみ = これにパラメータ上昇による速度を加えた値です。",
+        "最高速度ボーナス (逆算) = 測定値 − パラメータ上昇のみ。速度計は整数表示のため、行ごとに±0.5程度ぶれます。",
+        "逆算値全体を1本の直線で合わせると、リング1個あたり0.030~0.035km/h、100リングで+3.0km/hとなり、公式説明の「最大+3km/h」と一致します。",
+        "最後の行は112リングでの測定値です。リング速度・パラメータ上昇・最高速度ボーナスはすべて100で止まるため、100リングと同じです。",
+        "基準速度181km/hはリング0・スピード0の値です。リング速度は「リング数に応じた速度増加効果」の表 (リング1個あたり約0.07km/h、100リング到達で+7km/h) を基準に計算しています。"
+      ],
+      "kr": [
+        "레이스 파크에서 측정한 값입니다. (단위 km/h)",
+        "HRE 효과 없음 = 기준 속도 181 + 빌드 스피드 20 (+1km/h) + 링 속도, 파라미터 증가만 = 여기에 파라미터 증가로 오르는 속도를 더한 값입니다.",
+        "최고 속도 보너스 (역산) = 측정값 − 파라미터 증가만. 속도계가 정수로 표시되어 칸마다 ±0.5 정도 흔들립니다.",
+        "역산값 전체를 하나의 직선으로 맞추면 링 1개당 0.030~0.035km/h, 링 100개에서 +3.0km/h로 공식 설명 '최대 +3km/h'와 일치합니다.",
+        "마지막 행은 링 112개 측정값입니다. 링 속도·파라미터 증가·최고 속도 보너스 모두 100에서 멈추므로 링 100개와 같습니다.",
+        "기준 속도 181km/h는 링 0개·스피드 0 기준이고, 링 속도는 '링 개수에 따른 속도 증가 효과' 표(링 1개당 약 0.07km/h, 링 100개 도달 시 +7km/h)를 기준으로 계산했습니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": {
+          "en": "Original HRE data by rhymeorange (Korea)",
+          "jp": "韓国のrhymeorange — ハイパーリングエンジン Excelデータ原本",
+          "kr": "한국의 rhymeorange — 하이퍼 링 엔진 엑셀 데이터 원본"
+        },
+        "url": "https://raw.githubusercontent.com/Meo-Hong/Crossworlds_Builders_Datasets/main/downloads/SRCW_HRE_Bonus_Test.xlsx"
+      },
+      {
+        "label": {
+          "en": "Supplementary (EN)",
+          "jp": "補足データ (EN)",
+          "kr": "내용 보완 데이터 (EN)"
+        },
+        "text": "SRCW_HRE_Bonus_Model_EN.xlsx",
+        "url": "https://raw.githubusercontent.com/Meo-Hong/Crossworlds_Builders_Datasets/main/downloads/SRCW_HRE_Bonus_Model_EN.xlsx"
+      }
+    ]
+  },
   "typeSpeedCap": {
     "title": {
       "en": "Type-specific additional speed cap",
-      "jp": "タイプ別追加速度上昇上限",
-      "kr": "타입별 추가 속도 증가 상한선"
+      "jp": "タイプ別追加速度上限",
+      "kr": "타입별 추가 속도 상한"
     },
     "columns": {
-      "en": ["Machine type", "Speed increase cap"],
-      "jp": ["マシンタイプ", "速度上昇上限"],
-      "kr": ["머신 타입", "속도 증가 상한선"]
+      "en": ["Machine type", "Additional speed cap"],
+      "jp": ["マシンタイプ", "追加速度上限"],
+      "kr": ["머신 타입", "추가 속도 상한"]
     },
     "rows": {
       "en": [
@@ -205,26 +481,26 @@
     },
     "notes": {
       "en": [
-        "This indicates the maximum additional speed gained from the combined effects of the speed increase from rings + Slipstream + Ring Boost extra speed. (Boost speed is added separately.)",
+        "Indicates the maximum Additional Speed from ring count + Slipstream + Ring Gain Boost. Boosts are calculated separately.",
         "The Speed stat and drift speed correction are Base Speed, so they are not affected by this cap and are added separately.",
-        "Since v1.2.0, a stealth patch has increased the speed cap to +20.",
-        "The bug that gave only the Power Type a higher cap (+48km/h) was fixed in v2.0, so all types now share +38km/h.",
+        "Since v1.2.0, a stealth patch has raised the Additional Speed cap by +20km/h.",
+        "The bug that gave only the Power Type a higher cap (+48km/h) was fixed in v2.0.0, so all types now share +38km/h.",
         "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
         "Based on the Speed Document by Yoshister."
       ],
       "jp": [
-        "リングによる速度増加 ＋ スリップストリーム ＋ リングダッシュの追加速度増加効果を合わせた、最大の追加速度量を意味します。（ブーストは別途増加）",
+        "リング数による速度増加 ＋ スリップストリーム ＋ リングゲットダッシュで得られる最大の追加速度を表します。ブーストは別途計算されます。",
         "スピードのパラメータとドリフト中の速度補正は「基本速度」のため、この上限の影響を受けず、別途加算されます。",
-        "v1.2.0以降、サイレント修正により速度上限が+20に増加しました。",
-        "パワータイプのみ上限が+48km/hと高かった不具合がv2.0で修正され、すべてのタイプが+38km/hで同じになりました。",
+        "v1.2.0以降、サイレント修正により追加速度の上限が+20km/h増加しました。",
+        "パワータイプのみ上限が+48km/hと高かった不具合がv2.0.0で修正され、すべてのタイプが+38km/hで同じになりました。",
         "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
         "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
-        "링 보유 수에 따른 속도 증가 + 슬립스트림 + 링 대시로 얻을 수 있는 최대 추가 속도량을 의미합니다. (부스트는 별도로 증가)",
+        "링 개수에 따른 속도 증가 + 슬립스트림 + 링 획득 대시로 얻을 수 있는 최대 추가 속도를 나타냅니다. 부스트는 별도로 계산됩니다.",
         "스피드 파라미터와 드리프트 중 속도 보정은 '기본 속도'이므로, 이 상한의 영향을 받지 않고 별도로 더해집니다.",
-        "v1.2.0 이후 잠수함 패치로 속도 상한이 +20 증가했습니다.",
-        "파워 타입만 상한이 +48km/h로 더 높았던 오류가 v2.0에서 수정되어, 모든 타입이 +38km/h로 같아졌습니다.",
+        "v1.2.0 이후 잠수함 패치로 추가 속도 상한이 +20km/h 증가했습니다.",
+        "파워 타입만 상한이 +48km/h로 더 높았던 오류가 v2.0.0에서 수정되어, 모든 타입이 +38km/h로 같아졌습니다.",
         "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
         "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
@@ -383,23 +659,26 @@
       "en": [
         "Indicates the speed increase and duration of the boost from drift charging.",
         "The duration of the boost varies depending on the level.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate. (Based on the Speed Document by Yoshister)",
+        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
         "The Lv4 boost can be used by equipping the 'Ultimate Charge', 'Boundless Charge' or 'Lv4 Quick Charge' gadget or during Drift Charge Frenzy Time (Crossworlds Frenzy Time).",
-        "In Water Form, it changes to a 'Charge Jump Boost,' and the jump height increases depending on the level."
+        "In Water Form, it changes to a 'Charge Jump Boost,' and the jump height increases depending on the level.",
+        "Based on the Speed Document by Yoshister."
       ],
       "jp": [
         "ドリフトチャージによるブーストの速度増加と持続時間を表します。",
         "ブーストの持続時間はレベルによって異なります。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。（Speed Document by Yoshister 基準）",
+        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
         "Lv4チャージダッシュは、ガジェット「アルティメットチャージ」・「サイクロンチャージダッシュ」・「フォースファストチャージ」を装備するか、ドリフトチャージフィーバータイム(クロスワールドフィーバータイム)中に使用可能です。",
-        "水上フォームでは「チャージジャンプブースト」に変化し、レベルに応じてジャンプする高さが増加します。"
+        "水上フォームでは「チャージジャンプブースト」に変化し、レベルに応じてジャンプする高さが増加します。",
+        "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
         "드리프트 차지로 얻는 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "부스트의 지속 시간은 레벨에 따라 다릅니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다. (스피드 문서 · Speed Document by Yoshister 기준)",
+        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
         "Lv4 부스트는 가젯 「얼티밋 차지」·「사이클론 차지 대시」·「포스 패스트 차지」를 장착하거나, 드리프트 차지 피버 타임(크로스월드 피버 타임)에서 사용할 수 있습니다.",
-        "수상 모드에서는 「차지 점프 부스트」로 바뀌며, 레벨에 따라 점프 높이가 증가합니다."
+        "수상 모드에서는 「차지 점프 부스트」로 바뀌며, 레벨에 따라 점프 높이가 증가합니다.",
+        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
     }
   },
@@ -439,19 +718,22 @@
         "Indicates the speed increase and duration of the Air Trick Boost.",
         "The Air Trick Boost has a total of 4 stages, and the speed increase and duration increase depending on the level.",
         "The Lv4 Air Trick Boost can be used by equipping the 'Ultimate Air Trick' gadget.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate. (Based on the Speed Document by Yoshister)"
+        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
+        "Based on the Speed Document by Yoshister."
       ],
       "jp": [
         "エアトリックブーストの速度増加と持続時間を表します。",
         "エアトリックブーストは全4段階があり、レベルに応じて速度増加と持続時間が増加します。",
         "Lv4のエアトリックブーストは、ガジェット「アルティメットエアトリック」を装着すると使用可能です。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。（Speed Document by Yoshister 基準）"
+        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
+        "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
         "에어 트릭 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "에어 트릭 부스트는 총 4단계로 나뉘며, 레벨에 따라 속도 증가량과 지속 시간이 커집니다.",
         "Lv4 에어 트릭 부스트는 가젯 「얼티밋 에어 트릭」을 장착하면 사용할 수 있습니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다. (스피드 문서 · Speed Document by Yoshister 기준)"
+        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
+        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
     }
   },
@@ -500,37 +782,40 @@
     },
     "notes": {
       "en": [
-        "Indicates the speed increases, durations, and other effects of items.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate. (Based on the Speed Document by Yoshister)",
+        "Indicates the speed increase and duration of item and Dash Panel boosts.",
+        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
         "The 'Monster Truck' gives the same +30km/h boost as the 'King Boost' and lasts until the item disappears.",
-        "'Drill' and 'Laser' run at a constant speed, then adjust their speed to 250 before the item effect ends.",
+        "'Drill' and 'Laser' run at a constant speed, then adjust their speed to 250km/h before the item effect ends.",
         "The 'Drill' changes to 250km/h once you reach 1st-4th place or pass 2 racers.",
         "The 'Shield' +10km/h is Additional Speed, not a boost, so it counts toward the Additional Speed cap (+38km/h).",
         "There are two kinds: 'Dash Panel' and 'Special Dash Panel', and the 'Special Dash Panel' only appears on Final Lap.",
         "The 'Dash Panel' has a very slight runoff ignore effect, which can be seen in the 'Pumpkin Mansion' Final Lap.",
-        "Since v2.0.0, hitting a 'bollard' no longer slows you down while boosting from a Dash Panel or Dash Gate. (Previously, hitting one reduced your speed.)"
+        "Since v2.0.0, hitting a 'bollard' no longer slows you down while boosting from a Dash Panel or Dash Gate. (Previously, hitting one reduced your speed.)",
+        "Based on the Speed Document by Yoshister."
       ],
       "jp": [
-        "アイテムによる速度増加と持続時間などを表します。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。（Speed Document by Yoshister 基準）",
+        "アイテム・ダッシュパネルのブーストの速度増加と持続時間を表します。",
+        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
         "「モンスタートラック」は「キングブースト」と同じ+30km/hのブーストで、アイテムが消えるまで持続します。",
-        "「ドリル」や「レーザー」は一定の速度で走行した後、速度を250に調整してからアイテムの使用が終了します。",
+        "「ドリル」や「レーザー」は一定の速度で走行した後、速度を250km/hに調整してからアイテムの使用が終了します。",
         "「ドリル」は1〜4位に入るか、レーサーを2人追い抜くと250km/hに変わります。",
         "「シールド」の+10km/hはブーストではなく「追加速度」のため、追加速度の上限（+38km/h）に含まれます。",
         "ダッシュパネルは「ダッシュパネル」と「スペシャルダッシュパネル」が存在し、「スペシャルダッシュパネル」はファイナルラップでのみ登場します。",
         "「ダッシュパネル」は非常に軽微なランオフ無視効果があり、 \"パンプキンマンション\" のファイナルラップで確認できます。",
-        "v2.0.0から、ダッシュパネル・ダッシュゲートのブースト中は「ボラード」にぶつかっても減速しなくなりました。（以前はぶつかると減速していました。）"
+        "v2.0.0から、ダッシュパネル・ダッシュゲートのブースト中は「ボラード」にぶつかっても減速しなくなりました。（以前はぶつかると減速していました。）",
+        "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
-        "아이템의 속도 증가량과 지속 시간 등을 나타냅니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다. (스피드 문서 · Speed Document by Yoshister 기준)",
+        "아이템·대시 패널 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
+        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
         "「몬스터 트럭」은 「킹 부스트」와 같은 +30km/h 부스트이며, 아이템이 사라질 때까지 유지됩니다.",
         "「드릴」과 「레이저」는 일정한 속도로 달린 뒤, 250km/h로 속도를 줄이다가 효과가 종료됩니다.",
         "「드릴」은 1~4위에 들어서거나 레이서 2명을 추월하면 250km/h로 바뀝니다.",
         "「방패」의 +10km/h는 부스트가 아닌 '추가 속도'이므로, 추가 속도 상한(+38km/h)에 포함됩니다.",
         "대시 패널은 「대시 패널」과 「스페셜 대시 패널」이 있으며, 「스페셜 대시 패널」은 파이널 랩에서만 등장합니다.",
         "「대시 패널」은 아주 잠깐 런 오프 무시 효과가 있습니다. 이는 「펌킨 맨션」 파이널 랩에서 확인할 수 있습니다.",
-        "v2.0.0부터 대시 패널·대시 게이트의 부스트 중에는 '볼라드'에 부딪혀도 감속되지 않습니다. (이전에는 부딪히면 속도가 줄었습니다.)"
+        "v2.0.0부터 대시 패널·대시 게이트의 부스트 중에는 '볼라드'에 부딪혀도 감속되지 않습니다. (이전에는 부딪히면 속도가 줄었습니다.)",
+        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
     }
   },
@@ -572,12 +857,12 @@
         "Based on the Speed Document by Yoshister."
       ],
       "jp": [
-        "各要因によって減少する速度量を表します。",
-        "「ソニックスピード」を基準としています。被弾と障害物による被弾は、スーパーソニックスピードでは減少量が大きくなります。",
+        "要因別の速度減少量を表します。",
+        "「ソニックスピード」基準です。被弾と障害物による被弾は、スーパーソニックスピードでは減少量が大きくなります。",
         "Speed Document by Yoshister を基準としています。"
       ],
       "kr": [
-        "각 원인으로 감소하는 속도량을 나타냅니다.",
+        "원인별 속도 감소량을 나타냅니다.",
         "소닉 스피드 기준이며, 피격과 장애물 피격은 슈퍼 소닉 스피드에서 감소량이 더 커집니다.",
         "스피드 문서 (Speed Document by Yoshister) 기준입니다."
       ]
@@ -622,7 +907,7 @@
         "Indicates how long you are stunned after taking damage, in frames (f).",
         "The percentage next to each frame count is the reduction compared to having no recovery gadget on the same type.",
         "The last column is how much shorter the Acceleration Type's stun is than other types with the same gadget.",
-        "Since v2.0, the Acceleration Type recovers in about half the time of other types after taking damage.",
+        "Since v2.0.0, the Acceleration Type recovers in about half the time of other types after taking damage.",
         "With Quick Recovery, the difference between the Acceleration Type and other types is only 1f.",
         "Hit stun reduction caps at 6f. (Even with 「Quick Recovery」 or the 「Acceleration Machine Kit」 on an Acceleration Type, it does not go below 6f.)"
       ],
@@ -630,7 +915,7 @@
         "ダメージを受けた後の硬直時間をフレーム(f)で表します。",
         "フレーム数の横の％は、同じタイプで回復ガジェットがない場合と比べた短縮率です。",
         "最後の列は、同じガジェットを装備した他のタイプと比べたアクセルタイプの短縮率です。",
-        "v2.0以降、アクセルタイプはダメージを受けた後、他のタイプの約半分の時間で回復します。",
+        "v2.0.0以降、アクセルタイプはダメージを受けた後、他のタイプの約半分の時間で回復します。",
         "クイックリカバー装備時は、アクセルタイプと他のタイプの差が1fしかありません。",
         "硬直時間の短縮は6fで上限に達します。（アクセルタイプに「クイックリカバー」や「アクセルマシンキット」を装備しても6fより短くなりません。）"
       ],
@@ -638,20 +923,22 @@
         "대미지를 받은 후 경직되는 시간을 프레임(f) 단위로 나타냅니다.",
         "프레임 옆의 %는 같은 타입에서 회복 가젯이 없을 때와 비교한 단축률입니다.",
         "마지막 열은 같은 가젯을 장착한 다른 타입과 비교한 액셀 타입의 단축률입니다.",
-        "v2.0부터 액셀 타입은 대미지를 받은 후 다른 타입의 약 절반 시간 만에 회복합니다.",
+        "v2.0.0부터 액셀 타입은 대미지를 받은 후 다른 타입의 약 절반 시간 만에 회복합니다.",
         "「퀵 리커버」를 장착하면 액셀 타입과 다른 타입의 차이가 1f뿐입니다.",
         "경직 시간 단축은 6f에서 한계에 도달합니다. (액셀 타입에 「퀵 리커버」나 「액셀 머신 키트」를 장착해도 6f보다 짧아지지 않습니다.)"
       ]
     },
-    "source": {
-      "label": {
-        "en": "Source: ",
-        "jp": "出典：",
-        "kr": "출처:"
-      },
-      "text": "@thetakappa__ (X)",
-      "url": "https://x.com/thetakappa__/status/2117801663612547419"
-    }
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "@thetakappa__ (X)",
+        "url": "https://x.com/thetakappa__/status/2117801663612547419"
+      }
+    ]
   },
   "efficiencyWeights": {
     "title": {
@@ -707,14 +994,16 @@
         "점수가 같으면 기본 순서를 따릅니다."
       ]
     },
-    "source": {
-      "label": {
-        "en": "Source: ",
-        "jp": "出典：",
-        "kr": "출처:"
-      },
-      "text": "Unexsitance — SRCW Machine & Character Stats",
-      "url": "https://docs.google.com/spreadsheets/d/1Cy0-mAc62omjVpu-A99eeSpqM20hSj-W"
-    }
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Unexsitance — SRCW Machine & Character Stats",
+        "url": "https://docs.google.com/spreadsheets/d/1Cy0-mAc62omjVpu-A99eeSpqM20hSj-W"
+      }
+    ]
   }
 }
