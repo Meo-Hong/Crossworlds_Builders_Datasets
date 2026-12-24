@@ -316,9 +316,9 @@
                 "kr": "링 엔진"
             },
             "description": {
-                "en": "When holding 1 or more Rings, 'up to +3km/h to top speed (varies with Ring count)' and '+12 to all stats'. Instead of losing 1 Ring per second.",
-                "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + 'マシンの全パラメータ +12 上昇'。",
-                "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고 속도 최대 3km/h 증가 (링 개수에 따라 변동)' + '머신의 파라미터 +12 상승'합니다."
+                "en": "When holding 1 or more Rings, 'up to +3km/h to top speed (+0.03km/h per Ring, max at 100 Rings)' and '+12 to all stats'. Instead of losing 1 Ring per second.",
+                "jp": "リングが1つ以上ある場合、1秒ごとにリングを1つ失う代わりに '最高速度 最大+3km/h 上昇 (リング1枚につき+0.03km/h、100枚で最大)' + 'マシンの全パラメータ +12 上昇'。",
+                "kr": "링이 1개 이상 일 때, 1초에 링을 1개씩 잃는 대신 '최고 속도 최대 3km/h 증가 (링 1개당 +0.03km/h, 링 100개에서 최대)' + '머신의 파라미터 +12 상승'합니다."
             },
             "gadget_type": "Ring Ability",
             "slots": 1,
@@ -335,9 +335,9 @@
                 ]
             },
             "effect": {
-                "en": "When holding 1 or more Rings, up to +3km/h to top speed (varies with Ring count) and +12 to all stats. (losing 1 Ring per second)",
-                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング数に応じて変動)' + '全体のパラメータ +12' (1秒に 1リングを消費)",
-                "kr": "링이 1개 이상 일 때, '최고 속도 최대 +3km/h 상승 (링 개수에 따라 변동)' + '머신의 파라미터가 +12 상승' (1초당 링 1개씩 소비)"
+                "en": "When holding 1 or more Rings, up to +3km/h to top speed (+0.03km/h per Ring, max at 100 Rings) and +12 to all stats. (losing 1 Ring per second)",
+                "jp": "リングが1つ以上あるとき、'最高速度 最大+3km/h 上昇 (リング1枚につき+0.03km/h、100枚で最大)' + '全体のパラメータ +12' (1秒に 1リングを消費)",
+                "kr": "링이 1개 이상 일 때, '최고 속도 최대 +3km/h 상승 (링 1개당 +0.03km/h, 링 100개에서 최대)' + '머신의 파라미터가 +12 상승' (1초당 링 1개씩 소비)"
             },
             "time_trial": {
                 "description": {
