@@ -511,7 +511,7 @@
                     "Charge keeps building in the air, but with long air time the held charge disappears before you land. This happens more often on automatic launches like Jump Panels and Springs. (Fandom)",
                     "You can also perform Air Tricks while holding the drift, and each builds its own boost. (Fandom)",
                     "If you release the charge before landing, the Charge Boost lets you steer the machine in the air. (atwiki)",
-                    "This is especially strong in Water Form. If you leave a ledge while holding charge and release it in the air, you get only the acceleration from the Charge Boost without jumping high. It works well where jumping slows you down, such as the waterfall at the start of 'Dinosaur Jungle' and the water section of 'Golden Temple'. (atwiki)",
+                    "This is especially strong in Water Form. If you leave a ledge while holding charge and release it in the air, you get only the acceleration from the Charge Boost without jumping high. It works well where jumping slows you down, such as the waterfall at the start of 'Dinosaur Jungle' and the water area of 'Golden Temple'. (atwiki)",
                     "Tilt the stick toward the drift direction as you land and it turns into an 'Oversteer Drift'."
                 ],
                 "jp": [ 
@@ -918,7 +918,7 @@
                             "以下のリストはBoodendorfのGoogleドキュメント基準です。",
                             "可能：「E-スタジアム」、「カラフルモール」（両ルート）、「ワンダーミュージアム」、「アーバンキャニオン」、「ノーススター諸島」（風の噴出口、最初の噴出口は難しい）、「サイバースペース」（触れた直後に曲げる方法を推奨）、「デジタルサーキット」",
                             "一部可能：「ホワイトケイブ」（ジャンプ台3つのうち1つ目・2つ目のみ）",
-                            "不可能：「メタルハーバー」（1周目の2つ、3周目限定の1つすべて）、「ラジカルハイウェイ」（バウンスパッド）、「チャオパーク」（1周目の2つ）、「マインクラフトワールド」（3周目限定の3つ）、「ルーレットロード」、「クラーケンベイ」（すぐ飛行フォームに切り替わる）、「ドラゴンロード」（2つとも）",
+                            "不可能：「メタルハーバー」（LAP 1の2つ、ファイナルラップ限定の1つすべて）、「ラジカルハイウェイ」（バウンスパッド）、「チャオパーク」（LAP 1の2つ）、「マインクラフトワールド」（ファイナルラップ限定の3つ）、「ルーレットロード」、「クラーケンベイ」（すぐ飛行フォームに切り替わる）、「ドラゴンロード」（2つとも）",
                             "地上・飛行・水上フォームへ変形する区間は、すべて強制発動となり回避できません。"
                         ],
                         "kr": [
@@ -1075,7 +1075,7 @@
                     "この効果は、チャージレベルが切り替わる瞬間のフレームに正確に合わせて発動することが重要です。つまり、「ジャストチャージ」効果を発動させても、この効果が発動する保証はありません。",
                     "「Lv1 / Lv2、Lv2 / Lv3など」チャージレベルが正確に切り替わるタイミングを把握することが重要です。",
                     "ショートホップのタイミングは「ジャストチャージ」としても判定されるため、「ジャストチャージボーナス」のリングも一緒に受け取れます。",
-                    "「ウォーターパレス」や「アクアフォレスト」など、すべての水上区間で使えます。"
+                    "「ウォーターパレス」や「アクアフォレスト」など、すべての水上エリアで使えます。"
                 ],
                 "kr": [
                     "「숏 홉 점프」는 「수상 모드」에서 「저스트 차지」로 점프를 발동했을 때 점프를 낮게 하는 버그성 테크닉입니다.",
@@ -1182,7 +1182,7 @@
                     "このように出口ゲートを通過すると、「チャージ中の状態」を維持したまま着地することになります。",
                     "飛行フォームの入口と出口でドリフトの向きを合わせるのがコツです。出口ですぐにチャージを溜め始められます。",
                     "このテクニックはチャージダッシュを行うタイミングを調整する役割も果たし、ドリフトチャージダッシュをより早く、効果的に使用することができます。",
-                    "「アポトス」のように空中区間が多いコースでも、「アルティメットチャージ」を途切れさせずに連発できます。",
+                    "「アポトス」のように飛行エリアが多いコースでも、「アルティメットチャージ」を途切れさせずに連発できます。",
                     "以下のサンプル動画は（左：ダッシュタイプ、右：その他タイプ）の違いを示しています。"
                 ],
                 "kr": [
@@ -1397,7 +1397,7 @@
                             "「レーザー」は開始15秒後、「トリプルブースト」・「モンスタートラック」・「ドリル」は30秒後から出ます。早すぎるタイミングでボックスを開けないようにしましょう。",
                             "「モンスタートラック」・「ドリル」は部屋全体で同時に3個までです。終盤はすでに他の人が持っていて、出ないことがあります。",
                             "大きく下がりたくない時は、1〜2順位だけ下がってアイテム帯（3〜5位 → 6〜8位）を変える方法もあります。",
-                            "「単ブーレーザー」：1周目に下位でボックスを2回開け、1つ目に「ブースト」、2つ目に「レーザー」を揃えます。「ブースト」は全体攻撃・ショートカット用、「レーザー」は最後の逆転用です。",
+                            "「単ブーレーザー」：LAP 1に下位でボックスを2回開け、1つ目に「ブースト」、2つ目に「レーザー」を揃えます。「ブースト」は全体攻撃・ショートカット用、「レーザー」は最後の逆転用です。",
                             "「アイテムストックトレード」を付けるとアイテムの順番を入れ替えられます。「カッター」に当たるとアイテムを1つ失うため、「カッター」が飛んできたら「レーザー」・「ドリル」などの逆転用アイテムを後ろに回し、「ブースト」のような失ってもいいアイテムを前に出しましょう。逆転用アイテムを最後まで守れます。",
                             "防御アイテムを吐かずに、後ろの加速アイテムを先に使いたい時にも便利です。（クールタイム約5秒）",
                             "「アイテムストックプラス」を付けるとアイテムを3個まで持てます。最近は「ハイパーリングエンジン」と組み合わせて走力も確保する構成が多いです。",

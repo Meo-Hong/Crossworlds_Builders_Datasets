@@ -344,8 +344,8 @@
                         ],
                         "jp": [
                             "ファイナルラップで開放されるルートです。",
-                            "ここはタイムを短縮するためというより、「スペシャルアイテムボックス」が出現する場所です。",
-                            "左側はアイテムを2つ獲得できるルート、右側はスペシャルアイテムボックスから強力なアイテムやシールドを獲得できるルートになっているため、状況に合わせてルートを選択してください。"
+                            "ここはタイムを短縮するためというより、「スペシャルボックス」が出現する場所です。",
+                            "左側はアイテムを2つ獲得できるルート、右側はスペシャルボックスから強力なアイテムやシールドを獲得できるルートになっているため、状況に合わせてルートを選択してください。"
                         ],
                         "kr": [
                             "파이널 랩에서 열리는 루트입니다.",
@@ -622,21 +622,21 @@
                 },
                 "shortcut_005":{
                     "title": {
-                        "en": "Final Lap Water Section",
-                        "jp": "ファイナルラップの水上区間",
+                        "en": "Final Lap Water Area",
+                        "jp": "ファイナルラップの水上エリア",
                         "kr": "파이널 랩 수상 구간"
                     },
                     "description": {
                         "en": [
                             "This is a new route in the middle of the course that opens on the Final Lap.",
                             "It is a much faster section than the normal route, so it is highly recommended to pass through here.",
-                            "As soon as you enter the water section, you can acquire an item with a 'Charge Jump', but it is recommended not to perform left or right 'Air Tricks'.",
+                            "As soon as you enter the water area, you can acquire an item with a 'Charge Jump', but it is recommended not to perform left or right 'Air Tricks'.",
                             "This is because performing Air Tricks in this specific section causes excessive lateral movement, which can result in you unintentionally missing the item."
                         ],
                         "jp": [
                             "ファイナルラップで開放されるコース中盤の新しいルートです。",
                             "既存のルートよりもさらに速い区間なので、ここを必ず通過することをお勧めします。",
-                            "水上区間に進入してすぐ「チャージジャンプ」でアイテムを獲得できますが、「エアトリック」を使用する際に左右へ入力しないことをお勧めします。",
+                            "水上エリアに進入してすぐ「チャージジャンプ」でアイテムを獲得できますが、「エアトリック」を使用する際に左右へ入力しないことをお勧めします。",
                             "この区間でのみエアトリックを使用すると左右への移動がさらに大きくなる現象があり、意図せずアイテムを取り逃がす可能性があるためです。"
                         ],
                         "kr": [
@@ -751,14 +751,14 @@
                     },
                     "description": {
                         "en": [
-                            "ファイナルラップでこれまで行けなかった区間が開放され、「ショートカットリング」を利用できるようになります。",
-                            "ただし、このショートカットリングはタイム短縮には非常に不利な場所にあるため、利用しないことをお勧めします。",
-                            "ここは通常、「スペシャルアイテムボックス」や「レッドスターリング」と呼ばれる収集要素を獲得する目的以外では利用されません。"
-                        ],
-                        "jp": [
                             "On the final lap, a previously inaccessible section opens up, allowing you to use a 'Shortcut Ring'.",
                             "However, this Shortcut Ring is placed in a highly disadvantageous location for shortening lap times, so it is recommended not to use it.",
-                            "This area is usually only vi   sited to acquire collectibles like the 'Special Item Box' or 'Red Star Ring', and is otherwise ignored."
+                            "This area is usually only visited to acquire collectibles like the 'Special Item Box' or 'Red Star Ring', and is otherwise ignored."
+                        ],
+                        "jp": [
+                            "ファイナルラップでこれまで行けなかった区間が開放され、「ショートカットリング」を利用できるようになります。",
+                            "ただし、このショートカットリングはタイム短縮には非常に不利な場所にあるため、利用しないことをお勧めします。",
+                            "ここは通常、「スペシャルボックス」や「レッドスターリング」と呼ばれる収集要素を獲得する目的以外では利用されません。"
                         ],
                         "kr": [
                             "파이널 랩에서 기존에 갈 수 없던 구간이 열려 「숏컷 링」을 이용할 수 있습니다.",
@@ -1141,14 +1141,14 @@
                     },
                     "description":{
                         "en": [
-                            "This is a shortcut that appears after passing the 'flight section' in the middle of the course.",
+                            "This is a shortcut that appears after passing the 'flight area' in the middle of the course.",
                             "Although it is not marked on the 'minimap', you can use a boost to drive over the dump trucks.",
                             "The dump trucks and the entry point are 'runoff areas', so a boost is absolutely required.",
                             "When utilizing the Jump Drift, you must be careful not to fall off the course due to the drift.",
                             "This section has a somewhat high difficulty level, but it is very useful for shortening your lap time, so it is highly recommended to master it as much as possible."
                         ],
                         "jp": [
-                            "コース中盤の「空中飛行区間」を通り過ぎると現れるショートカットです。",
+                            "コース中盤の「飛行エリア」を通り過ぎると現れるショートカットです。",
                             "'ミニマップ'には表記されていませんが、'ブースト'を利用してダンプトラックの上を通り抜けることができます。",
                             "ダンプトラックと進入場所はランオフエリアになっているため、ブーストが必須となります。",
                             "ジャンプドリフトを活用する際は、ドリフトによる落下に注意する必要があります。",
@@ -1274,19 +1274,19 @@
             "tips":{
                 "tip_001":{
                     "title":{
-                        "en": "Upper/Lower Route after Water Section",
+                        "en": "Upper/Lower Route after Water Area",
                         "jp": "水のセクション後の上/下のルート",
                         "kr": "수상 구간 후의 상/하 분기점"
                     },
                     "description":{
                         "en": [
-                            "This is the upper/lower branching route after the water section.",
+                            "This is the upper/lower branching route after the water area.",
                             "You can acquire at least one item on either route.",
                             "However, for route optimization, the lower route is recommended. The reason is that you can initiate your drift early to stably enter the subsequent runoff area.",
                             "There are runoff areas and falling zones on the left and right of the route. You rarely fall off, but it is good to know that there is a risk of bouncing out due to course glitches or other issues."
                         ],
                         "jp": [
-                            "水上区間の後にある上下のルートです。",
+                            "水上エリアの後にある上下のルートです。",
                             "どちらのルートでもアイテムを1つは獲得可能です。",
                             "ただし、ルートの最適化の観点から下のルートをお勧めします。その理由は、その後のランオフエリアにドリフトで安定して進入するために、あらかじめドリフトを入れておくことができるからです。",
                             "ルートの左右にはランオフエリアと落下区間があります。落ちることは滅多にありませんが、コースの不具合などで弾き飛ばされる危険性があることを知っておくと良いでしょう。"
@@ -1844,7 +1844,7 @@
                             "最後のコーナーに進入する前にある、3つの足場を利用して進めるショートカットリングです。",
                             "位置は左・右がランダムに決定されます。「タイムトライアル」では位置が固定されます。",
                             "大幅なタイム短縮にはなりませんが、「最後のランオフショートカット」を利用しやすい有利な位置へと移動できるため、可能な限りこのショートカットを通過することをお勧めします。",
-                            "副次的なメリットとして、「スペシャルアイテムボックス」や「リング」を獲得することができます。"
+                            "副次的なメリットとして、「スペシャルボックス」や「リング」を獲得することができます。"
                         ],
                         "kr": [
                             "마지막 코너 진입 전의 3개의 발판을 이용해 갈 수 있는 숏컷 링입니다.",
@@ -2416,7 +2416,7 @@
                     },
                     "description":{
                         "en" : [
-                            "This is one of the 'Dash Ring Splits' accessible upon entering the first 'Water Section'.",
+                            "This is one of the 'Dash Ring Splits' accessible upon entering the first 'Water Area'.",
                             "This path can be reached by executing a 'Charge Jump'.",
                             "The upper route switches you to 'Car Form' for that section, while the lower route keeps you in 'Water Form'.",
                             "The upper route offers a shorter driving distance, making it an absolute advantage. It is highly recommended to enter this path whenever possible.",
@@ -2478,7 +2478,7 @@
                     },
                     "description":{
                         "en" : [
-                            "This is a 'triple dash ring shortcut' accessible when entering the water section for the second time.",
+                            "This is a 'triple dash ring shortcut' accessible when entering the water area for the second time.",
                             "Failing in this section will result in an immediate 'Course Out', but it offers a significant lap time reduction compared to taking the right path.",
                             "Please note, however, that you will not be able to acquire any items if you take this route."
                         ],
@@ -2931,7 +2931,7 @@
                         "jp" : [
                             "コース後半に登場する2つのランオフエリアのショートカットです。",
                             "紫色の粘液の区間がランオフエリアになります。ブーストがないと少し遠回りしなければならないため、ここで紹介することにしました。",
-                            "1周目でもブーストを活用したタイム短縮が可能です。「タイムトライアル」をプレイする際の参考にすると良いでしょう。",
+                            "LAP 1でもブーストを活用したタイム短縮が可能です。「タイムトライアル」をプレイする際の参考にすると良いでしょう。",
                             "この区間では、最大限にブーストを活用することになります。"
                         ],
                         "kr" : [
@@ -2951,21 +2951,21 @@
                 "tip_001":{
                     "title":{
                         "en" : "Difference Between the 1st Lap and Final Lap",
-                        "jp" : "1st周目とファイナルラップの違い",
+                        "jp" : "LAP 1とファイナルラップの違い",
                         "kr" : "1st 랩과 파이널 랩의 차이"
                     },
                     "description":{
                         "en" : [
                             "This is a course where there is a significant difference between the 1st lap and the Final Lap.",
-                            "The differences are very prominent; for instance, the entrance to the existing 'water section' is blocked and a new entrance to the 'aerial flight section' is opened, or the 'initial detour route' is changed to a 'short route'.",
+                            "The differences are very prominent; for instance, the entrance to the existing 'water area' is blocked and a new entrance to the 'flight area' is opened, or the 'initial detour route' is changed to a 'short route'.",
                             "Therefore, it is important to make sure you do not miss collecting as many 'Red Star Rings' as possible on this course.",
-                            "In the video, parts 1 and 2 show the difference in the course shortening that appears early on, while parts 3 and 4 show the transformation between the 'water section' and the 'flight section'."
+                            "In the video, parts 1 and 2 show the difference in the course shortening that appears early on, while parts 3 and 4 show the transformation between the 'water area' and the 'flight area'."
                         ],
                         "jp" : [
-                            "このコースは、1周目とファイナルラップの違いが大きく現れるコースです。",
-                            "従来の「水上区間」への進入路が塞がれて新たに「空中飛行区間」への進入路が開放されたり、「最初の迂回ルート」が「短いルート」に変更されたりするなど、非常に大きな違いが現れます。",
+                            "このコースは、LAP 1とファイナルラップの違いが大きく現れるコースです。",
+                            "従来の「水上エリア」への進入路が塞がれて新たに「飛行エリア」への進入路が開放されたり、「最初の迂回ルート」が「短いルート」に変更されたりするなど、非常に大きな違いが現れます。",
                             "したがって、このコースでは「レッドスターリング」をできるだけ取り逃がさずに収集することが重要です。",
-                            "映像のうち、1と2では序盤に見られるコース短縮の違いを、3と4では「水上区間」が「飛行区間」へと変化した様子をお見せしています。"
+                            "映像のうち、1と2では序盤に見られるコース短縮の違いを、3と4では「水上エリア」が「飛行エリア」へと変化した様子をお見せしています。"
                         ],
                         "kr" : [
                             "이 코스는 1st 랩과 파이널 랩의 차이가 크게 나는 코스입니다.",
@@ -2983,19 +2983,19 @@
                 },
                 "tip_002":{
                     "title":{
-                        "en" : "Control of 'Charge Jump' in Water Section",
+                        "en" : "Control of 'Charge Jump' in Water Area",
                         "jp" : "水上セクションでの「チャージジャンプ」のコントロール",
                         "kr" : "수상 구간에서의 「차지 점프」 컨트롤"
                     },
                     "description":{
                         "en" : [
-                            "After entering the 'water section' on the 1st lap, it is important to utilize the 'Charge Jump' to take the inner course as much as possible.",
-                            "This is because the water section is very slippery in terms of speed and cornering.",
+                            "After entering the 'water area' on the 1st lap, it is important to utilize the 'Charge Jump' to take the inner course as much as possible.",
+                            "This is because the water area is very slippery in terms of speed and cornering.",
                             "You can check how the controls are executed through the example video. You can see how the runoff area is leaped over using a 'Charge Jump'."
                         ],
                         "jp" : [
-                            "1周目の「水上区間」に進入した後は、可能な限りインコースを走るために「チャージジャンプ」を活用することが重要です。",
-                            "水上区間では、スピードやコーナリングの面で非常に滑りやすくなるためです。",
+                            "LAP 1の「水上エリア」に進入した後は、可能な限りインコースを走るために「チャージジャンプ」を活用することが重要です。",
+                            "水上エリアでは、スピードやコーナリングの面で非常に滑りやすくなるためです。",
                             "サンプル動画を通して、どのようにコントロールするのかを確認することができます。ランオフエリアを「チャージジャンプ」で飛び越える様子を確認できます。"
                         ],
                         "kr" : [
@@ -3076,21 +3076,21 @@
                 "tip_001":{
                     "title":{
                         "en" : "Difference Between the 1st Lap and Final Lap",
-                        "jp" : "1周目とファイナルラップの違い",
+                        "jp" : "LAP 1とファイナルラップの違い",
                         "kr" : "1st 랩과 파이널 랩의 차이"
                     },
                     "description":{
                         "en" : [
                             "On the 1st lap, you will enter the 'Nether', and on the Final Lap, the stairs will be blown up by a 'Creeper', leading you to enter the 'Mine' and head towards the 'End'.",
                             "In the 'Nether', the route is straightforward, and a 'Ghast' obstructs your path by shooting fire.",
-                            "In the 'End' on the Final Lap, you immediately enter an 'aerial flight section' upon entry, and the 'Ender Dragon' appears as an obstacle blocking your way.",
+                            "In the 'End' on the Final Lap, you immediately enter a 'flight area' upon entry, and the 'Ender Dragon' appears as an obstacle blocking your way.",
                             "Since this is one of the courses that change significantly, make sure not to miss collecting as many 'Red Star Rings' as possible.",
                             "Numbers 1 and 2 in the video show the process of passing through the '1st Lap (Nether)', while numbers 3 and 4 show passing through the 'Final Lap (End)'."
                         ],
                         "jp" : [
-                            "1周目では「ネザー」に進入することになり、ファイナルラップでは階段が「クリーパー」によって爆破され、「鉱山」に進入して「エンド」へと向かうことになります。",
+                            "LAP 1では「ネザー」に進入することになり、ファイナルラップでは階段が「クリーパー」によって爆破され、「鉱山」に進入して「エンド」へと向かうことになります。",
                             "「ネザー」ではシンプルなルートになっており、「ガスト」が火を噴いて進行を妨害してきます。",
-                            "ファイナルラップの「エンド」では、進入した直後に「空中飛行区間」に突入し、「エンダードラゴン」が進路を塞ぐ障害物として登場します。",
+                            "ファイナルラップの「エンド」では、進入した直後に「飛行エリア」に突入し、「エンダードラゴン」が進路を塞ぐ障害物として登場します。",
                             "コースが大きく変化するコースの一つであるため、「レッドスターリング」をできるだけ取り逃がさずに収集するようにしましょう。",
                             "動画の1番と2番は「LAP 1（ネザー）」を通過する様子を、3番と4番は「ファイナルラップ（エンド）」を通過する様子を示しています。"
                         ],
@@ -3682,7 +3682,7 @@
                         ],
                         "jp" : [
                             "石造りの遺跡区間にある2つ目の分岐で右ルート（「土の道」→「火の道」）を選んだときの、「火の道」区間にあるランオフショートカットです。",
-                            "この区間には、1周目から通れるショートカットが2つあります。どちらか一方を選ぶともう一方には行けないため、進入する前にあらかじめ決めておく必要があります。",
+                            "この区間には、LAP 1から通れるショートカットが2つあります。どちらか一方を選ぶともう一方には行けないため、進入する前にあらかじめ決めておく必要があります。",
                             "1つ目（左の映像）は、石畳の道から早めに外れて内側の芝生（ランオフ区間）を大きく横切り、赤い壁の横にある細いスロープを越えるショートカットです。",
                             "2つ目（右の映像）は、石畳の道をもう少し進んでからコーナー内側の芝生を短く横切り、頂上に「炎のリング」がある細いスロープを越えるショートカットです。「炎のリング」の中央を通れば「ダッシュゲート」の効果も受けられます。",
                             "どちらのショートカットもランオフ区間を通るため、ブーストなどで「ランオフ無視」判定の状態になっている必要があります。スロープの幅が狭いので、あらかじめ進入角度を合わせておきましょう。"
@@ -3747,7 +3747,7 @@
                         "jp" : [
                             "1つ目の分岐で右の「土の道」へ進むと、道路の脇に広い芝生（ランオフ区間）が長く続いています。",
                             "ガジェット「ランオフボーナス」を装着し、ブーストなどで「ランオフ無視」判定の状態のままこの芝生に入ると、リングが入り続けます。リングを獲得している間は「ランオフ無視」判定が続くため、芝生を最後まで減速せずに走り抜けられます。",
-                            "例の映像のように、1周目の序盤でリングを5個から100個まで一気に集めることができます。"
+                            "例の映像のように、LAP 1の序盤でリングを5個から100個まで一気に集めることができます。"
                         ],
                         "kr" : [
                             "첫 번째 갈림길에서 오른쪽 '땅의 길'로 가면, 도로 옆으로 넓은 잔디(런 오프 구간)가 길게 이어져 있습니다.",
@@ -3802,6 +3802,158 @@
                     ]
                 }
             }
+        },
+        "map_dlc007":{
+            "title":{
+                "en" : "Godzilla Escape",
+                "jp" : "ゴジラエスケープ",
+                "kr" : "고질라 이스케이프"
+            },
+            "shortcuts":{
+                "shortcut_001":{
+                    "title":{
+                        "en" : "Inside Runoff Shortcut on the First Hairpin",
+                        "jp" : "最初のヘアピン内側のランオフショートカット",
+                        "kr" : "첫 번째 헤어핀 안쪽 런 오프 숏컷"
+                    },
+                    "description":{
+                        "en" : [
+                            "This runoff shortcut is on the inside of the first 180-degree hairpin (a left turn), which comes right after you turn right at the end of the long downhill straight from the start.",
+                            "Instead of following the wide hairpin, cut across the grass (runoff area) on the inside to go straight into the red brick road lined with walls on both sides. There are also rings on the grass.",
+                            "The grass is a runoff area, so you need to be in the 'Ignore runoff' state, such as from a boost, to get through without losing speed.",
+                            "The right-turn corner at the end of the red brick road after the hairpin also has grass and 'G.U.N.' wooden crates on the inside, so you can cross the grass instead of following the road around it. (It is the same spot as the second shortcut of the Final Lap triple shortcuts.)",
+                            "You only pass this hairpin on Lap 1 in normal races, and on Laps 1 and 2 in 'Time Trial'. On the 'Final Lap', the right turn at the end of the downhill is blocked and replaced by the flight area, so you cannot use this shortcut."
+                        ],
+                        "jp" : [
+                            "スタート直後の長い下り坂の直線の先で右折すると現れる、最初の180度ヘアピン（左カーブ）の内側にあるランオフショートカットです。",
+                            "ヘアピンに沿って大きく回らずに内側の芝生（ランオフエリア）を横切ると、両側を壁に囲まれた赤レンガの道にすぐつながります。芝生の上にはリングも置かれています。",
+                            "芝生はランオフエリアなので、速度を落とさずに抜けるにはブーストなどで「ランオフ無視」判定の状態になっている必要があります。",
+                            "ヘアピンを抜けた後、赤レンガの道の先にある右折コーナーの内側にも芝生と「G.U.N.」の木箱があり、道に沿って回らずに芝生を横切ってそのまま抜けられます。（ファイナルラップの3連続ショートカットの2つ目と同じ場所です。）",
+                            "このヘアピンを通るのは、通常のレースではLAP 1、「タイムトライアル」ではLAP 1とLAP 2だけです。「ファイナルラップ」では下り坂の先の右折路がふさがれて飛行エリアに変わるため、このショートカットは使えません。"
+                        ],
+                        "kr" : [
+                            "코스 초반, 스타트 직후의 긴 내리막 직선 끝에서 우회전하면 나오는 첫 번째 180도 헤어핀(좌회전) 안쪽의 런 오프 숏컷입니다.",
+                            "헤어핀을 따라 크게 돌지 않고 안쪽 잔디(런 오프 구역)를 가로지르면, 양옆이 벽으로 둘러싸인 붉은 벽돌 길로 바로 이어집니다. 잔디 위에는 링도 놓여 있습니다.",
+                            "잔디는 런 오프 구역이기 때문에 속도를 잃지 않고 지나가려면 부스트 등으로 '런 오프 무시' 판정 상태가 되어 있어야 합니다.",
+                            "헤어핀을 빠져나와 붉은 벽돌 길 끝에서 만나는 우회전 코너도 안쪽에 잔디와 「G.U.N.」 나무 상자가 있어, 길을 따라 돌지 않고 잔디를 가로질러 바로 빠져나갈 수 있습니다. (「파이널 랩」 3연속 숏컷의 두 번째 숏컷과 같은 곳입니다.)",
+                            "이 헤어핀은 일반 레이스에서는 LAP 1, 「타임 트라이얼」에서는 LAP 1과 LAP 2에서만 지나갑니다. 「파이널 랩」에서는 내리막 끝의 우회전 길이 막히고 비행 구간으로 바뀌기 때문에 이 숏컷을 쓸 수 없습니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc007_shortcut_001.mp4"
+                    ]
+                },
+                "shortcut_002":{
+                    "title":{
+                        "en" : "Inside Runoff Shortcut on the U-Turn After the Building Wall",
+                        "jp" : "ビルの壁走行後のUターン内側ランオフショートカット",
+                        "kr" : "빌딩 벽 주행 뒤 U턴 안쪽 런 오프 숏컷"
+                    },
+                    "description":{
+                        "en" : [
+                            "This runoff shortcut is on the inside of the 180-degree U-turn (a left turn) that comes after you pass under Godzilla's foot in the wide plaza in the second half of the course and drive along the building wall.",
+                            "After coming down from the building wall, cut across the grass (runoff area) on the inside instead of following the U-turn to go straight onto the last straight with the 'G.U.N.' truck. There are also rings on the grass.",
+                            "The grass is a runoff area, so you need to be in the 'Ignore runoff' state, such as from a boost, to get through without losing speed.",
+                            "Overtakes happen often in this section, so take this shortcut whenever you can.",
+                            "On the 'Final Lap', you also land near this U-turn after the flight area, so you can use this shortcut on every lap."
+                        ],
+                        "jp" : [
+                            "コース後半、広場でゴジラの足元を通り抜け、ビルの壁を走った後に現れる180度Uターン（左カーブ）の内側にあるランオフショートカットです。",
+                            "ビルの壁から降りた後、Uターンに沿って回らずに内側の芝生（ランオフエリア）を横切ると、「G.U.N.」のトラックがある最後の直線にすぐつながります。芝生の上にはリングも置かれています。",
+                            "芝生はランオフエリアなので、速度を落とさずに抜けるにはブーストなどで「ランオフ無視」判定の状態になっている必要があります。",
+                            "この区間では追い抜きがよく起こるので、できればぜひこのショートカットを通るのがおすすめです。",
+                            "「ファイナルラップ」でも飛行エリアの後にこのUターンの近くに着地するので、すべての周回で活用できます。"
+                        ],
+                        "kr" : [
+                            "코스 후반부, 넓은 광장에서 고지라의 발밑을 지나 빌딩 벽을 타고 달린 뒤 나오는 180도 U턴(좌회전) 안쪽의 런 오프 숏컷입니다.",
+                            "빌딩 벽에서 내려온 뒤 U턴을 따라 돌지 않고 안쪽 잔디(런 오프 구역)를 가로지르면, 「G.U.N.」 트럭이 있는 마지막 직선으로 바로 이어집니다. 잔디 위에는 링도 놓여 있습니다.",
+                            "잔디는 런 오프 구역이기 때문에 속도를 잃지 않고 지나가려면 부스트 등으로 '런 오프 무시' 판정 상태가 되어 있어야 합니다.",
+                            "이 구간에서는 추월이 자주 일어나므로, 가능하면 꼭 이 숏컷을 타는 것이 좋습니다.",
+                            "「파이널 랩」에서도 비행 구간이 끝난 뒤 이 U턴 부근에 착지하므로 모든 랩에서 활용할 수 있습니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc007_shortcut_002.mp4"
+                    ]
+                },
+                "shortcut_003":{
+                    "title":{
+                        "en" : "Final Lap Triple Shortcuts (Hidden Ramp Behind 'G.U.N.' Crates)",
+                        "jp" : "ファイナルラップの3連続ショートカット（「G.U.N.」木箱に隠れたジャンプ台）",
+                        "kr" : "파이널 랩 3연속 숏컷 (「G.U.N.」 나무 상자 속 숨은 점프대)"
+                    },
+                    "description":{
+                        "en" : [
+                            "This is a section on the new road you only take on the 'Final Lap', where three shortcuts come one after another. Between the spot where Godzilla destroys Lap 1's Travel Ring with its atomic breath and the Travel Ring that leads to the goal, you get three shortcuts in a row, and all of them are runoff areas.",
+                            "First shortcut: At the right-turn corner at the end of the narrow road beyond the destroyed Travel Ring, enter the grass (runoff area) on the inside instead of following the road. Two 'G.U.N.' wooden crates block the way, and a jump ramp is hidden behind them. Break the crates and jump off the ramp to clear the corner in one go and rejoin the road. Because the crates hide the ramp, it is easy to miss the first time you race here.",
+                            "Second shortcut: After landing, follow the red brick road you also drive on Lap 1 to reach another right-turn corner. This corner also has the same grass and 'G.U.N.' wooden crates on the inside, so you can cross the grass instead of following the road around it. This corner exists on every lap (on Lap 1 you reach it at the end of the red brick road after the first hairpin shortcut), and a 'Special Item Box' is added only on the 'Final Lap'.",
+                            "Third shortcut: Go up the stairs, pass Godzilla's feet in the wide plaza, and turn right onto the road that only opens on the 'Final Lap'. Right after the turn, go between the bollards into the wide runoff area covered with rubble from collapsed buildings, which leads toward the Travel Ring to the goal. There are also rings on it. Cross it with a boost to reach the Travel Ring faster.",
+                            "All three are runoff areas, so a boost is required (on the first and second shortcuts you also break through 'G.U.N.' wooden crates). Save your boost so you can go through all three shortcuts in a row."
+                        ],
+                        "jp" : [
+                            "「ファイナルラップ」でのみ通る新しい道にある、ショートカットが3つ連続で続く区間です。ゴジラが放射熱線でLAP 1のトラベルリングを破壊した地点から、ゴールにつながるトラベルリングまでの間にショートカットが3回続けて現れ、3か所ともランオフエリアです。",
+                            "1つ目のショートカット：破壊されたトラベルリングの先の細い道の突き当たりにある右折コーナーで、道に沿って回らずに内側の芝生（ランオフエリア）に入ります。「G.U.N.」の木箱2つが行く手をふさいでおり、この木箱の後ろにジャンプ台が隠れています。木箱を壊してジャンプ台から飛ぶと、コーナーを一気に飛び越えて道に合流します。木箱がジャンプ台を隠しているため、初めて走ると気づかずに通り過ぎやすいです。",
+                            "2つ目のショートカット：着地した後、LAP 1でも通る赤レンガの道を進むと再び右折コーナーが現れます。このコーナーの内側にも同じような芝生と「G.U.N.」の木箱があり、道に沿って回らずに芝生を横切ってそのまま抜けられます。このコーナーはすべての周回にあり（LAP 1では最初のヘアピンのショートカットの後、赤レンガの道の先で通ります）、「ファイナルラップ」でのみ「スペシャルボックス」が追加されます。",
+                            "3つ目のショートカット：階段を上り、広場でゴジラの足元を通り抜けて、「ファイナルラップ」でのみ開く道へ右折します。曲がった直後にボラードの間から入ると、崩れた建物のがれきが広がるランオフエリアがゴールにつながるトラベルリングの方へ続いています。リングも置かれています。ブーストで横切れば、トラベルリングまでより早く到達できます。",
+                            "3か所ともランオフエリアなので、ブーストが必要です（1つ目と2つ目のショートカットでは「G.U.N.」の木箱も壊しながら通ります）。ブーストを温存して、3つのショートカットを続けて通過しましょう。"
+                        ],
+                        "kr" : [
+                            "「파이널 랩」에서만 지나는 새 길에 있는, 숏컷 3개가 연속으로 이어지는 구간입니다. 고지라가 방사열선으로 LAP 1의 트래블 링을 부순 곳부터 골로 이어지는 트래블 링까지 숏컷이 세 번 연달아 나오며, 세 곳 모두 런 오프 구역입니다.",
+                            "첫 번째 숏컷: 부서진 트래블 링 너머의 좁은 길 끝에 있는 우회전 코너에서, 길을 따라 돌지 않고 안쪽 잔디(런 오프 구역)로 들어갑니다. 「G.U.N.」 나무 상자 2개가 앞을 막고 있고, 이 상자 뒤에 점프대가 숨겨져 있습니다. 상자를 부수고 점프대로 뛰어오르면 코너를 한 번에 건너뛰어 길로 합류합니다. 상자가 점프대를 가리고 있어 처음 달리면 모르고 지나치기 쉽습니다.",
+                            "두 번째 숏컷: 착지한 뒤 LAP 1에서도 지나는 붉은 벽돌 길을 따라가면 다시 우회전 코너가 나옵니다. 이 코너도 안쪽에 같은 모습의 잔디와 「G.U.N.」 나무 상자가 있어, 길을 따라 돌지 않고 잔디를 가로질러 바로 빠져나갈 수 있습니다. 이 코너는 모든 랩에 있으며(LAP 1에서는 첫 번째 헤어핀 숏컷 뒤 붉은 벽돌 길 끝에서 지납니다), 「파이널 랩」에서만 「스페셜 아이템 박스」가 추가로 놓입니다.",
+                            "세 번째 숏컷: 계단을 올라 넓은 광장에서 고지라의 발밑을 지난 뒤, 「파이널 랩」에만 열리는 길로 우회전합니다. 우회전 직후 볼라드 사이로 들어가면 무너진 건물 잔해가 깔린 넓은 런 오프 구역이 골로 이어지는 트래블 링 쪽으로 이어지며, 링도 놓여 있습니다. 부스트로 이곳을 가로지르면 트래블 링까지 더 빨리 갈 수 있습니다.",
+                            "세 곳 모두 런 오프 구역이기 때문에 부스트가 필요합니다(첫 번째와 두 번째 숏컷에서는 「G.U.N.」 나무 상자도 부수며 지나갑니다). 부스트를 아껴 두었다가 세 숏컷을 연달아 통과하는 것이 좋습니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc007_shortcut_003.mp4"
+                    ]
+                }
+            },
+            "tips":{
+                "tip_002":{
+                    "title":{
+                        "en" : "Sections Where Godzilla Appears",
+                        "jp" : "ゴジラが登場する区間",
+                        "kr" : "고지라가 등장하는 구간"
+                    },
+                    "description":{
+                        "en" : [
+                            "In 'Godzilla Escape', Godzilla appears all over the course, blocking roads and firing its atomic breath. The atomic breath deals damage, so watch out.",
+                            "On the 'Final Lap', the right turn at the end of the downhill right after the start is blocked. Hit the Dash Panel straight ahead, climb onto a rooftop, and enter the flight area. During the flight you pass right next to Godzilla, which fires its atomic breath, so fly around it.",
+                            "In the wide plaza in the middle of the course, you pass under Godzilla's raised foot. After the plaza, the course continues into the section where you drive along a building wall. On the 'Final Lap', the road toward the building is blocked in the plaza, and you turn right to head for the Travel Ring that leads to the goal.",
+                            "On the last straight, Godzilla holds a 'G.U.N.' truck in its mouth. Take the jump ramp in the middle of the straight to get onto the truck, then hit the Dash Panel on top of it and jump off again.",
+                            "On the 'Final Lap', after the flight area, Godzilla destroys Lap 1's Travel Ring with its atomic breath at the end of the last straight. The beam sweeps across the road, so watch its movement and dodge it, then drop down onto the new road that only opens on the 'Final Lap'.",
+                            "The Travel Ring that leads to the goal takes you to the start straight, and atomic breath also comes down on the Dash Panel right before the finish line, so stay careful until the end.",
+                            "The example videos show (1. the Final Lap flight area, 2. Godzilla's foot in the plaza, 3. the 'G.U.N.' truck in Godzilla's mouth, 4. the atomic breath destroying the Travel Ring)."
+                        ],
+                        "jp" : [
+                            "「ゴジラエスケープ」では、ゴジラがコースのあちこちに現れて道をふさいだり、放射熱線を吐いたりします。放射熱線に当たるとダメージを受けるので注意が必要です。",
+                            "「ファイナルラップ」では、スタート直後の下り坂の先にある右折路がふさがれ、正面のダッシュパネルを踏んで建物の屋上に上がった後、飛行エリアに入ります。飛行中はゴジラのすぐそばを通り抜け、ゴジラが放射熱線を吐くので、避けながら飛ぶ必要があります。",
+                            "コース中盤の広場では、足を上げたゴジラの足元を通り抜けます。広場を抜けるとビルの壁を走る区間に続きます。「ファイナルラップ」では広場からビル側への道がふさがれ、右に曲がってゴールにつながるトラベルリングへ向かいます。",
+                            "最後の直線では、ゴジラが「G.U.N.」のトラックをくわえています。直線中央のジャンプ台に乗るとトラックの上に乗り、トラックの上のダッシュパネルを踏んで再びジャンプできます。",
+                            "「ファイナルラップ」では、飛行エリアの後、最後の直線の先でゴジラが放射熱線でLAP 1のトラベルリングを破壊します。放射熱線が道を横切るように動くので、動きを見て避けた後、下に飛び降りて「ファイナルラップ」専用の新しい道に入ります。",
+                            "ゴールにつながるトラベルリングを通るとスタートの直線に移動し、ゴール直前のダッシュパネルにも放射熱線が飛んでくるので、最後まで注意が必要です。",
+                            "例の映像は（1. ファイナルラップの飛行エリア、2. 広場のゴジラの足元、3. ゴジラがくわえた「G.U.N.」のトラック、4. トラベルリングを破壊する放射熱線）を示しています。"
+                        ],
+                        "kr" : [
+                            "「고질라 이스케이프」에서는 고지라가 코스 곳곳에 나타나 길을 막거나 방사열선을 쏩니다. 방사열선에 맞으면 대미지를 입으므로 주의해야 합니다.",
+                            "「파이널 랩」에서는 스타트 직후 내리막 끝의 우회전 길이 막히고, 정면의 대시 패널을 밟고 건물 옥상으로 올라간 뒤 비행 구간으로 들어갑니다. 비행 중에는 고지라 바로 옆을 지나가며, 고지라가 방사열선을 쏘므로 피해서 날아가야 합니다.",
+                            "코스 중반의 넓은 광장에서는 발을 들어 올린 고지라의 발밑을 지나가게 됩니다. 광장을 지나면 빌딩 벽을 타고 달리는 구간으로 이어집니다. 「파이널 랩」에서는 광장에서 빌딩 쪽 길이 막히고, 오른쪽으로 꺾어 골로 이어지는 트래블 링으로 향합니다.",
+                            "마지막 직선에서는 고지라가 「G.U.N.」의 트럭을 입에 물고 있습니다. 직선 가운데의 점프대를 타면 트럭 위로 올라가 트럭 위의 대시 패널을 밟고 다시 뛰어오를 수 있습니다.",
+                            "「파이널 랩」에서는 비행 구간이 끝난 뒤 마지막 직선 끝에서 고지라가 방사열선으로 LAP 1의 트래블 링을 부숩니다. 방사열선이 길 위를 쓸고 지나가므로 움직임을 보고 피한 뒤, 아래로 뛰어내려 「파이널 랩」 전용 새 길로 들어갑니다.",
+                            "골로 이어지는 트래블 링을 지나면 스타트 직선으로 이동하며, 결승선 직전의 대시 패널 위로도 방사열선이 날아오므로 마지막까지 주의해야 합니다.",
+                            "예시 영상은 (1. 파이널 랩 비행 구간, 2. 광장의 고지라 발밑, 3. 고지라가 문 「G.U.N.」 트럭, 4. 트래블 링을 부수는 방사열선)을 보여줍니다."
+                        ]
+                    },
+                    "sample":[
+                        "map_dlc007_tips_002_1.mp4",
+                        "map_dlc007_tips_002_2.mp4",
+                        "map_dlc007_tips_002_3.mp4",
+                        "map_dlc007_tips_002_4.mp4"
+                    ]
+                }
+            }
         }
     },
     "crossworld_shortcut":{
@@ -3820,13 +3972,13 @@
                     },
                     "description":{
                         "en" : [
-                            "This is an inner route in the hairpin section that appears immediately after passing the 'Air Flight Section' at the beginning of the course.",
+                            "This is an inner route in the hairpin section that appears immediately after passing the 'Flight Area' at the beginning of the course.",
                             "The first inner route has guardrails, so you won't fall off even if you hit the wall, but the second inner route lacks guardrails, posing a risk of falling.",
                             "The second inner route is a rare route where you can acquire two items in a 'World Match'. It is highly recommended when you want to gather multiple items.",
                             "Before entering, you will jump due to a hot air balloon, which makes it easy to trigger an 'Oversteer Drift' (refer to the Technique tab). You can utilize this to slightly shorten your lap time."
                         ],
                         "jp" : [
-                            "コース序盤の「空中飛行区間」を過ぎるとすぐに出てくるヘアピン区間での、内側へ進めるルートです。",
+                            "コース序盤の「飛行エリア」を過ぎるとすぐに出てくるヘアピン区間での、内側へ進めるルートです。",
                             "1番目の内側ルートにはガードレールが存在するため壁にぶつかっても落ちませんが、2番目の内側ルートにはガードレールがなく、転落する危険性があります。",
                             "2番目の内側ルートは、「ワールドマッチ」ではアイテムを2つも獲得できる珍しいルートです。アイテムをたくさん手に入れたい時におすすめです。",
                             "入る前に気球によってジャンプしますが、これによって「オーバーステアドリフト」（テクニックタブ参照）が発動しやすくなります。これを利用してタイムを少し短縮することができます。"
@@ -4012,7 +4164,7 @@
                         "en" : [
                             "This is a branching path that splits at the shipwreck before entering the middle of the course.",
                             "Randomly, one side is set as a section where 'ghosts' throw oak barrels, while the other side becomes a section where the 'Kraken' strikes down.",
-                            "The left route transitions into a 'Water Section' for a quick breakthrough, while the right route becomes a section where you drive on the deck of the shipwreck.",
+                            "The left route transitions into a 'Water Area' for a quick breakthrough, while the right route becomes a section where you drive on the deck of the shipwreck.",
                             "Usually, the left route is recommended over the right because it has fewer hills and less deceleration since no jumping is required. The lap times are almost the same.",
                             "The area where the 'Kraken' strikes down is usually a section with 'dash panels'.",
                             "However, since the intervals between the 'Kraken's strikes are very short, you must dodge them with perfect timing or take a detour to the side."
@@ -4109,19 +4261,19 @@
                 },
                 "tip_003":{
                     "title":{
-                        "en" : "Breaking Through the Water Section",
-                        "jp" : "水上区間の突破",
+                        "en" : "Breaking Through the Water Area",
+                        "jp" : "水上エリアの突破",
                         "kr" : "수상 구간 돌파하기"
                     },
                     "description":{
                         "en" : [
-                            "The second half of the course is a water section where you must navigate a diamond-shaped corner.",
+                            "The second half of the course is a water area where you must navigate a diamond-shaped corner.",
                             "At this point, you can use a 'Charge Jump' on the inside of the corner to take a much tighter inner line.",
                             "Actually, it is recommended to pass through this section without using a 'Charge Jump'. This is because using a 'Charge Jump' will reduce your speed.",
                             "Therefore, it is highly recommended to pass through as quickly as possible without jumping, using proper 'Acceleration control' and handling."
                         ],
                         "jp" : [
-                            "コース後半は水上区間となり、ダイヤモンド型のコーナーを突破することになります。",
+                            "コース後半は水上エリアとなり、ダイヤモンド型のコーナーを突破することになります。",
                             "この時、コーナーの内側を「チャージジャンプ」で突破し、さらに深いインコースを通ることができます。",
                             "この区間は、実は「チャージジャンプ」を使わずに突破することをおすすめします。「チャージジャンプ」をすると速度が低下してしまうためです。",
                             "したがって、適切な「アクセルコントロール」とハンドリング操作によって、できるだけジャンプせずに素早く突破することをおすすめします。"
@@ -4149,23 +4301,23 @@
             "tips":{
                 "tip_001":{
                     "title":{
-                        "en" : "Breaking Through the Ground - Air Section",
-                        "jp" : "地上 - 空中区間の突破", 
+                        "en" : "Breaking Through the Ground - Flight Area",
+                        "jp" : "地上 - 飛行エリアの突破", 
                         "kr" : "지상 - 공중 구간 돌파하기"
                     },
                     "description":{
                         "en" : [
-                            "This course alternates between 'Ground Sections' and 'Air Flight Sections'.",
+                            "This course alternates between 'Ground Sections' and 'Flight Areas'.",
                             "It repeats in a pattern like 'Air ￫ Ground ￫ Air ￫ Ground'.",
-                            "There are sections that branch into a route that quickly accesses the air section and a route that continues further on the ground. Usually, it is recommended to enter the 'Air Section' early, as it makes it easier to trigger a 'Drift Charge Boost'.",
-                            "Likewise, when choosing between a branch that allows you to fly longer in the 'Air Section' and one that lands quickly in the 'Ground Section', it is highly recommended to 'fly longer in the Air Section'.",
+                            "There are sections that branch into a route that quickly accesses the flight area and a route that continues further on the ground. Usually, it is recommended to enter the 'Flight Area' early, as it makes it easier to trigger a 'Drift Charge Boost'.",
+                            "Likewise, when choosing between a branch that allows you to fly longer in the 'Flight Area' and one that lands quickly in the 'Ground Section', it is highly recommended to 'fly longer in the Flight Area'.",
                             "The videos below are comparison videos of the air / ground route branches."
                         ],
                         "jp" : [
-                            "このコースは「地上区間」と「空中飛行区間」を繰り返すコースです。",
+                            "このコースは「地上区間」と「飛行エリア」を繰り返すコースです。",
                             "「空中 ￫ 地上 ￫ 空中 ￫ 地上」といった形で繰り返されます。",
-                            "空中区間へ素早くアプローチする分岐と、地上区間をもう少し進む分岐に分かれる区間があります。通常は、「ドリフトチャージダッシュ」をうまく発動できる「空中区間」へ素早く進入することをおすすめします。",
-                            "同様に、「空中区間」をより長く飛行する分岐と、「地上区間」へ素早く着地する分岐に分かれる場合でも、「空中区間をより長く飛行すること」をおすすめします。",
+                            "飛行エリアへ素早くアプローチする分岐と、地上区間をもう少し進む分岐に分かれる区間があります。通常は、「ドリフトチャージダッシュ」をうまく発動できる「飛行エリア」へ素早く進入することをおすすめします。",
+                            "同様に、「飛行エリア」をより長く飛行する分岐と、「地上区間」へ素早く着地する分岐に分かれる場合でも、「飛行エリアをより長く飛行すること」をおすすめします。",
                             "以下の映像は、空中 / 地上ルートの分岐を比較した映像です。"
                         ],
                         "kr" : [
@@ -4194,18 +4346,18 @@
             "tips":{
                 "tip_001":{
                     "title":{
-                        "en" : "Small Branching Path in the Mid-Course Flight Section",
-                        "jp" : "中盤の飛行区間の小さな分かれ道",
+                        "en" : "Small Branching Path in the Mid-Course Flight Area",
+                        "jp" : "中盤の飛行エリアの小さな分かれ道",
                         "kr" : "중반부 비행 구간의 작은 갈래길"
                     },
                     "description":{
                         "en" : [
-                            "The middle of the course features a flight section. At this point, three short branching paths appear.",
+                            "The middle of the course features a flight area. At this point, three short branching paths appear.",
                             "It is divided into an area where you can acquire many items (World Match), an area where you can collect rings + a section surrounded by springs, and a section with dash gates.",
                             "Please choose the appropriate route depending on the situation."
                         ],
                         "jp" : [
-                            "コース中盤は飛行区間となります。この時、3つの短い分岐点が現れます。",
+                            "コース中盤は飛行エリアとなります。この時、3つの短い分岐点が現れます。",
                             "アイテムを多く獲得できる場所（ワールドマッチ）、リングを獲得できる場所＋スプリングで囲まれた区間、ダッシュゲートがある区間に分かれています。",
                             "状況に合わせて適切なルートを選択してください。"
                         ],
@@ -4325,19 +4477,19 @@
             "shortcuts":{
                 "shortcut_001":{
                     "title":{
-                        "en" : "Inner Runoff Shortcut in the Water Section",
+                        "en" : "Inner Runoff Shortcut in the Water Area",
                         "jp" : "水路区間の内側ランオフエリアショートカット",
                         "kr" : "수상 구간의 안쪽 런 오프 숏컷"
                     },
                     "description":{
                         "en" : [
-                            "After clearing the large hairpin section, as you enter the 'water section', there is a dash ring section on the left and a 'runoff section' on the right.",
+                            "After clearing the large hairpin section, as you enter the 'water area', there is a dash ring section on the left and a 'runoff section' on the right.",
                             "If you have a boost, you can pass through this runoff section to shorten your time.",
                             "The dash ring route is a longer detour, but you can acquire rings.",
                             "It is frequently used as a comeback mechanic in 'Time Trials' or 'World Matches', so it is highly recommended that you keep it in mind."
                         ],
                         "jp" : [
-                            "大きなヘアピン区間を回った後、「水上区間」に進入すると、左側にダッシュリング区間、右側に「ランオフ区間」が存在します。",
+                            "大きなヘアピン区間を回った後、「水上エリア」に進入すると、左側にダッシュリング区間、右側に「ランオフ区間」が存在します。",
                             "ブーストがあれば、このランオフ区間を通過してタイムを短縮することができます。",
                             "ダッシュリングのルートは遠回りになりますが、リングを獲得することができます。",
                             "「タイムトライアル」や「ワールドマッチ」において逆転の要素としてよく利用されるため、ぜひ覚えておくことをおすすめします。"
@@ -4391,13 +4543,13 @@
                     },
                     "description":{
                         "en" : [
-                            "Upon entering the 'water section', 'Dark Gaia Phoenix' appears as an in-course gimmick and may obstruct your path.",
+                            "Upon entering the 'water area', 'Dark Gaia Phoenix' appears as an in-course gimmick and may obstruct your path.",
                             "It randomly blocks one side of the left and right branching paths with flames.",
                             "However, these flames do not make it completely inaccessible; you can pass through by jumping over them with a 'Charge Jump'.",
                             "Since you can use this to avoid competition with other players, it is highly recommended to keep it in mind."
                         ],
                         "jp" : [
-                            "「水上区間」に進入すると、コース内のギミックとして「ダークガイアフェニックス」が登場し、コースへの進入を妨害することもあります。",
+                            "「水上エリア」に進入すると、コース内のギミックとして「ダークガイアフェニックス」が登場し、コースへの進入を妨害することもあります。",
                             "コースの左右の分岐において、ランダムに片方を炎で妨害してきます。",
                             "ただし、この炎のせいで完全に進入不可能になるわけではなく、チャージジャンプで飛び越えて通過することができます。",
                             "これを利用して他のプレイヤーとの競争を避けることができるため、ぜひ覚えておくことをおすすめします。"
@@ -4457,20 +4609,20 @@
                 },
                 "tip_002":{
                     "title":{
-                        "en" : "Branching Point Between the 'Water Section' and 'Air Flight Section'",
-                        "jp" : "「水上区間」と「空中飛行区間」の分岐点",
+                        "en" : "Branching Point Between the 'Water Area' and 'Flight Area'",
+                        "jp" : "「水上エリア」と「飛行エリア」の分岐点",
                         "kr" : "'수상 구간'과 '공중 비행 구간' 분기점"
                     },
                     "description":{
                         "en" : [
-                            "After entering the 'water section' and progressing a bit further, there is a section where you can switch to the 'air flight section'.",
-                            "Whether you stay in the 'water section' or switch to the 'air flight section', you will still be able to obtain items, so it is best to choose accordingly based on the situation.",
-                            "However, for shortening your lap time, it is highly recommended to switch to the 'air flight section'."
+                            "After entering the 'water area' and progressing a bit further, there is a section where you can switch to the 'flight area'.",
+                            "Whether you stay in the 'water area' or switch to the 'flight area', you will still be able to obtain items, so it is best to choose accordingly based on the situation.",
+                            "However, for shortening your lap time, it is highly recommended to switch to the 'flight area'."
                         ],
                         "jp" : [
-                            "「水上区間」に進入してからもう少し進むと、「空中飛行区間」に切り替えられる区間が存在します。",
-                            "「水上区間」を維持しても「空中飛行区間」に切り替えても、アイテムを獲得できなくなるわけではないため、状況に合わせて適切に選択すると良いでしょう。",
-                            "ただし、タイム短縮を狙う場合は「空中飛行区間」へ切り替えることをおすすめします。"
+                            "「水上エリア」に進入してからもう少し進むと、「飛行エリア」に切り替えられる区間が存在します。",
+                            "「水上エリア」を維持しても「飛行エリア」に切り替えても、アイテムを獲得できなくなるわけではないため、状況に合わせて適切に選択すると良いでしょう。",
+                            "ただし、タイム短縮を狙う場合は「飛行エリア」へ切り替えることをおすすめします。"
                         ],
                         "kr" : [
                             "'수상 구간'으로 진입해 조금 더 진행하면 '공중 비행 구간'으로 전환할 수 있는 구간이 있습니다.",
@@ -4670,12 +4822,12 @@
                     },
                     "description":{
                         "en" : [
-                            "This is a small shortcut in the 'Water Section' made of the 'Chocolate River' in 'Sweet Mountain'.",
+                            "This is a small shortcut in the 'Water Area' made of the 'Chocolate River' in 'Sweet Mountain'.",
                             "Right after passing the jump ramp, there is a shortcut leading inward on the left.",
                             "It allows you to pass through faster than taking a wide turn around the corner, so it is highly recommended to take it."
                         ],
                         "jp" : [
-                            "「スウィートマウンテン」の「チョコレート川」で構成された「水上区間」にある小さなショートカットです。",
+                            "「スウィートマウンテン」の「チョコレート川」で構成された「水上エリア」にある小さなショートカットです。",
                             "ジャンプ台を過ぎると、すぐ左側に内側へ入るショートカットが1つあります。",
                             "コーナーを大きく回るよりも速く通過できるので、通ることをおすすめします。"
                         ],
@@ -4728,11 +4880,11 @@
                     },
                     "description":{
                         "en" : [
-                            "As you enter the 'Air Flight Section' at the end of the course, 'Captain Jelly's Pirate Ship' is firing candies.",
+                            "As you enter the 'Flight Area' at the end of the course, 'Captain Jelly's Pirate Ship' is firing candies.",
                             "Unlike the donuts, these candies inflict actual damage, so please be careful not to get hit."
                         ],
                         "jp" : [
-                            "コース最後の「空中飛行区間」へ進入すると、「キャプテンジェリーの海賊船」がキャンディを発射しています。",
+                            "コース最後の「飛行エリア」へ進入すると、「キャプテンジェリーの海賊船」がキャンディを発射しています。",
                             "このキャンディはドーナツとは異なり、しっかりとダメージを受けるため、当たらないように注意してください。"
                         ],
                         "kr" : [
@@ -4879,18 +5031,18 @@
             "tips":{
                 "tip_001":{
                     "title":{
-                        "en" : "Mid-Course Flight Section",
-                        "jp" : "コース中盤の飛行区間",
+                        "en" : "Mid-Course Flight Area",
+                        "jp" : "コース中盤の飛行エリア",
                         "kr" : "코스 중반부의 비행 구간"
                     },
                     "description":{
                         "en" : [
-                            "This map in particular seems to have many obstacles placed in the 'Flight Section'.",
+                            "This map in particular seems to have many obstacles placed in the 'Flight Area'.",
                             "Since it is a straight section, there is no strict need to use drift charge boosts, but you will naturally drift a lot to shorten your lap time. It is recommended to push through while being careful of the obstacles.",
                             "There is a section where spiked iron balls spin around, so please be mindful of them and pass through successfully."
                         ],
                         "jp" : [
-                            "特にこのマップは、「空中飛行区間」に障害物が多く配置されているようです。",
+                            "特にこのマップは、「飛行エリア」に障害物が多く配置されているようです。",
                             "直線区間であるため、無理にドリフトチャージダッシュをする必要はありませんが、タイム短縮のためにドリフトを多く使うことになります。障害物に注意しながら突破することをおすすめします。",
                             "トゲ鉄球が回転している区間があるので、これに注意してうまく突破してください。"
                         ],

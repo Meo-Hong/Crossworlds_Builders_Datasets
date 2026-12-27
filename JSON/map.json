@@ -62,7 +62,7 @@
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
                 "en" : "The first map to feature a flying section.\nYou can easily pass the in-course runoff shortcut by using the flower railing section on the later flower road hill.",
-                "jp" : "飛行区間を初めて搭載したマップ。\n後半の花道の丘にある花の柵を通ることで、インコースのランオフショートカットを簡単に通過できます。",
+                "jp" : "飛行エリアを初めて搭載したマップ。\n後半の花道の丘にある花の柵を通ることで、インコースのランオフショートカットを簡単に通過できます。",
                 "kr" : "공중 비행 구간을 처음으로 접할 수 있는 맵입니다.\n후반부 꽃길 언덕에서 꽃 난간 구간을 타고 가면 인코스 런 오프 숏컷을 쉽게 통과할 수 있습니다."
             },
             "interaction" : [
@@ -99,7 +99,7 @@
             "image_header" : "003_WaterPalace",
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
-                "en" : "The first map to feature a water section.\nIt is a map with no effective runoff shortcuts, so you can shorten your record depending on your driving skills.",
+                "en" : "The first map to feature a water area.\nIt is a map with no effective runoff shortcuts, so you can shorten your record depending on your driving skills.",
                 "jp" : "水区間を初めて搭載したマップ。\nインコースのランオフショートカットが実質的にないマップなので、あなたの運転技術に応じてレコードを短縮できます。",
                 "kr" : "수중 구간을 처음으로 접할 수 있는 맵입니다.\n인코스 런 오프 숏컷이 사실상 없는 맵이라 자신의 주행 실력에 따라 기록을 단축할 수 있습니다."
             },
@@ -137,7 +137,7 @@
             "image_header" : "004_MetalHarbor",
             "original" : {"en" : "Sonic Adventure 2 - Metal Harbor", "jp" : "ソニックアドベンチャー2 - メタルハーバー", "kr" : "소닉 어드벤처 2 - 메탈 하버"},
             "description" : {
-                "en" : "This map takes place on a G.U.N. battleship.\nFor the BGM, a remix of \"That's The Way I Like It\" plays during Lap 1, and a remix of \"Can't Stop, So What?!\" plays during Final Lap.\nEarly on, there is a branching point that splits into an aerial flight section and a jump ramp. In the latter half, there are shortcuts using jump ramps in the U-turn section and the final turn section.\nYou must drive carefully, as walking robot obstacles are scattered throughout the course.",
+                "en" : "This map takes place on a G.U.N. battleship.\nFor the BGM, a remix of \"That's The Way I Like It\" plays during Lap 1, and a remix of \"Can't Stop, So What?!\" plays during Final Lap.\nEarly on, there is a branching point that splits into a flight area and a jump ramp. In the latter half, there are shortcuts using jump ramps in the U-turn section and the final turn section.\nYou must drive carefully, as walking robot obstacles are scattered throughout the course.",
                 "jp" : "G.U.N.の軍艦の上を進行するマップです。\nBGMは、LAP 1では「That's The Way I Like it」、ファイナルラップでは「Can't Stop, So What?!」のリミックスが流れます。\n序盤に空中飛行エリアとジャンプ台に分かれる分岐点があり、後半のUターンエリアや最終ターンエリアには、ジャンプ台を利用したショートカットが存在します。\n歩き回るロボットの障害物が所々に配置されているため、注意して走行する必要があります。",
                 "kr" : "G.U.N.의 군함 위에서 진행하는 맵입니다.\nBGM은 LAP 1에서는 \"That's The Way I Like It\"이, 파이널 랩에서는 \"Can't Stop, So What?!\"이 리믹스되어 흐릅니다.\n초반에 공중 비행 구간과 점프대로 나뉘는 분기점이 있고, 후반부 유턴 구간과 마지막 턴 구간에 점프대를 이용한 숏컷이 있습니다.\n걸어 다니는 로봇 장애물이 곳곳에 있으므로 주의해서 주행해야 합니다."
             },
@@ -175,8 +175,8 @@
             "image_header" : "005_SandRoad",
             "original" : {"en" : "Team Sonic Racing - Sand Road", "jp" : "チームソニックレーシング - サンドロード", "kr" : "팀 소닉 레이싱 - 샌드 로드"},
             "description" : {
-                "en" : "This map is a remake of the map from \"Team Sonic Racing\".\n(Background map is \"Sandopolis\" from \"Sonic 3 & Knuckles\").\nBGM is a remix of \"Sand Hill\" from \"Sonic Adventure\", with DJ duo \"RIOT\" handling the remix.\nIt is the main map where you first encounter the 'Slippery Section' (Sand Section).\nIn Final Lap, a branch point for the water section is added, and this side is faster.",
-                "jp" : "『チームソニックレーシング』で登場したマップをリメイクして再登場しました。\n(背景マップは『ソニック 3 & ナックルズ』の「サンドポリス」です。)\nBGMは『ソニック アドベンチャー』の「サンドヒル」のリミックスで、DJ デュオ \"RIOT\"がリミックスを担当しています。\n「滑る区間」(砂セクション)を初めて体験するメインマップです。\nファイナルラップでは水上区間分岐点が追加され、こちらの方が速いです。",
+                "en" : "This map is a remake of the map from \"Team Sonic Racing\".\n(Background map is \"Sandopolis\" from \"Sonic 3 & Knuckles\").\nBGM is a remix of \"Sand Hill\" from \"Sonic Adventure\", with DJ duo \"RIOT\" handling the remix.\nIt is the main map where you first encounter the 'Slippery Section' (Sand Section).\nIn Final Lap, a branch point for the water area is added, and this side is faster.",
+                "jp" : "『チームソニックレーシング』で登場したマップをリメイクして再登場しました。\n(背景マップは『ソニック 3 & ナックルズ』の「サンドポリス」です。)\nBGMは『ソニック アドベンチャー』の「サンドヒル」のリミックスで、DJ デュオ \"RIOT\"がリミックスを担当しています。\n「滑る区間」(砂セクション)を初めて体験するメインマップです。\nファイナルラップでは水上エリア分岐点が追加され、こちらの方が速いです。",
                 "kr" : "『팀 소닉 레이싱』에서 나온 맵을 리메이크해 다시 등장했습니다.\n(배경 모티브는 『소닉 3 & 너클즈』의 「샌도폴리스」입니다.)\nBGM은 『소닉 어드벤처』의 「샌드 힐」 리믹스이며, DJ 듀오 \"RIOT\"가 리믹스를 담당했습니다.\n'미끄러운 구간'인 '모래 구간'을 처음 접하는 메인 맵입니다.\n파이널 랩에서 수상 구간 분기점이 추가되며, 이쪽이 더 빠릅니다."
             },
             "interaction" : [
@@ -213,7 +213,7 @@
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
                 "en" : "This map is set in a large shopping mall full of wisp balloons.\nFeatures a variety of upper and lower bifurcation points. There's a sharp shortcut by smashing the tables in the second half with a boost or item.\nIf you go to the elevator that opens around the second half of the Final Lap, you can get 'Special Item Box' and 'Red Star Ring'.\nHowever, we recommend that you don't ride it online because this road is slower.",
-                "jp" : "ウィスプの風船がいっぱいの大型ショッピングモールを背景にしたマップです。\n上下の分岐点が多様にあることが特徴だ。 後半のテーブルをブーストやアイテムで壊しながら進むショートカットがあります。\nファイナルラップの後半頃に開放されるエレベーターに行くと、「スペシャルアイテムボックス」と「レッドスターリング」を獲得できます。\nただし、この道はさらに遅くなるため、オンラインでは乗らないことをお勧めします。",
+                "jp" : "ウィスプの風船がいっぱいの大型ショッピングモールを背景にしたマップです。\n上下の分岐点が多様にあることが特徴だ。 後半のテーブルをブーストやアイテムで壊しながら進むショートカットがあります。\nファイナルラップの後半頃に開放されるエレベーターに行くと、「スペシャルボックス」と「レッドスターリング」を獲得できます。\nただし、この道はさらに遅くなるため、オンラインでは乗らないことをお勧めします。",
                 "kr" : "위스프 풍선이 가득 찬 대형 쇼핑몰을 배경으로 한 맵입니다.\n상하 분기점이 다양하게 있는 것이 특징입니다. 후반부의 탁자를 부스트나 아이템으로 부수며 지나가는 숏컷이 있습니다.\n파이널 랩 후반부에 열리는 구간으로 가면 「스페셜 아이템 박스」와 「레드 스타 링」을 획득할 수 있습니다.\n다만 이 길은 더 느려지므로 온라인에서는 타지 않는 것을 권장합니다."
             },
             "interaction" : [
@@ -666,7 +666,7 @@
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
                 "en" : "A course with a lot of chao.\nThere are many corners, so you have to make good use of the drift.\nIn Final Lap, the guardrail at the beginning of the course opens and is used as a shortcut.",
-                "jp" : "「チャオ」をテーマにしたテーマパークです。\nコースの初めからジェットコースターに乗っているような感覚を与えるコースです。\nコースの中盤には落下が容易なUターン区間があるため、ドリフトに注意が必要です。\nファイナルラップでは後半が水上区間に切り替わります。",
+                "jp" : "「チャオ」をテーマにしたテーマパークです。\nコースの初めからジェットコースターに乗っているような感覚を与えるコースです。\nコースの中盤には落下が容易なUターン区間があるため、ドリフトに注意が必要です。\nファイナルラップでは後半が水上エリアに切り替わります。",
                 "kr" : "챠오를 주제로 한 테마파크입니다.\n코스 초반부터 롤러코스터를 타는 듯한 느낌을 주는 코스입니다.\n코스 중반에 낙사가 쉬운 U턴 구간이 존재하므로 드리프트에 주의가 필요합니다.\n파이널 랩에서는 후반부가 수상 구간으로 전환됩니다."
             },
             "interaction" : [
@@ -743,8 +743,8 @@
             "image_header" : "020_AquaForest",
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
-                "en" : "It is a course with a cool atmosphere where magnificent waterfalls flow from tree to tree in the vast forest.\nIn particular, the BGM is reminiscent of the Celtic style \"Pirates of the Caribbean\".\nWhen entering the water section, a total of two dash-ring branches appear that can enter the charge jump, and we recommend that you ride it because the dash-ring route is much faster.\nThere is a shortcut ring to ride on Final Lap on this course, but it doesn't really help to shorten the record.\nYou should be especially careful in utilizing items because there are very few sections where you can eat items only three times in progress.",
-                "jp" : "広大な森の中で、木々ごとに壮大な滝が流れ、爽やかな雰囲気のコースです。\n特に、BGMはケルト風の「パイレーツ・オブ・カリビアン」を連想させます。\n水上区間に入ると、チャージジャンプで入れるダッシュリングの分岐が合計2回出現し、ダッシュリングのルートがはるかに速いため、ぜひ乗ることをおすすめします。\nファイナルラップで乗れるショートカットリングはありますが、記録短縮にはあまり役立ちません。\nアイテムを入手できる区間は進行中がたった3回と非常に少ないため、アイテムの活用には特に慎重になる必要があります。",
+                "en" : "It is a course with a cool atmosphere where magnificent waterfalls flow from tree to tree in the vast forest.\nIn particular, the BGM is reminiscent of the Celtic style \"Pirates of the Caribbean\".\nWhen entering the water area, a total of two dash-ring branches appear that can enter the charge jump, and we recommend that you ride it because the dash-ring route is much faster.\nThere is a shortcut ring to ride on Final Lap on this course, but it doesn't really help to shorten the record.\nYou should be especially careful in utilizing items because there are very few sections where you can eat items only three times in progress.",
+                "jp" : "広大な森の中で、木々ごとに壮大な滝が流れ、爽やかな雰囲気のコースです。\n特に、BGMはケルト風の「パイレーツ・オブ・カリビアン」を連想させます。\n水上エリアに入ると、チャージジャンプで入れるダッシュリングの分岐が合計2回出現し、ダッシュリングのルートがはるかに速いため、ぜひ乗ることをおすすめします。\nファイナルラップで乗れるショートカットリングはありますが、記録短縮にはあまり役立ちません。\nアイテムを入手できる区間は進行中がたった3回と非常に少ないため、アイテムの活用には特に慎重になる必要があります。",
                 "kr" : "광활한 숲에 나무마다 웅장한 폭포가 흐르는 시원한 분위기의 코스입니다.\n특히 BGM은 켈트풍의 『캐리비안의 해적』을 연상케 합니다.\n수상 구간 진입 시 차지 점프로 들어갈 수 있는 대시 링 분기가 총 2번 등장하며, 대시 링 루트가 훨씬 빠르므로 꼭 타는 것을 추천합니다.\n파이널 랩에서 탈 수 있는 숏컷 링이 있지만 기록 단축에 큰 도움이 되지는 않습니다.\n아이템을 얻을 수 있는 구간이 진행 중 단 3번으로 매우 적으므로 아이템 활용에 특히 신중해야 합니다."
             },
             "interaction" : [
@@ -780,8 +780,8 @@
             "image_header" : "021_EggmanExpo",
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
-                "en" : "It is an expo where numerous weapons made so far by \"Dr. Eggman\" are displayed.\nThe overall shape is based on Eggman's head.\nThe water section is reminiscent of a pipe reminiscent of a \"chemical plant\", and care must be taken not to run into an intermediate obstacle.\nIn Final Lap, \"Egg Dragoon\" and \"Death Egg Robot\" start moving and disrupt the race.",
-                "jp" : "「Dr.エッグマン」がこれまでに作り上げた数多くの兵器が展示されたエキスポです。\n全体の形はエッグマンの頭部をモチーフにしています。\n水上区間はまるで「ケミカルプラント」を連想させるパイプのようで、途中の障害物に衝突しないよう注意が必要です。\nファイナルラップでは「エッグドラグーン」や「デスエッグロボ」が動き出し、レースを妨害します。",
+                "en" : "It is an expo where numerous weapons made so far by \"Dr. Eggman\" are displayed.\nThe overall shape is based on Eggman's head.\nThe water area is reminiscent of a pipe reminiscent of a \"chemical plant\", and care must be taken not to run into an intermediate obstacle.\nIn Final Lap, \"Egg Dragoon\" and \"Death Egg Robot\" start moving and disrupt the race.",
+                "jp" : "「Dr.エッグマン」がこれまでに作り上げた数多くの兵器が展示されたエキスポです。\n全体の形はエッグマンの頭部をモチーフにしています。\n水上エリアはまるで「ケミカルプラント」を連想させるパイプのようで、途中の障害物に衝突しないよう注意が必要です。\nファイナルラップでは「エッグドラグーン」や「デスエッグロボ」が動き出し、レースを妨害します。",
                 "kr" : "「닥터 에그맨」이 이제껏 만든 수많은 병기가 전시된 엑스포입니다.\n전체적인 모양은 에그맨의 머리를 모티브로 했습니다.\n수상 구간은 마치 「케미컬 플랜트」를 떠올리게 하는 파이프로 이루어져 있으며, 중간의 장애물에 부딪히지 않도록 조심해야 합니다.\n파이널 랩에서는 「에그 드라군」, 「데스 에그 로봇」이 움직이기 시작하며 레이스를 방해합니다."
             },
             "interaction" : [
@@ -935,7 +935,7 @@
             "original" : {"en" : "Minecraft - Overworld, Nether & The End", "jp" : "マインクラフト - オーバーワールド・ネザー・エンド", "kr" : "마인크래프트 - 오버월드, 네더, 엔드"},
             "description" : {
                 "en" : "It is a course based on \"Minecraft\".\nFor the BGM, the Overworld features remixes of \"Comforting Memories\" and \"Infinite Amethyst\" in Lap 1, and \"Relic\" in Final Lap. The Nether features a remix of \"Pigstep,\" while The End features a remix of \"Broken Heart of Ender.\"\nLap 1 and Lap 2 pass \"Village\" and \"Nether\", and Final Lap pass \"Village\" and \"End\".\nThe entire \"End\" of the Final Lap is a flying section, so it's an opportunity to fly for a long time.\nIn \"Nether\", \"Ghast\" appears, and in \"End\", \"Ender Dragon\" appears as a map gimmick that interferes with the racer.",
-                "jp" : "『マインクラフト』を原作としたコースです。\nBGMは、オーバーワールドでは「Comforting Memories」,「Infinite Amethyst」（LAP 1）と「Relic」（ファイナルラップ）が、ネザーでは「Pigstep」、エンドでは「Broken Heart of Ender」のリミックスが流れます。\nLAP 1、LAP 2は「村」と「ネザー」を通り、ファイナルラップでは「村」と「エンド」を通りながらコースを進みます。\nファイナルラップの「エンド」全体が空中飛行区間であるため、長時間飛行できる機会です。\n「ネザー」では「ガスト」、「エンド」では「エンダードラゴン」がレーサーを妨害するマップギミックとして登場します。",
+                "jp" : "『マインクラフト』を原作としたコースです。\nBGMは、オーバーワールドでは「Comforting Memories」,「Infinite Amethyst」（LAP 1）と「Relic」（ファイナルラップ）が、ネザーでは「Pigstep」、エンドでは「Broken Heart of Ender」のリミックスが流れます。\nLAP 1、LAP 2は「村」と「ネザー」を通り、ファイナルラップでは「村」と「エンド」を通りながらコースを進みます。\nファイナルラップの「エンド」全体が飛行エリアであるため、長時間飛行できる機会です。\n「ネザー」では「ガスト」、「エンド」では「エンダードラゴン」がレーサーを妨害するマップギミックとして登場します。",
                 "kr" : "『마인크래프트』를 원작으로 하는 코스입니다.\nBGM은 오버월드가 \"Comforting Memories\", \"Infinite Amethyst\"(LAP 1), \"Relic\"(파이널 랩)이며, 네더는 \"Pigstep\", 엔드는 \"Broken Heart of Ender\"의 리믹스입니다.\nLAP 1, LAP 2는 「마을」과 「네더」를 지나며, 파이널 랩에서는 「마을」과 「엔드」를 지나며 코스를 진행합니다.\n파이널 랩의 「엔드」 전체가 공중 비행 구간이므로 긴 시간 동안 비행할 수 있습니다.\n「네더」에서는 「가스트」, 「엔드」에서는 「엔더 드래곤」이 레이서를 방해하는 맵 기믹으로 등장합니다."
             },
             "interaction" : [],
@@ -1040,7 +1040,7 @@
             "image_header" : "dlc004_WilyCastle",
             "original" : {"en" : "Mega Man Series - Wily Castle", "jp" : "ロックマンシリーズ - ワイリー城", "kr" : "록맨 시리즈 - 와일리 성"},
             "description" : {
-                "en" : "This is \"Wily Castle\", which frequently appears in the \"Mega Man Classic series.\"\nThe BGM is a remix of \"Dr. Wily Stage 1\" from \"Mega Man 2.\"\n\"Dr. Wily\" appears riding \"Wily Machine 2\" and additionally, \"Mettaurs\" and the \"Yellow Devil\" appear as obstacle gimmicks within the map.\nIn Final Lap, the section with the \"Yellow Devil\" becomes an aerial flight zone, so you must be careful not to crash into the \"Yellow Devil\" while flying.\nAs a unique gimmick, the \"Mega Buster\" appears as a map-exclusive item. You can use the \"Mega Buster\" to attack and shoot down obstacles, \"Mettaurs\", the \"Yellow Devil\", and \"Wily Machine 2\" to obtain Rings.\nIf you fall off, a unique Game Over animation plays before you respawn.",
+                "en" : "This is \"Wily Castle\", which frequently appears in the \"Mega Man Classic series.\"\nThe BGM is a remix of \"Dr. Wily Stage 1\" from \"Mega Man 2.\"\n\"Dr. Wily\" appears riding \"Wily Machine 2\" and additionally, \"Mettaurs\" and the \"Yellow Devil\" appear as obstacle gimmicks within the map.\nIn Final Lap, the section with the \"Yellow Devil\" becomes a flight area, so you must be careful not to crash into the \"Yellow Devil\" while flying.\nAs a unique gimmick, the \"Mega Buster\" appears as a map-exclusive item. You can use the \"Mega Buster\" to attack and shoot down obstacles, \"Mettaurs\", the \"Yellow Devil\", and \"Wily Machine 2\" to obtain Rings.\nIf you fall off, a unique Game Over animation plays before you respawn.",
                 "jp" : "「『ロックマン』クラシックシリーズ」に頻繁に登場する「ワイリー城」です。\nBGMは、『ロックマン2』の「Dr.Wily Stage 1」のリミックスが流れます。\n「Dr.ワイリー」は\"ワイリーマシン2号\"に乗って登場し、その他には\"メットール\"、\"イエローデビル\"がマップ内の障害物ギミックとして登場します。\nファイナルラップの「イエローデビル」がいる区間が空中飛行エリアになるため、飛行中にイエローデビルにぶつからないように注意する必要があります。\n固有ギミックとして、「ロックバスター」がマップ専用アイテムとして登場します。ロックバスターを使って障害物や\"メットール\"、\"イエローデビル\"、\"ワイリーマシン2号\"を攻撃・撃墜することで、リングを獲得できます。\n落下時、特有のゲームオーバーアニメーションが再生された後に再スタートします。",
                 "kr" : "『록맨 클래식 시리즈』에 자주 등장하는 「와일리 성」입니다.\nBGM은 『록맨 2』의 \"Dr.Wily Stage 1\" 리믹스입니다.\n「Dr. 와일리」는 「와일리 머신 2호」를 타고 등장하며, 그 밖에 「메톨」, 「옐로 데빌」이 맵 내 장애물 기믹으로 등장합니다.\n파이널 랩의 「옐로 데빌」이 있는 구간이 공중 비행 구간으로 바뀌므로, 비행 중 옐로 데빌에게 부딪히지 않도록 조심해야 합니다.\n고유 기믹으로 「록 버스터」가 맵 전용 아이템으로 등장합니다. 「록 버스터」로 장애물, 「메톨」, 「옐로 데빌」, 「와일리 머신 2호」를 공격해 격추하면 링을 얻을 수 있습니다.\n낙사 시 특유의 게임 오버 애니메이션이 재생된 뒤에 다시 시작합니다."
             },
@@ -1142,8 +1142,8 @@
             "image_header": "dlc007_GodzillaEscape",
             "original": {"en": "Sonic Adventure 2 - City Escape", "jp": "ソニックアドベンチャー2 - シティエスケープ", "kr": "소닉 어드벤처 2 - 시티 이스케이프"},
             "description": {
-                "en": "A course that appears through a collaboration between \"City Escape\" from Sonic Adventure 2 and the \"Godzilla\" series. Godzilla has invaded the city of City Escape: right after the start, Godzilla advances ahead of you while wrecking the city and firing its atomic breath, and the buildings it destroys remain as obstacles. \"G.U.N.\" troops are shown deploying to stop it, and G.U.N.'s \"GUN Hunter\" and \"GUN Beetle\" also appear as course obstacles.\nIn the \"Final Lap\", the right turn on the downhill is blocked, and Godzilla blasts it open with its atomic breath to reveal the flight section. You fly right past Godzilla, and the highlight is Godzilla destroying Lap 1's Travel Ring with its atomic breath. (The atomic breath deals damage, so watch out.) Go down the stairs to rejoin the original course, and finish through the Travel Ring on the right of the road Godzilla walked along.\nThe course BGM is \"Godzilla Escape\", an arrangement of City Escape's \"Escape From The City\", and the radio chatter in its intro has been changed from the original \"Suspect seen heading south\" to a warning about a giant creature attack (\"Hostile giant creature rampaging in the city\").",
-                "jp": "『ソニックアドベンチャー2』の「シティエスケープ」と「ゴジラ」シリーズのコラボで登場したコースです。シティエスケープの街にゴジラが襲来した設定で、スタート直後から前方で街を破壊しながら迫るゴジラが放射熱線を吐き、ゴジラに破壊された建物は障害物として残ります。ゴジラを食い止めるために「G.U.N.」の部隊が出動する様子が演出されており、G.U.N.の「ガンハンター」や「ガンビートル」もコース障害物として登場します。\n「ファイナルラップ」では下り坂の右折区間がふさがれ、ゴジラが放射熱線で道を開くことで飛行区間が現れます。飛行中はゴジラのすぐそばを通り抜け、ゴジラがLAP 1のトラベルリングを放射熱線で破壊する演出は必見です。(放射熱線はダメージがあるので注意)階段を下りて元のコースに合流し、ゴジラが通った道の右側にあるトラベルリングでフィニッシュとなります。\nコースBGMはシティエスケープの「Escape From The City」をアレンジした「Godzilla Escape」で、イントロの無線も原作の「Suspect seen heading south」から、巨大生物の襲来を知らせる内容(「Hostile giant creature rampaging in the city」)に変更されています。",
+                "en": "A course that appears through a collaboration between \"City Escape\" from Sonic Adventure 2 and the \"Godzilla\" series. Godzilla has invaded the city of City Escape: right after the start, Godzilla advances ahead of you while wrecking the city and firing its atomic breath, and the buildings it destroys remain as obstacles. \"G.U.N.\" troops are shown deploying to stop it, and G.U.N.'s \"GUN Hunter\" and \"GUN Beetle\" also appear as course obstacles.\nIn the \"Final Lap\", the right turn on the downhill is blocked, and Godzilla blasts it open with its atomic breath to reveal the flight area. You fly right past Godzilla, and the highlight is Godzilla destroying Lap 1's Travel Ring with its atomic breath. (The atomic breath deals damage, so watch out.) Go down the stairs to rejoin the original course, and finish through the Travel Ring on the right of the road Godzilla walked along.\nThe course BGM is \"Godzilla Escape\", an arrangement of City Escape's \"Escape From The City\", and the radio chatter in its intro has been changed from the original \"Suspect seen heading south\" to a warning about a giant creature attack (\"Hostile giant creature rampaging in the city\").",
+                "jp": "『ソニックアドベンチャー2』の「シティエスケープ」と「ゴジラ」シリーズのコラボで登場したコースです。シティエスケープの街にゴジラが襲来した設定で、スタート直後から前方で街を破壊しながら迫るゴジラが放射熱線を吐き、ゴジラに破壊された建物は障害物として残ります。ゴジラを食い止めるために「G.U.N.」の部隊が出動する様子が演出されており、G.U.N.の「ガンハンター」や「ガンビートル」もコース障害物として登場します。\n「ファイナルラップ」では下り坂の右折区間がふさがれ、ゴジラが放射熱線で道を開くことで飛行エリアが現れます。飛行中はゴジラのすぐそばを通り抜け、ゴジラがLAP 1のトラベルリングを放射熱線で破壊する演出は必見です。(放射熱線はダメージがあるので注意)階段を下りて元のコースに合流し、ゴジラが通った道の右側にあるトラベルリングでフィニッシュとなります。\nコースBGMはシティエスケープの「Escape From The City」をアレンジした「Godzilla Escape」で、イントロの無線も原作の「Suspect seen heading south」から、巨大生物の襲来を知らせる内容(「Hostile giant creature rampaging in the city」)に変更されています。",
                 "kr": "『소닉 어드벤처 2』의 「시티 이스케이프」와 『고지라 시리즈』의 콜라보로 등장한 코스입니다. 시티 이스케이프의 도시에 고지라가 습격한 설정으로, 스타트 직후부터 전방에서 도시를 부수며 다가오는 고지라가 방사열선을 내뿜고, 고지라가 부순 건물은 장애물로 남습니다. 이를 막기 위해 「G.U.N.」 부대가 출동한 모습이 연출되며, G.U.N.의 「건 헌터」와 「건 비틀」도 코스 장애물로 등장합니다.\n「파이널 랩」에서는 내리막의 우회전 구간이 막히고, 고지라가 방사열선으로 길을 뚫어 비행 구간이 열립니다. 비행 중에는 고지라 바로 옆을 지나며, 고지라가 LAP 1의 트래블 링을 방사열선으로 부수는 연출이 일품입니다. (방사열선은 대미지가 있으므로 주의해야 합니다.) 계단을 내려가 기존 코스로 합류한 뒤, 고지라가 지나간 길 우측의 트래블 링으로 마무리합니다.\n코스 BGM은 시티 이스케이프의 \"Escape From The City\"를 어레인지한 \"Godzilla Escape\"이며, 도입부의 무전도 원작의 \"Suspect seen heading south\" 대신 거대 생물의 습격을 알리는 내용(\"Hostile giant creature rampaging in the city\")으로 바뀌었습니다."
             },
             "interaction": [],
@@ -1279,7 +1279,7 @@
             "image_header" : "cross001_SkyRoad",
             "original" : {"en" : "Team Sonic Racing - Sky Road", "jp" : "チームソニックレーシング - スカイロード", "kr" : "팀 소닉 레이싱 - 스카이 로드"},
             "description" : {
-                "en" : "The aerial section of \"Sky Road\" from Team Sonic Racing has been remade and reintroduced.\n(The background map is \"Spagonia\" from \"Sonic Unleashed\".)\nUnlike the original, it features a pink sky in the background.\nA new branching path has been added in the early-to-middle section of the course.\nYou can bounce off hot air balloons to launch into the air and perform Air Tricks.\nBe careful not to fall off the course.",
+                "en" : "The flight area of \"Sky Road\" from Team Sonic Racing has been remade and reintroduced.\n(The background map is \"Spagonia\" from \"Sonic Unleashed\".)\nUnlike the original, it features a pink sky in the background.\nA new branching path has been added in the early-to-middle section of the course.\nYou can bounce off hot air balloons to launch into the air and perform Air Tricks.\nBe careful not to fall off the course.",
                 "jp" : "『チームソニックレーシング』に登場した「スカイロード」の空中エリアをリメイクして再登場しました。\n(背景マップは『ソニック ワールドアドベンチャー』の「スパゴニア」です。)\n原作とは異なり、ピンク色の空を背景にしています。\nコースの序中盤に分岐点が新たに設けられました。\n熱気球を踏んで空中に飛び上がり、エアトリックを決めることができます。\nコースアウトしないように要注意。",
                 "kr" : "『팀 소닉 레이싱』에 등장한 「스카이 로드」의 공중 구간을 리메이크한 코스입니다.\n(배경 맵은 『소닉 언리쉬드』의 「스파고니아」입니다.)\n원작과 달리 분홍빛 하늘을 배경으로 했습니다.\n코스 초중반에 갈림길이 새롭게 생겼습니다.\n열기구를 밟아 공중으로 튀어 올라 에어 트릭을 구사할 수 있습니다.\n코스 밖으로 이탈하지 않도록 주의해야 합니다."
             },
@@ -1390,7 +1390,7 @@
             "image_header" : "cross004_GoldenTemple",
             "original" : {"en" : "Original", "jp" : "オリジナル", "kr" : "오리지널"},
             "description" : {
-                "en" : "This is an original course featured in Crossworlds.\nIt is a sparkling map where the entire world is made of gold.\nRight from the beginning of the course, there are three branching paths.\nIn the middle of the course, golden balls roll across the path, so you must be careful not to get crushed.\nThe water section requires precise cornering through speed control.",
+                "en" : "This is an original course featured in Crossworlds.\nIt is a sparkling map where the entire world is made of gold.\nRight from the beginning of the course, there are three branching paths.\nIn the middle of the course, golden balls roll across the path, so you must be careful not to get crushed.\nThe water area requires precise cornering through speed control.",
                 "jp" : "『クロスワールド』に登場するオリジナルコースです。\n世界全体が黄金でできている、キラキラと輝くマップです。\nコースの最初から3つの分岐道が存在します。\nコースの中盤では道に黄金のボールが転がってくるため、押し潰されないように注意する必要があります。\n水上エリアでは、減速調節によるコーナリングが求められます。",
                 "kr" : "크로스월드에 등장하는 오리지널 코스입니다.\n세계 전체가 황금으로 이루어진 반짝이는 맵입니다.\n코스 처음부터 세 갈림길이 있습니다.\n코스 중반에는 길에서 황금 공이 굴러오므로 깔리지 않도록 주의해야 합니다.\n수상 구간에서는 감속을 조절하며 코너를 돌아야 합니다."
             },
@@ -1427,7 +1427,7 @@
             "image_header" : "cross005_MagmaPlanet",
             "original" : {"en" : "Galaxy Force II - Stage 2 'Ashutar'", "jp" : "ギャラクシーフォースII - 火山惑星 アシュタル", "kr" : "갤럭시 포스 II - 화산행성 아슈타르"},
             "description" : {   
-                "en" : "This course is inspired by Stage 2, \"Ashutar\", from \"Galaxy Force II\".\nIt is a course with many aerial flight sections.\n\"Fire Dragons\" appear throughout the course to interfere with racers.\nWhichever route you choose, the course proceeds in the order of \"Air → Ground → Air → Ground,\" and the driving time is roughly the same, so you can choose the most suitable route depending on the situation.",
+                "en" : "This course is inspired by Stage 2, \"Ashutar\", from \"Galaxy Force II\".\nIt is a course with many flight areas.\n\"Fire Dragons\" appear throughout the course to interfere with racers.\nWhichever route you choose, the course proceeds in the order of \"Air → Ground → Air → Ground,\" and the driving time is roughly the same, so you can choose the most suitable route depending on the situation.",
                 "jp" : "『ギャラクシーフォースII』のステージ2「アシュタル」をモチーフにしたコースです。\n空中飛行エリアが多いコースです。\nコースのあちこちで「炎の龍」が登場し、レーサーを妨害します。\nどのルートを選んでも「空中→地上→空中→地上」の順で進行し、走行時間もほぼ同じであるため、状況に応じて適切なルートを選択してください。",
                 "kr" : "『갤럭시 포스 II』의 2스테이지 「아슈타르」를 모티브로 한 코스입니다.\n공중 비행 구간이 많은 코스입니다.\n코스 곳곳에서 화염룡이 등장해 레이서를 방해합니다.\n어느 루트를 고르든 '공중 → 지상 → 공중 → 지상' 순으로 진행되고 주행 시간도 비슷하므로, 상황에 맞는 루트로 진행하면 됩니다."
             },
@@ -1536,7 +1536,7 @@
             "image_header" : "cross008_DragonRoad",
             "original" : {"en" : "Sonic Unleashed - Chun-nan(Dragon Road)", "jp" : "ソニック ワールド・アドベンチャー - チュンナン(ドラゴンロード)", "kr" : "소닉 언리쉬드 - 춘난(드래곤 로드)"},
             "description" : {
-                "en" : "This course is set against the backdrop of \"Dragon Road\" in \"Chun-nan\", featured in \"Sonic Unleashed\".\nThe BGM was remixed by Vocaloid producer \"Camellia.\"\nYou race along a dragon-shaped path, and in the middle of the course, you drive through a water section.\nIn the water section, the \"Dark Gaia Phoenix\" appears as a course gimmick to interfere with racers.\nAfter entering the water section, there is a runoff area to the right that can be accessed using a boost.",
+                "en" : "This course is set against the backdrop of \"Dragon Road\" in \"Chun-nan\", featured in \"Sonic Unleashed\".\nThe BGM was remixed by Vocaloid producer \"Camellia.\"\nYou race along a dragon-shaped path, and in the middle of the course, you drive through a water area.\nIn the water area, the \"Dark Gaia Phoenix\" appears as a course gimmick to interfere with racers.\nAfter entering the water area, there is a runoff area to the right that can be accessed using a boost.",
                 "jp" : "『ソニック ワールドアドベンチャー』に登場した「チュンナン」の「ドラゴンロード」を背景にしたコースです。\nBGMは、ボカロPの「Camellia」氏がリミックスを担当しました。\n龍の形をした道を走り、コースの中盤では水上エリアを走ります。\n水上エリアでは「ダークガイアフェニックス」が登場し、レーサーを妨害するコースギミックとして現れます。\n水上エリアへの突入後、ブーストを使って右側へ進めるランオフエリアが存在します。",
                 "kr" : "『소닉 언리쉬드』에 등장한 「춘난」의 「드래곤 로드」를 배경으로 한 코스입니다.\nBGM은 보컬로이드 작곡가 \"Camellia\"가 리믹스를 담당했습니다.\n용의 모습을 한 길을 달리며, 코스 중반에는 수상 구간을 지나갑니다.\n수상 구간에서는 「다크 가이아 피닉스」가 레이서를 방해하는 코스 기믹으로 등장합니다.\n수상 구간 진입 후 오른쪽으로 부스트를 써서 갈 수 있는 런 오프 구역이 있습니다."
             },
@@ -1570,7 +1570,7 @@
             "image_header" : "cross009_Holoska",
             "original" : {"en" : "Sonic Unleashed - Holoska(Cool Edge)", "jp" : "ソニック ワールド・アドベンチャー - ホロスカ(クールエッジ)", "kr" : "소닉 언리쉬드 - 홀로스카(쿨 에지)"},
             "description" : {
-                "en" : "This course is set against the backdrop of \"Holoska\", featured in \"Sonic Unleashed.\"\nThe BGM was remixed by DJ \"ZARDONIC\".\nThe course is characterized by an \"ice section\", which acts as a \"slippery section.\"\nIn the middle of the water section, there is a branching point where you can transition to an aerial flight section.\nIn the latter half of the course, as long as you do not fall off, you will move to the upper branch.",
+                "en" : "This course is set against the backdrop of \"Holoska\", featured in \"Sonic Unleashed.\"\nThe BGM was remixed by DJ \"ZARDONIC\".\nThe course is characterized by an \"ice section\", which acts as a \"slippery section.\"\nIn the middle of the water area, there is a branching point where you can transition to a flight area.\nIn the latter half of the course, as long as you do not fall off, you will move to the upper branch.",
                 "jp" : "『ソニック ワールドアドベンチャー』に登場した「ホロスカ」を背景にしたコースです。\nBGMは、DJ「ZARDONIC」氏がリミックスを担当しました。\n「滑るエリア」である「氷エリア」が特徴のコースです。\n水上エリアの途中で、空中飛行エリアに切り替えられる分岐点が存在します。\n後半エリアでは、落ちさえしなければ上のルートへ進みます。",
                 "kr" : "『소닉 언리쉬드』에 등장한 「홀로스카」를 배경으로 한 코스입니다.\nBGM은 DJ \"ZARDONIC\"이 리믹스를 담당했습니다.\n'미끄러운 구간'인 '얼음 구간'이 특징인 코스입니다.\n수상 구간 중간에 공중 비행 구간으로 전환할 수 있는 분기점이 있습니다.\n후반부 구간에서는 떨어지지만 않으면 위쪽 분기로 이동합니다."
             },
@@ -1604,7 +1604,7 @@
             "image_header" : "cross010_GalacticParade",
             "original" : {"en" : "Sonic & All-Star Racing Transformed - Galactic Parade", "jp" : "ソニック&オールスターレーシングトランスフォームド - ギャラクティックパレード", "kr" : "소닉 & 올스타 레이싱 트랜스폼드 - 갤럭틱 퍼레이드"},
             "description" : {
-                "en" : "This is a remade course of \"Galactic Parade,\" featured in Sonic & All-Stars Racing Transformed.\nThe BGM was handled by \"TORIENA,\" who has previously collaborated with Sonic Team.\n(The original map is \"Starlight Carnival\" from \"Sonic Colors\".)\nThe glowing path has no guardrails, making it easy to fall off due to item attacks or driving mistakes.\nOn the glowing path, two \"Egg Chasers\" fire lasers from the front, so you must also watch out for this.\nThe latter half is an aerial flight section, so you simply need to fly through without crashing.",
+                "en" : "This is a remade course of \"Galactic Parade,\" featured in Sonic & All-Stars Racing Transformed.\nThe BGM was handled by \"TORIENA,\" who has previously collaborated with Sonic Team.\n(The original map is \"Starlight Carnival\" from \"Sonic Colors\".)\nThe glowing path has no guardrails, making it easy to fall off due to item attacks or driving mistakes.\nOn the glowing path, two \"Egg Chasers\" fire lasers from the front, so you must also watch out for this.\nThe latter half is a flight area, so you simply need to fly through without crashing.",
                 "jp" : "『ソニック＆オールスターレーシング トランスフォームド』に登場した「ギャラクティックパレード」をリメイクしたコースです。\nBGMは、以前にもソニックチームとコラボした「TORIENA」氏が担当しました。\n(原作は『ソニック カラーズ』の「スターライトカーニバル」です。)\n光る道には柵がないため、アイテムによる攻撃や操作ミスによって落下しやすいので注意が必要です。\n光る道では2機の「エッグチェイサー」が前方からレーザーを撃ってくるため、これにも気をつけなければなりません。\n後半は空中飛行エリアとなっているため、障害物にぶつからないように走行すれば大丈夫です。",
                 "kr" : "『소닉 & 세가 올스타 레이싱 트랜스폼드』에 등장한 「갤럭틱 퍼레이드」를 리메이크한 코스입니다.\nBGM은 이전에도 소닉 팀과 협업했던 \"TORIENA\"가 담당했습니다.\n(원작은 『소닉 컬러즈』의 「스타라이트 카니발」입니다.)\n빛나는 길은 난간이 없어 아이템 공격이나 조작 실수로 떨어지기 쉽습니다.\n빛나는 길에서 두 대의 「에그 체이서」가 전방에서 레이저를 쏘므로 이 점도 주의해야 합니다.\n후반부는 공중 비행 구간이므로 장애물에 부딪히지 않으며 주행하면 됩니다."
             },
@@ -1641,7 +1641,7 @@
             "image_header" : "cross011_DinosaurJungle",
             "original" : {"en" : "Sonic and the Secret Rings - Dinosaur Jungle", "jp" : "ソニックと秘密のリング - ダイナソージャングル", "kr" : "소닉과 비밀의 링 - 다이너소어 정글"},
             "description" : {
-                "en" : "This course recreates the \"Waterfall section\" of \"Dinosaur Jungle\" from \"Sonic and the Secret Rings\".\nAfter passing through the water section that starts from the waterfall, theropod dinosaurs (T-Rexes) greet you as map gimmicks in the land section. Be careful not to crash into them.\nThere is a shortcut in the latter half of the course, and afterward, 'a sauropod dinosaur' appears as the course itself, serving as the final stretch of the track.", 
+                "en" : "This course recreates the \"Waterfall section\" of \"Dinosaur Jungle\" from \"Sonic and the Secret Rings\".\nAfter passing through the water area that starts from the waterfall, theropod dinosaurs (T-Rexes) greet you as map gimmicks in the land section. Be careful not to crash into them.\nThere is a shortcut in the latter half of the course, and afterward, 'a sauropod dinosaur' appears as the course itself, serving as the final stretch of the track.", 
                 "jp" : "『ソニックと秘密のリング』に登場した「ダイナソージャングル」の「滝エリア」を再現したコースです。\n滝から始まる水上エリアを抜け、地上エリアでは獣脚類の恐竜（ティラノ）たちがマップギミックとして出迎えてくれます。ぶつからないように注意。\nコースの後半にはショートカットが存在し、その後、竜脚類の恐竜がコースそのものとして登場し、最後を飾ります。",    
                 "kr" : "『소닉과 비밀의 링』에 등장한 「다이너소어 정글」 중 「폭포 구간」을 재현한 코스입니다.\n폭포에서 시작되는 수상 구간을 지나 지상 구간에 들어서면 수각류 공룡(티라노)들이 맵 기믹으로 등장하므로 부딪히지 않도록 주의해야 합니다.\n코스 후반부에는 숏컷이 있으며, 이후 용각류 공룡이 코스로 등장해 마지막을 장식합니다."
             },
@@ -1677,7 +1677,7 @@
             "image_header" : "cross012_SweetMountain",
             "original" : {"en" : "Sonic Colors - Sweet Mountain", "jp" : "ソニックカラーズ - スウィートマウンテン", "kr" : "소닉 컬러즈 - 스위트 마운틴"},
             "description" : {
-                "en" : "This is \"Sweet Mountain\", featured in \"Sonic Colors\".\nThe BGM was handled by famous DJ \"nanobii.\"\nIt features hills made of sweets, a water section made of chocolate, an Eggman facility in the middle, and \"Captain Jelly's pirate ship\" in the aerial flight section.\nIf you hit the moving donuts in the middle of the course, you won't take damage, but your speed will decrease, so be careful.\nIn the aerial flight section in the latter half of the course, be careful as the candies fired from the pirate ship will deal damage.",
+                "en" : "This is \"Sweet Mountain\", featured in \"Sonic Colors\".\nThe BGM was handled by famous DJ \"nanobii.\"\nIt features hills made of sweets, a water area made of chocolate, an Eggman facility in the middle, and \"Captain Jelly's pirate ship\" in the flight area.\nIf you hit the moving donuts in the middle of the course, you won't take damage, but your speed will decrease, so be careful.\nIn the flight area in the latter half of the course, be careful as the candies fired from the pirate ship will deal damage.",
                 "jp" : "『ソニック カラーズ』に登場した「スウィートマウンテン」です。\nBGMは、有名DJの「nanobii」氏が担当しました。\nお菓子でできた丘や、チョコレートでできた水上エリア、途中にエッグマンの施設があり、空中飛行エリアには「キャプテン・ジェリーの海賊船」が登場します。\nコース中盤の移動するドーナツにぶつかると、ダメージはないものの減速してしまうため注意。\nコース後半の空中飛行エリアでは、海賊船から撃たれるキャンディに当たるとダメージを受けるため注意してください。",
                 "kr" : "『소닉 컬러즈』에 등장한 「스위트 마운틴」입니다.\nBGM은 유명 DJ \"nanobii\"가 담당했습니다.\n과자로 이루어진 언덕, 초콜릿으로 이루어진 수상 구간, 중간의 에그맨 시설, 공중 비행 구간의 「캡틴 젤리의 해적선」이 등장합니다.\n코스 중반부의 이동하는 도넛에 부딪히면 대미지는 없지만 속도가 줄어드므로 주의해야 합니다.\n코스 후반부의 공중 비행 구간에서는 해적선에서 쏘는 캔디에 맞으면 대미지를 입으므로 주의해야 합니다."
             },
@@ -1753,7 +1753,7 @@
             "image_header" : "cross014_CyberSpace",
             "original" : {"en" : "Sonic Frontiers - Cyber Space(Eternal Highway)", "jp" : "ソニックフロンティア - 電脳空間(イテラル・ハイウェイ)", "kr" : "소닉 프론티어 - 전뇌공간(이터널 하이웨이)"},
             "description" : {
-                "en" : "This course is set in \"Cyber Space\" from \"Sonic Frontiers\", specifically based on \"Eternal Highway\".\nFor the BGM, Laps 1 and 2 feature a jazz-style remix of \"1-2: Flowing,\" while Final Lap features a remix blending \"1-6: Go Back 2 Your Roots\" and \"4-3: Rumble Rave\", based on \"1-5: Dropaholic.\"\nThere is a branching point at the beginning of the course, along with an area where you can use Dash Rings.\nBe careful, as it is common to bump into each other and get sent flying far away.\nWatch out for the many obstacles in the aerial flight section in the middle of the course.\nOn the highway in the latter half of the course, trailer trucks are driving all over the road, so you must be especially careful.",
+                "en" : "This course is set in \"Cyber Space\" from \"Sonic Frontiers\", specifically based on \"Eternal Highway\".\nFor the BGM, Laps 1 and 2 feature a jazz-style remix of \"1-2: Flowing,\" while Final Lap features a remix blending \"1-6: Go Back 2 Your Roots\" and \"4-3: Rumble Rave\", based on \"1-5: Dropaholic.\"\nThere is a branching point at the beginning of the course, along with an area where you can use Dash Rings.\nBe careful, as it is common to bump into each other and get sent flying far away.\nWatch out for the many obstacles in the flight area in the middle of the course.\nOn the highway in the latter half of the course, trailer trucks are driving all over the road, so you must be especially careful.",
                 "jp" : "『ソニックフロンティア』に登場した「電脳空間」、その中の「エターナルハイウェイ」を背景にしたコースです。\nBGMは、LAP 1～LAP 2が「1-2 : Flowing」のジャズ風リミックス、ファイナルラップでは「1-5 : Dropaholic」をベースに「1-6 : Go Back 2 Your Roots」と「4-3 : Rumble Rave」をミックスしたアレンジが流れます。\nコースの最初に分岐点が存在し、ダッシュリングに乗れる空間があります。\nお互いにぶつかって遠くへ吹き飛ばされることが多いため注意が必要です。\nコース中盤の空中飛行エリアでは、障害物が多いので注意してください。\nコース後半の高速道路では、'トレーラー トラック'が道のあちこちを走っているため、特に注意が必要です。",
                 "kr" : "『소닉 프론티어』에 등장한 「전뇌공간」, 그중 「이터널 하이웨이」를 배경으로 한 코스입니다.\nBGM은 LAP 1~LAP 2에서 \"1-2 : Flowing\"의 재즈풍 리믹스가, 파이널 랩에서는 \"1-5 : Dropaholic\"을 베이스로 \"1-6 : Go Back 2 Your Roots\"와 \"4-3 : Rumble Rave\"를 섞은 리믹스가 흐릅니다.\n코스 초반에 분기점과 대시 링을 탈 수 있는 공간이 있습니다.\n서로 부딪히다가 멀리 날아가는 경우가 많으므로 주의해야 합니다.\n코스 중반부의 공중 비행 구간에는 장애물이 많으므로 주의해야 합니다.\n코스 후반부 고속도로에서는 '트레일러 트럭'이 길 곳곳을 다니므로 특히 주의해야 합니다."
             },

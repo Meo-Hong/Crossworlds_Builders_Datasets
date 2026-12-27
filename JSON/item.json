@@ -294,7 +294,7 @@
         },
         "detail" : {
             "en" : "The Bonus Ring appears only in the \"Special Item Box\".\nThe Bonus Ring appears only 100 rings in the \"Special Item Box\".\nSince v1.3.1, it does not appear outside Custom Matches.",
-            "jp" : "「ボーナスリング」は 「スペシャルアイテムボックス」にのみ出現します。\n「スペシャルアイテムボックス」で出現するボーナスリングは100リングのみ出現します。\nv1.3.1 以降、カスタムマッチ以外では出現しません。",
+            "jp" : "「ボーナスリング」は 「スペシャルボックス」にのみ出現します。\n「スペシャルボックス」で出現するボーナスリングは100リングのみ出現します。\nv1.3.1 以降、カスタムマッチ以外では出現しません。",
             "kr" : "일반 아이템 박스에서는 등장하지 않으며, 「스페셜 아이템 박스」에서만 등장합니다.\n「스페셜 아이템 박스」에서 등장하는 보너스 링은 100링만 나옵니다.\nv1.3.1 이후 커스텀 매치 외에는 등장하지 않습니다."
         },
         "image" : "BonusRing.webp",
@@ -362,7 +362,7 @@
         },
         "detail" : {
             "en" : "Double Homing Punch is an item exclusive to \"Duel\" mode.\nIn \"Duel\" mode, this item appears instead of \"Triple Homing Punch\".\nIt appears only in the \"Special Item Box\".",
-            "jp" : "「ダブルホーミングパンチ」は「デュエル」モード専用のアイテムです。\n「デュエル」モードでは「トリプルホーミングパンチ」の代わりにこのアイテムが出現します。\n「スペシャルアイテムボックス」にのみ出現します。",
+            "jp" : "「ダブルホーミングパンチ」は「デュエル」モード専用のアイテムです。\n「デュエル」モードでは「トリプルホーミングパンチ」の代わりにこのアイテムが出現します。\n「スペシャルボックス」にのみ出現します。",
             "kr" : "「더블 호밍 펀치」는 「듀얼」 모드 전용 아이템입니다.\n「듀얼」 모드에서는 「트리플 호밍 펀치」 대신 이 아이템이 등장합니다.\n「스페셜 아이템 박스」에서만 등장합니다."
         },
         "image" : "DoubleHomingPunch.webp",
@@ -400,7 +400,7 @@
         },
         "detail" : {
             "en" : "Triple Homing Punch appears only in the \"Special Item Box\".\nDoes not appear while you hold \"Homing Punch\".",
-            "jp" : "「トリプルホーミングパンチ」は 「スペシャルアイテムボックス」にのみ出現します。\n「ホーミングパンチ」を持っていると出現しません。",
+            "jp" : "「トリプルホーミングパンチ」は 「スペシャルボックス」にのみ出現します。\n「ホーミングパンチ」を持っていると出現しません。",
             "kr" : "「트리플 호밍 펀치」는 일반 아이템 박스에서는 등장하지 않으며, 「스페셜 아이템 박스」에서만 등장합니다.\n「호밍 펀치」를 보유하고 있으면 등장하지 않습니다."
         },
         "image" : "TripleHomingPunch.webp",
@@ -438,7 +438,7 @@
         },
         "detail" : {
             "en" : "When equipped with the \"Giant Rocket Punch\" gadget, the appearance rate of Rocket Punch increases, and you can use a larger Rocket Punch.\nThe guidance performance of the Rocket Punch is not as good as the guidance performance of the \"Homing Punch\". If you collide with a wall while locked, it will disappear.\nIt bounces off walls up to 2 times when thrown forward and up to 2 times when thrown backward. (Changed in v2.0.0: forward 6 → 2, backward 3 → 2)\nDoes not appear while you hold \"Triple Rocket Punch\".\nOpening a Special Item Box at 1st place while holding \"Rocket Punch\" removes \"Triple Rocket Punch\" from the pool, raising the odds of \"Shield\" and \"Boost\".",
-            "jp" : "「ロケットパンチ 巨大化」ガジェットを装備すると、「ロケットパンチ」の出現率が上がり、より大きなロケットパンチを使用できます。\n「ロケットパンチ」の誘導性能は「ホーミングパンチ」の誘導性能よりも劣ります。ロック中に壁に衝突すると消えます。\n壁での反射回数は前方投擲で最大2回、後方投擲で最大2回です。(v2.0.0で前方6回 → 2回、後方3回 → 2回に変更)\n「トリプルロケットパンチ」を持っていると出現しません。\n1位で「ロケットパンチ」を持ったままスペシャルアイテムボックスを割ると「トリプルロケットパンチ」が除かれ、「シールド」「ブースト」の確率が上がります。",
+            "jp" : "「ロケットパンチ 巨大化」ガジェットを装備すると、「ロケットパンチ」の出現率が上がり、より大きなロケットパンチを使用できます。\n「ロケットパンチ」の誘導性能は「ホーミングパンチ」の誘導性能よりも劣ります。ロック中に壁に衝突すると消えます。\n壁での反射回数は前方投擲で最大2回、後方投擲で最大2回です。(v2.0.0で前方6回 → 2回、後方3回 → 2回に変更)\n「トリプルロケットパンチ」を持っていると出現しません。\n1位で「ロケットパンチ」を持ったままスペシャルボックスを割ると「トリプルロケットパンチ」が除かれ、「シールド」「ブースト」の確率が上がります。",
             "kr" : "「로켓 펀치 거대화」 가젯을 장착하면 「로켓 펀치」의 등장 확률이 올라가고, 더 큰 로켓 펀치를 사용할 수 있습니다.\n「로켓 펀치」의 유도 성능은 「호밍 펀치」보다 떨어집니다. 록 온 상태에서 벽에 부딪히면 사라집니다.\n벽에 부딪혀 튕기는 횟수는 앞으로 던질 때 최대 2회, 뒤로 던질 때 최대 2회입니다. (v2.0.0에서 앞 6회 → 2회, 뒤 3회 → 2회로 변경)\n「트리플 로켓 펀치」를 가지고 있으면 등장하지 않습니다.\n1위에서 「로켓 펀치」를 보유한 채 스페셜 아이템 박스를 열면 「트리플 로켓 펀치」가 제외되어 「방패」, 「부스트」의 등장 확률이 올라갑니다."
         },
         "image" : "RocketPunch.webp",
@@ -481,7 +481,7 @@
         },
         "detail" : {
             "en" : "Double Rocket Punch is an item exclusive to \"Duel\" mode.\nIn \"Duel\" mode, this item appears instead of \"Triple Rocket Punch\".\nIt appears only in the \"Special Item Box\".",
-            "jp" : "「ダブルロケットパンチ」は「デュエル」モード専用のアイテムです。\n「デュエル」モードでは「トリプルロケットパンチ」の代わりにこのアイテムが出現します。\n「スペシャルアイテムボックス」にのみ出現します。",
+            "jp" : "「ダブルロケットパンチ」は「デュエル」モード専用のアイテムです。\n「デュエル」モードでは「トリプルロケットパンチ」の代わりにこのアイテムが出現します。\n「スペシャルボックス」にのみ出現します。",
             "kr" : "「더블 로켓 펀치」는 「듀얼」 모드 전용 아이템입니다.\n「듀얼」 모드에서는 「트리플 로켓 펀치」 대신 이 아이템이 등장합니다.\n「스페셜 아이템 박스」에서만 등장합니다."
         },
         "image" : "DoubleRocketPunch.webp",
@@ -521,7 +521,7 @@
         },
         "detail" : {
             "en" : "Triple Rocket Punch appears only in the \"Special Item Box\".\nDoes not appear while you hold \"Rocket Punch\".",
-            "jp" : "「トリプルロケットパンチ」は 「スペシャルアイテムボックス」にのみ出現します。\n「ロケットパンチ」を持っていると出現しません。",
+            "jp" : "「トリプルロケットパンチ」は 「スペシャルボックス」にのみ出現します。\n「ロケットパンチ」を持っていると出現しません。",
             "kr" : "「트리플 로켓 펀치」는 일반 아이템 박스에서는 등장하지 않으며, 「스페셜 아이템 박스」에서만 등장합니다.\n「로켓 펀치」를 보유하고 있으면 등장하지 않습니다."
         },
         "image" : "TripleRocketPunch.webp",
@@ -847,7 +847,7 @@
         },
         "detail" : {
             "en" : "For 5 seconds, you become \"invincible\" and can defend against all attacks.\nIt is a one-time item that disappears immediately after use.\nFrom Special Item Boxes within 100m of 1st place, about half of the draws are \"Shield\" regardless of place.",
-            "jp" : "5秒間、「無敵」状態になり、すべての攻撃を防ぎます。\n使用するとすぐに消える1回限りのアイテムです。\nスペシャルアイテムボックスでは、1位から100m未満ならどの順位でも半分ほどが「シールド」です。",
+            "jp" : "5秒間、「無敵」状態になり、すべての攻撃を防ぎます。\n使用するとすぐに消える1回限りのアイテムです。\nスペシャルボックスでは、1位から100m未満ならどの順位でも半分ほどが「シールド」です。",
             "kr" : "5초 동안 「무적」 상태가 되어 모든 공격을 방어할 수 있습니다. 사용하는 즉시 사라지는 즉발형 아이템입니다.\n스페셜 아이템 박스에서는 1위와 100m 미만이면 순위와 관계없이 약 절반이 「방패」입니다."
         },
         "image" : "Shield.webp",
@@ -917,7 +917,7 @@
         },
         "detail" : {
             "en" : "When equipped with the \"Giant Spiked Iron Ball\" gadget, the appearance rate increases, and you can install a larger Spiked Iron Ball.\nWhen installing while pushing the stick forward, it is thrown forward.\nIt disappears immediately when hit.\nNever appears from Special Item Boxes.\nDoes not appear while you hold \"Magnet\".",
-            "jp" : "「トゲ鉄球巨大化」ガジェットを装備すると、トゲ鉄球の出現率が上がり、より大きなトゲ鉄球を設置できます。\nスティックを前に押し出しながら設置すると、前に投げられます。\n接触するとすぐに消えます。\nスペシャルアイテムボックスからは出現しません。\n「マグネット」を持っていると出現しません。",
+            "jp" : "「トゲ鉄球巨大化」ガジェットを装備すると、トゲ鉄球の出現率が上がり、より大きなトゲ鉄球を設置できます。\nスティックを前に押し出しながら設置すると、前に投げられます。\n接触するとすぐに消えます。\nスペシャルボックスからは出現しません。\n「マグネット」を持っていると出現しません。",
             "kr" : "「가시 철구 거대화」 가젯을 장착하면 등장 확률이 올라가고 더 큰 가시 철구를 설치할 수 있습니다.\n스틱을 앞으로 밀면서 설치하면 전방으로 투척합니다.\n맞으면 바로 사라집니다.\n스페셜 아이템 박스에서는 등장하지 않습니다.\n「마그넷」을 가지고 있으면 등장하지 않습니다."
         },
         "image" : "SpikedIronBall.webp",
@@ -958,7 +958,7 @@
         },
         "detail" : {
             "en" : "A magnet that slows down the speed of the Machine when it comes into contact.\nWhen installing while pushing the stick forward, it is thrown forward.\nThe magnet disappears when it collides with another Machine while attached.\nNever appears from Special Item Boxes.\nDoes not appear while you hold \"Spiked Iron Ball\".",
-            "jp" : "接触したマシンの速度を減速させる磁石を設置します。\nスティックを前に押し出しながら設置すると、前に投げられます。\n磁石が付いた状態で他のマシンに衝突すると、磁石が消えます。\nスペシャルアイテムボックスからは出現しません。\n「トゲ鉄球」を持っていると出現しません。",
+            "jp" : "接触したマシンの速度を減速させる磁石を設置します。\nスティックを前に押し出しながら設置すると、前に投げられます。\n磁石が付いた状態で他のマシンに衝突すると、磁石が消えます。\nスペシャルボックスからは出現しません。\n「トゲ鉄球」を持っていると出現しません。",
             "kr" : "접촉하면 머신의 속도를 급감시키는 자석입니다.\n스틱을 앞으로 밀면서 설치하면 전방으로 투척합니다.\n자석이 붙은 상태에서 머신끼리 부딪히면 자석이 바로 사라집니다.\n스페셜 아이템 박스에서는 등장하지 않습니다.\n「가시 철구」를 가지고 있으면 등장하지 않습니다."
         },
         "image" : "Magnet.webp",
