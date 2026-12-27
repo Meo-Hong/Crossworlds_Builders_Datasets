@@ -1131,12 +1131,12 @@
             "granprix": "Crossover3",
             "time_trial": {
                 "sonic": {
-                    "Arank": "-",
-                    "Srank": "-"
+                    "Arank": "3:31.000",
+                    "Srank": "3:17.000"
                 },
                 "super_sonic": {
-                    "Arank": "-",
-                    "Srank": "-"
+                    "Arank": "2:59.500",
+                    "Srank": "2:52.500"
                 }
             },
             "image_header": "dlc007_GodzillaEscape",
