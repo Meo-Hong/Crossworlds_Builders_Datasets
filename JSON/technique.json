@@ -511,6 +511,7 @@
                     "Charge keeps building in the air, but with long air time the held charge disappears before you land. This happens more often on automatic launches like Jump Panels and Springs. (Fandom)",
                     "You can also perform Air Tricks while holding the drift, and each builds its own boost. (Fandom)",
                     "If you release the charge before landing, the Charge Boost lets you steer the machine in the air. (atwiki)",
+                    "This is especially strong in Water Form. If you leave a ledge while holding charge and release it in the air, you get only the acceleration from the Charge Boost without jumping high. It works well where jumping slows you down, such as the waterfall at the start of 'Dinosaur Jungle' and the water section of 'Golden Temple'. (atwiki)",
                     "Tilt the stick toward the drift direction as you land and it turns into an 'Oversteer Drift'."
                 ],
                 "jp": [ 
@@ -521,6 +522,7 @@
                     "空中でもチャージは溜まりますが、滞空時間が長いと着地前に溜めたチャージが消えます。「ジャンプパネル」や「スプリング」のような自動で飛ばされる場所で起きやすいです。(Fandom)",
                     "ドリフトを維持したままエアトリックもでき、それぞれ別にブーストが溜まります。(Fandom)",
                     "着地前にチャージを解放すると、チャージダッシュで空中のマシンの動きを調整できます。(atwiki)",
+                    "特に水上フォームでは、チャージを溜めたまま段差から飛び出して空中で解放すると、高く跳ばずにチャージダッシュで加速だけを得られます。そのため、ジャンプすると速度が落ちる「ダイナソージャングル」序盤の滝や「ゴールドテンプル」の水上エリアで強力です。(atwiki)",
                     "着地の瞬間にドリフト方向へスティックを倒すと「オーバーステアドリフト」になります。"
                 ],
                 "kr": [
@@ -531,6 +533,7 @@
                     "공중에서도 차지는 쌓이지만, 체공 시간이 길면 착지 전에 모아 둔 차지가 사라집니다. 점프 패널 / 스프링처럼 자동으로 날아가는 곳에서 잘 일어납니다. (Fandom)",
                     "드리프트를 유지한 채 에어 트릭도 할 수 있고, 둘은 각각 따로 부스트가 쌓입니다. (Fandom)",
                     "착지 전에 공중에서 차지를 풀면, 차지 대시로 공중에서 머신 움직임을 조절할 수 있습니다. (atwiki)",
+                    "특히 수상 모드에서는 차지를 모은 채 턱에서 튀어 나와 공중에서 풀면, 높이 뜨지 않고 차지 대시로 가속만 얻을 수 있습니다. 그래서 점프하면 속도가 떨어지는 「다이너소어 정글」 초반 폭포나 「골든 템플」 수상 구간에서 강력합니다. (atwiki)",
                     "착지 순간 드리프트 방향으로 스틱을 꺾으면 「오버스티어 드리프트」가 됩니다."
                 ]
             },
@@ -841,12 +844,98 @@
                 ]
             },
             "sample":[
-                "angled_landing.mp4",
-                "non_angled_landing.mp4"
+                "angled_landing_v3.mp4",
+                "non_angled_landing_v3.mp4"
             ],
             "note_links": [
                 "https://w.atwiki.jp/sonicracingcw/pages/82.html",
                 "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=15"
+            ]
+        },
+        "drift_ramp_trick":{
+            "title":{
+                "en": "Drift Ramp Trick",
+                "jp": "ドリフトジャンプ台トリック",
+                "kr": "드리프트 점프대 트릭"
+            },
+            "description":{
+                "en": [
+                    "'Drift Ramp Trick' is a technique where you 'stop the Drift Boost that some jump ramps force out, and carry your charge until you land'.",
+                    "Some jump ramps launch your machine along a fixed path and force your Drift Boost to fire in midair, even while you are drifting. On the first jump ramp of 'E-Stadium', it fires about 1 second after the jump.",
+                    "While you are airborne off a jump ramp, a boost does not raise your speed. Using it after you land gives you the full boost effect and lets you use its whole duration.",
+                    "The execution is to 'steer fully inward while drifting until you hit the jump ramp, then steer fully outward the moment you hit it and hold until you land'.",
+                    "Steering only outward cancels your charge right away, and steering only inward gives the usual forced boost. You must steer inward first, then outward.",
+                    "While holding outward, you can still do air tricks by moving the L-Stick up and down, or with the D-pad or R-Stick.",
+                    "On angled jump ramps like 'Cyber Space', steering outward right after you hit the jump ramp works better.",
+                    "Inputting an opposite air drift while airborne releases your charge, so wait until you land.",
+                    "Releasing on landing is faster whether or not you have Lv4 Drift Boost unlocked, so it helps every player. (Spin Cycle test)",
+                    "With 'Ultimate Charge' equipped, you can keep building charge or hold a finished Lv4 charge in the air, then get the full invincibility time after landing and chain into the next charge.",
+                    "It works regardless of machine type, character type, or equipped gadgets."
+                ],
+                "jp": [
+                    "「ドリフトジャンプ台トリック」は、「一部のジャンプ台で強制的に発動するドリフトチャージダッシュを防ぎ、着地までチャージを持ち越す」テクニックです。",
+                    "一部のジャンプ台はマシンを決まった軌道で飛ばし、ドリフト中でも空中でドリフトチャージダッシュを強制的に発動させます。「E-スタジアム」の最初のジャンプ台では、ジャンプから約1秒で発動します。",
+                    "ジャンプ台で空中に浮いている間は、ブーストを発動しても速度が上がりません。着地してから使うことでブーストの効果がしっかり出て、持続時間も無駄なく使い切れます。",
+                    "やり方は、「ドリフト中に内側へ目一杯曲げたままジャンプ台に乗り、ジャンプ台に触れた瞬間に外側へ目一杯曲げて着地まで維持する」というものです。",
+                    "外側だけに曲げるとチャージがすぐに解除され、内側だけに曲げると通常どおり強制発動します。必ず内側、外側の順に曲げてください。",
+                    "外側に曲げた状態でも、Lスティックを上下に動かすか、十字キー・Rスティックでエアトリックができます。",
+                    "「サイバースペース」のように角度が斜めのジャンプ台では、ジャンプ台に触れた直後に外側へ曲げる方が成功しやすいです。",
+                    "空中で逆方向に空中ドリフトを入れるとチャージが解除されるため、着地まで待ちましょう。",
+                    "Lv4ドリフトチャージダッシュの解放有無に関係なく、着地時に使う方が速いため、誰にとっても有用です。(Spin Cycle 計測)",
+                    "「アルティメットチャージ」を装備していれば、空中でもチャージを溜め続けたり完成したLv4チャージを維持でき、着地後に無敵時間をすべて受けて次のチャージにつなげられます。",
+                    "マシンタイプ、キャラクタータイプ、装備ガジェットに関係なく使えます。"
+                ],
+                "kr": [
+                    "「드리프트 점프대 트릭」은 '일부 점프대에서 강제로 발동되는 드리프트 차지 대시를 막고, 착지할 때까지 차지를 들고 가는' 테크닉입니다.",
+                    "일부 점프대는 머신을 정해진 경로로 날려 보내면서, 드리프트 중이어도 공중에서 드리프트 차지 대시를 강제로 발동시킵니다. 「E-스타디움」 첫 번째 점프대는 점프 후 약 1초 만에 발동됩니다.",
+                    "점프대를 밟고 공중에 떠 있을 때는 부스트를 발동해도 속도가 늘지 않습니다. 착지한 뒤에 써야 부스트 효과가 제대로 나오고, 지속 시간도 아낌없이 쓸 수 있습니다.",
+                    "방법은 '드리프트 중 안쪽으로 끝까지 꺾은 채 점프대에 오르고, 점프대에 닿는 순간 바깥쪽으로 끝까지 꺾어 착지할 때까지 유지하는' 것입니다.",
+                    "바깥쪽만 꺾으면 차지가 바로 풀리고, 안쪽만 꺾으면 평소처럼 강제로 발동됩니다. 반드시 안쪽, 바깥쪽 순서로 꺾어야 합니다.",
+                    "바깥쪽으로 꺾은 상태에서도 L스틱을 위아래로 움직이거나 방향키·R스틱으로 에어 트릭을 할 수 있습니다.",
+                    "「사이버 스페이스」처럼 각도가 비스듬한 점프대는 점프대에 닿은 직후에 바깥쪽으로 꺾는 편이 더 잘 됩니다.",
+                    "공중에서 반대 방향으로 공중 드리프트를 넣으면 차지가 풀리므로, 착지할 때까지 기다려야 합니다.",
+                    "Lv4 드리프트 차지 대시 해금 여부와 상관없이 착지할 때 쓰는 쪽이 더 빠르므로, 누구에게나 유용합니다. (Spin Cycle 측정)",
+                    "「얼티밋 차지」를 장착했다면 공중에서도 차지를 계속 쌓거나 완성된 Lv4 차지를 유지할 수 있어, 착지 후 무적 시간을 모두 받고 다음 차지로 이어갈 수 있습니다.",
+                    "머신 타입, 캐릭터 타입, 장착한 가젯과 상관없이 쓸 수 있습니다."
+                ]
+            },
+            "tabs": [
+                {
+                    "title": {
+                        "en": "By Jump Ramp",
+                        "jp": "ジャンプ台別の可否",
+                        "kr": "점프대별 가능 여부"
+                    },
+                    "description": {
+                        "en": [
+                            "This list is based on Boodendorf's Google Doc.",
+                            "Works: 'E-Stadium', 'Colorful Mall' (both paths), 'Wonder Museum', 'Urban Canyon', 'Northstar Islands' (wind vents, the first vent is hard), 'Cyber Space' (steering right after hitting it is recommended), 'Digital Circuit'",
+                            "Partly works: 'White Cave' (only the 1st and 2nd of 3 jump ramps)",
+                            "Does not work: 'Metal Harbor' (all 3: 2 on Lap 1 and 1 Lap 3 exclusive), 'Radical Highway' (bounce pads), 'Chao Park' (2 on Lap 1), 'Minecraft World' (3 Lap 3 exclusive), 'Roulette Road', 'Kraken Bay' (switches to Flight Form right away), 'Dragon Road' (both)",
+                            "Any transformation section between Car, Flight and Water Form always forces the boost and cannot be skipped."
+                        ],
+                        "jp": [
+                            "以下のリストはBoodendorfのGoogleドキュメント基準です。",
+                            "可能：「E-スタジアム」、「カラフルモール」（両ルート）、「ワンダーミュージアム」、「アーバンキャニオン」、「ノーススター諸島」（風の噴出口、最初の噴出口は難しい）、「サイバースペース」（触れた直後に曲げる方法を推奨）、「デジタルサーキット」",
+                            "一部可能：「ホワイトケイブ」（ジャンプ台3つのうち1つ目・2つ目のみ）",
+                            "不可能：「メタルハーバー」（1周目の2つ、3周目限定の1つすべて）、「ラジカルハイウェイ」（バウンスパッド）、「チャオパーク」（1周目の2つ）、「マインクラフトワールド」（3周目限定の3つ）、「ルーレットロード」、「クラーケンベイ」（すぐ飛行フォームに切り替わる）、「ドラゴンロード」（2つとも）",
+                            "地上・飛行・水上フォームへ変形する区間は、すべて強制発動となり回避できません。"
+                        ],
+                        "kr": [
+                            "아래 목록은 Boodendorf의 Google 문서 기준입니다.",
+                            "가능: 「E-스타디움」, 「컬러풀 몰」(두 경로 모두), 「원더 뮤지엄」, 「어반 캐년」, 「노스스타 제도」(바람 분출구, 첫 번째 분출구가 어려움), 「사이버 스페이스」(닿은 직후 꺾는 방법 추천), 「디지털 서킷」",
+                            "일부 가능: 「화이트 케이브」(점프대 3개 중 첫 번째·두 번째만 가능)",
+                            "불가능: 「메탈 하버」(1랩 2개, 3랩 전용 1개 모두), 「래디컬 하이웨이」(바운스 패드), 「챠오 파크」(1랩 2개), 「Minecraft World」(3랩 전용 3개), 「룰렛 로드」, 「크라켄 베이」(바로 비행 모드로 전환), 「드래곤 로드」(2개 모두)",
+                            "지상·비행·수상 모드로 변신하는 구간은 모두 강제로 발동되어 피할 수 없습니다."
+                        ]
+                    }
+                }
+            ],
+            "youtube": [
+                "https://youtu.be/QHdzwyWLhFg"
+            ],
+            "note_links": [
+                "https://docs.google.com/document/d/1yb0dAd43QBPW8yoeHbHC7ozbSIyHJEVAv6_WiJAqYGI/edit"
             ]
         },
         "hazard_item_throw":{
