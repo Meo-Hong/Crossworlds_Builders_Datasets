@@ -422,6 +422,7 @@
                     "By utilizing this, you can drift on straight courses and easily activate a Drift Charge Boost.",
                     "If you activate 'Counter Drift' in charging, it will consume a certain amount of your charge gauge before drifting again. Therefore, you can minimize this gauge consumption by fully completing one charge stage before activating the technique. (No charge is consumed at the max level. · Fandom)",
                     "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 fills one charge level when you counter drift during a drift (only once).",
+                    "Using 「Counter Quick Charge」 with 「Lv2 Quick Charge」 to chain Lv2 Drift Boosts is called 'Counter Snake'. See the Advanced tab for details. (X · @Tsukky_bbbb)",
                     "Repeating Counter Drifts on a straight to build charge is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
                     "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management."
                 ],
@@ -430,6 +431,7 @@
                     "これを活用することで、直線コースでもドリフトを行い、ドリフトチャージダッシュを簡単に発動することができます。",
                     "「切りかえしドリフト」をチャージ途中で発動すると、一定量のチャージゲージを消費して再びドリフトを行います。したがって、可能な限りチャージを1段階完全に溜めきった後に発動することで、チャージの消費を最小限に抑えることができます。（最大段階では消費されません。· Fandom）",
                     "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」はドリフト中に切りかえすとチャージを1段階溜めます。（1回のみ発動）",
+                    "「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発するテクニックを「カウンタースネーク」と呼びます。詳しくは応用タブを参照してください。（X · @Tsukky_bbbb）",
                     "直線で切りかえしドリフトを繰り返してチャージを溜めることを、公式では「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
                     "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。"
                 ], 
@@ -438,6 +440,7 @@
                     "이를 활용하면 직선 코스에서 드리프트를 하여 드리프트 차지 대시를 쉽게 발동할 수 있습니다.",
                     "방향 전환 드리프트를 차지 도중에 발동하면 일정량의 차지 게이지를 소모하고 다시 드리프트합니다. 따라서 최대한 차지를 한 단계 완전히 채운 뒤에 발동하면 차지 소모를 최소화할 수 있습니다. (최대 단계에서는 소모되지 않습니다. · Fandom)",
                     "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 드리프트 중 방향 전환 시 차지를 1단계 채워 줍니다. (1회만 발동)",
+                    "「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 테크닉을 「카운터 스네이킹」이라고 부릅니다. 자세한 내용은 심화 탭을 참고하면 됩니다. (X · @Tsukky_bbbb)",
                     "직선에서 방향 전환 드리프트를 반복해 차지를 모으는 것을 공식에서는 「직선 드리프트」라고 부릅니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
                     "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다."
                 ]
@@ -1297,6 +1300,86 @@
             ],
             "note_links": [
                 "https://w.atwiki.jp/sonicracingcw/pages/82.html"
+            ]
+        },
+        "counter_snake":{
+            "title": {
+                "en": "Counter Snake",
+                "jp": "カウンタースネーク",
+                "kr": "카운터 스네이킹"
+            },
+            "description": {
+                "en": [
+                    "'Counter Snake' (CS) is a technique named by Tsukky: you use 'Counter Quick Charge' and 'Lv2 Quick Charge' to chain Lv2 Drift Boosts. (X · @Tsukky_bbbb)",
+                    "The execution is to Counter Drift right after your Lv1 charge fills, so that 'Counter Quick Charge' fills Lv2 quickly, then release the drift the moment Lv2 fills to fire a Lv2 Drift Boost. Repeating this left and right makes the machine weave in short zigzags like a snake.",
+                    "It is about as fast as chaining Lv3 Drift Boosts, or even faster. On straights you do not need big zigzags, so it is easy to hold your line and catch a 'Slipstream'.",
+                    "You fire Drift Boosts more often, so you also get more rings with 'Perfect Charge Bounty'.",
+                    "'Lv3 Quick Charge' builds up to Lv3 fastest, but the difference is small. Counter Snake needs 'Lv2 Quick Charge'.",
+                    "Tsukky's build is 'Perfect Charge Kit' + 'Counter Quick Charge', with 'Lv2 Quick Charge' in the Super Slot."
+                ],
+                "jp": [
+                    "「カウンタースネーク」(CS)は、Tsukkyさんが名付けたテクニックで、「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発する方法です。(X · @Tsukky_bbbb)",
+                    "やり方は、ドリフトでチャージ1段階目が溜まった直後に切りかえしドリフトを行い、「切りかえしクイックチャージ」で2段階目を素早く溜め、2段階目が溜まった瞬間にドリフトを離してLv2ドリフトチャージダッシュを出すというものです。これを左右交互に繰り返すと、マシンが蛇のように小さくクネクネと動きます。",
+                    "Lv3ドリフトチャージダッシュを連発するのと速度はほぼ同じか、むしろ速いです。直線では大きくクネクネする必要がないため、ラインを維持しやすく「スリップストリーム」も取りやすいです。",
+                    "ドリフトチャージダッシュを出す回数が増えるため、「ジャストチャージボーナス」でのリングの獲得も多くなります。",
+                    "Lv3まで最速で溜められるのは「サードファストチャージ」ですが、差は小さいです。カウンタースネークには「セカンドファストチャージ」が必要です。",
+                    "Tsukkyさんのビルドは「ジャストチャージキット」+「切りかえしクイックチャージ」で、スーパースロットに「セカンドファストチャージ」を装備しています。"
+                ],
+                "kr": [
+                    "「카운터 스네이킹」(Counter Snake, CS)은 Tsukky가 이름 붙인 테크닉으로, 「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 방법입니다. (X · @Tsukky_bbbb)",
+                    "방법은 드리프트로 1단계 차지가 다 찬 직후 방향 전환 드리프트를 해서 「방향 전환 퀵 차지」로 2단계를 빠르게 채우고, 2단계가 차는 순간 드리프트를 풀어 Lv2 드리프트 차지 대시를 쓰는 것입니다. 이를 좌우로 번갈아 반복하면 머신이 뱀처럼 짧게 좌우로 꿈틀거립니다.",
+                    "Lv3 드리프트 차지 대시를 연달아 쓰는 것과 속도가 거의 같거나 더 빠릅니다. 직선에서 좌우로 크게 꺾을 필요가 없어 주행 라인을 유지하기 쉽고, 「슬립스트림」도 타기 쉽습니다.",
+                    "드리프트 차지 대시를 더 자주 쓰므로 「저스트 차지 보너스」로 얻는 링도 많아집니다.",
+                    "Lv3까지 가장 빨리 모으는 것은 「서드 패스트 차지」지만 차이는 적습니다. 「카운터 스네이킹」은 「세컨드 패스트 차지」가 있어야 할 수 있습니다.",
+                    "Tsukky의 빌드는 「저스트 차지 키트」 + 「방향 전환 퀵 차지」이고, 슈퍼 슬롯에 「세컨드 패스트 차지」를 장착합니다."
+                ]
+            },
+            "tabs": [
+                {
+                    "title": {
+                        "en": "Mechanism",
+                        "jp": "原理",
+                        "kr": "원리"
+                    },
+                    "description": {
+                        "en": [
+                            "The effect of 'Counter Quick Charge' is '1 charge level + the charge that a Counter Drift takes away'. It also refills the charge you would normally lose by Counter Drifting mid-charge. (Tsukky)",
+                            "So if you Counter Drift the moment Lv1 is full and the Lv2 gauge is still at 0, you gain more than one full charge level at once.",
+                            "Counter Snake uses this to reach Lv2 right after each Counter Drift, and 'Lv2 Quick Charge' shortens the rest of the Lv2 gauge.",
+                            "'Lv3 Quick Charge' builds up to Lv3 fastest, but the difference from 'Lv2 Quick Charge' is small.",
+                            "'Lv2 Quick Charge' shortens the Lv2 gauge left after 'Counter Quick Charge', so it suits Counter Snake, which chains Lv2. In curves, driving is also smoother if you build up to the Lv2 gauge first and then trigger 'Counter Quick Charge'.",
+                            "Tsukky also picks 'Lv2 Quick Charge' because it is used often in water and airborne sections."
+                        ],
+                        "jp": [
+                            "「切りかえしクイックチャージ」の効果は「1ゲージ + 切りかえしドリフトで減るチャージの補填分」です。チャージ途中の切りかえしで本来減る分まで補填してくれます。(Tsukky)",
+                            "そのため、1ゲージ目が溜まり切って2ゲージ目が0メーターの瞬間に切りかえすと、1ゲージ以上のクイックチャージを一度に得られます。",
+                            "カウンタースネークはこれを利用して切りかえしのたびにすぐLv2へ到達し、残りの2ゲージ目は「セカンドファストチャージ」で短縮します。",
+                            "Lv3まで最速で溜められるのは「サードファストチャージ」ですが、「セカンドファストチャージ」との差は小さいです。",
+                            "「セカンドファストチャージ」は「切りかえしクイックチャージ」の後に残る2ゲージ目を短縮するため、Lv2を連発するカウンタースネークに向いています。カーブでも、2ゲージ目まで溜めてから「切りかえしクイックチャージ」を発動した方がスムーズに運転できます。",
+                            "水上・空中での使用頻度が高いことも、Tsukkyさんが「セカンドファストチャージ」を選ぶ理由です。"
+                        ],
+                        "kr": [
+                            "「방향 전환 퀵 차지」의 효과는 '차지 1단계 + 방향 전환 드리프트로 줄어드는 차지의 보충분'입니다. 차지 도중 방향 전환하면 원래 줄어드는 차지까지 채워 줍니다. (Tsukky)",
+                            "그래서 1단계가 다 차고 2단계 게이지가 0인 순간에 방향 전환하면, 한 번에 1단계보다 많은 차지를 얻을 수 있습니다.",
+                            "「카운터 스네이킹」은 이를 이용해 방향 전환할 때마다 바로 Lv2에 도달하고, 남은 2단계 게이지는 「세컨드 패스트 차지」로 줄입니다.",
+                            "Lv3까지 가장 빨리 모으는 것은 「서드 패스트 차지」지만, 「세컨드 패스트 차지」와의 차이는 적습니다.",
+                            "「세컨드 패스트 차지」는 「방향 전환 퀵 차지」 뒤에 남는 2단계 게이지를 줄여 주므로, Lv2를 연달아 쓰는 「카운터 스네이킹」에 맞습니다. 커브에서도 2단계 게이지까지 모은 뒤 「방향 전환 퀵 차지」를 쓰면 더 부드럽게 달릴 수 있습니다.",
+                            "수상·공중 구간에서 쓸 일이 많다는 점도 Tsukky가 「세컨드 패스트 차지」를 고르는 이유입니다."
+                        ]
+                    }
+                }
+            ],
+            "twitter": [
+                "https://x.com/Tsukky_bbbb/status/2137264834496651361"
+            ],
+            "line_images": {
+                "5": "counter_snake_plate.png"
+            },
+            "x_embed": [
+                "https://x.com/Tsukky_bbbb/status/2137264834496651361",
+                "https://x.com/Tsukky_bbbb/status/2137265039019319614",
+                "https://x.com/Tsukky_bbbb/status/2137264923143270655",
+                "https://x.com/Tsukky_bbbb/status/2137264991615250598"
             ]
         },
         "race_strategy":{

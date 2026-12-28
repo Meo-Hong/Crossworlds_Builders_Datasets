@@ -149,6 +149,11 @@
         "jp": "操作ガイド",
         "kr": "조작법 가이드"
       },
+      "xEmbedTitle": {
+        "en": "Posts on X",
+        "jp": "Xのポスト",
+        "kr": "X 게시물"
+      },
       "descriptionTab": {
         "en": "Description",
         "jp": "説明",
