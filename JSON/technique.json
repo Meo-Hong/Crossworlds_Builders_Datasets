@@ -65,9 +65,11 @@
                 "en": [
                     "When you drift, you start charging. Filling the charge gauge and releasing the drift key activates the 'Drift Boost'.",
                     "The deeper you steer into the drift, the faster the charge builds. Steering the other way (counter-steer) slows it down. (atwiki · Fandom)",
+                    "Stick direction also changes the charge time. With straight inward as 1x, neutral takes about 1.3x and straight outward 3.3x. Diagonally inward is about 1.1x with almost no loss, so keep the stick between neutral and inward on gentle corners. (theta kappa on YouTube)",
                     "There are a total of 4 levels of Drift Boost: Lv1, Lv2, Lv3, and Lv4. The length and speed of the Drift Boost vary slightly depending on the level.",
                     "Lv1 'Drift Boost' adds +20km/h, Lv2~Lv4 'Drift Boost' adds +25km/h speed increase effect.",
-                    "The top speed is held for 0.12 seconds at Lv1, 1.75 seconds at Lv2, 3.5 seconds at Lv3, and 4 seconds at Lv4. (Based on the Speed Document by Yoshister)",
+                    "It lasts 0.6 seconds at Lv1, 1.8 seconds at Lv2, 3.6 seconds at Lv3, and 4.2 seconds at Lv4. (theta kappa on YouTube) The Speed Document counts only the time spent at top speed: 0.12, 1.75, 3.5, and 4 seconds. (Speed Document by Yoshister)",
+                    "At 88 Boost, Lv3 takes at least 2.7 seconds, and charge gadgets make it even faster. See 'Drift Charge Time' in the 'Speed' tab for details. (theta kappa on YouTube)",
                     "Lv4 Drift Boost can be used by equipping the 'Ultimate Charge', 'Boundless Charge' or 'Lv4 Quick Charge' gadget or during Crossworlds Frenzy Time (Drift Charge Frenzy Time).",
                     "The boost colors are distinguished as orange for Lv1, purple for Lv2, blue for Lv3, and rainbow for Lv4.",
                     "In Flight Form, a Drift Charge Boost triggers a 'Ring Cyclone' (a roll) that draws in nearby rings. (Official manual)",
@@ -76,9 +78,11 @@
                 "jp": [
                     "ドリフトを行うと「チャージ」を開始します。チャージゲージを溜めてドリフトキーを離すと、「ドリフトチャージダッシュ」が発動します。",
                     "ドリフト方向へ深く曲げるほどチャージが早く溜まり、逆に曲げる（カウンターステア）と遅くなります。(atwiki · Fandom)",
+                    "スティックの向きで溜め時間も変わります。内側真横を1倍とすると、ニュートラルは約1.3倍、外側真横は3.3倍です。内側斜めは約1.1倍でほぼロスがないため、緩いコーナーではニュートラル〜内側を保つのがおすすめです。(YouTube · theta kappa)",
                     "ドリフトチャージダッシュのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、ドリフトチャージダッシュの長さと速度がわずかに変化します。",
                     "Lv1のドリフトチャージダッシュは+20km/h、Lv2～Lv4のドリフトチャージダッシュは+25km/hの速度増加効果があります。",
-                    "最高速度はLv1で0.12秒、Lv2で1.75秒、Lv3で3.5秒、Lv4で4秒間維持されます。（Speed Document by Yoshister 基準）",
+                    "持続時間はLv1で0.6秒、Lv2で1.8秒、Lv3で3.6秒、Lv4で4.2秒です。(YouTube · theta kappa) Speed Documentでは、最高速度を維持する時間を基準に0.12秒、1.75秒、3.5秒、4秒としています。(Speed Document by Yoshister)",
+                    "ダッシュ88ならLv3まで最短2.7秒で、チャージ短縮ガジェットを装備するとさらに早くなります。詳細は「速度」タブの「ドリフトチャージ時間」をご参照ください。(YouTube · theta kappa)",
                     "Lv4のドリフトチャージダッシュは、ガジェット「アルティメットチャージ」・「サイクロンチャージダッシュ」・「フォースファストチャージ」を装備するか、クロスワールドフィーバータイム（ドリフトチャージフィーバータイム）中に使用可能です。",
                     "ブーストの色は、Lv1がオレンジ色、Lv2が紫色、Lv3が青色、Lv4が虹色に区別されます。",
                     "飛行フォームでドリフトチャージダッシュを行うと「リングサイクロン」（回転）が発生し、周囲のリングを引き寄せます。（公式マニュアル）",
@@ -87,9 +91,11 @@
                 "kr": [
                     "드리프트를 하면 「차지」가 시작됩니다. 차지 게이지를 채운 뒤 드리프트 키를 떼면 「드리프트 차지 대시」가 발동합니다.",
                     "드리프트 방향으로 깊게 꺾을수록 차지가 빨리 쌓이고, 반대로 꺾으면(카운터 스티어) 느려집니다. (atwiki · Fandom)",
+                    "스틱 방향에 따라 차지 시간도 달라집니다. 안쪽(바로 옆)을 1배로 보면 중립은 약 1.3배, 바깥쪽은 3.3배 걸립니다. 안쪽 대각선은 약 1.1배로 손해가 거의 없으니, 완만한 코너에서는 중립~안쪽을 유지하는 것이 좋습니다. (YouTube · theta kappa)",
                     "드리프트 차지 대시의 레벨은 총 4가지(Lv1, Lv2, Lv3, Lv4)가 있습니다. 레벨에 따라 드리프트 차지 대시의 길이와 속도가 조금씩 달라집니다.",
                     "Lv1 드리프트 차지 대시는 +20km/h, Lv2~Lv4 드리프트 차지 대시는 +25km/h 속도 증가 효과가 있습니다.",
-                    "최고 속도는 Lv1은 0.12초, Lv2는 1.75초, Lv3는 3.5초, Lv4는 4초 동안 유지됩니다. (스피드 문서 · Speed Document by Yoshister 기준)",
+                    "지속 시간은 Lv1 0.6초, Lv2 1.8초, Lv3 3.6초, Lv4 4.2초입니다. (YouTube · theta kappa) 스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 0.12초, 1.75초, 3.5초, 4초로 봅니다. (Speed Document by Yoshister)",
+                    "대시 88 기준으로 Lv3까지 최단 2.7초가 걸리며, 차지 단축 가젯을 장착하면 더 빨라집니다. 자세한 내용은 「속도」 탭의 「드리프트 차지 시간」을 참고하면 됩니다. (YouTube · theta kappa)",
                     "Lv4 드리프트 차지 대시는 가젯 「얼티밋 차지」·「사이클론 차지 대시」·「포스 패스트 차지」를 장착하거나, 「크로스월드 피버 타임」(드리프트 차지 피버 타임)에서 사용할 수 있습니다.",
                     "Lv1은 주황색, Lv2는 자주색, Lv3는 파란색, Lv4는 무지개색으로 부스트의 색상이 구분됩니다.",
                     "비행 모드에서 드리프트 차지 대시를 하면 「링 사이클론」(회전)이 발생해 주변의 링을 끌어당깁니다. (공식 매뉴얼)",
@@ -115,6 +121,7 @@
                 }
             },
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://w.atwiki.jp/sonicracingcw/pages/35.html",
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
             ]
@@ -132,8 +139,8 @@
                     "The input buffer is long, so inputting several times right after a jump makes the machine spin several times automatically. Left and right tricks also shift you slightly sideways. (atwiki)",
                     "There are a total of 4 levels of Air Trick Boost: Lv1, Lv2, Lv3, and Lv4. The speed and duration of the Air Trick Boost vary slightly depending on the level. Lv4 requires an additional gadget to activate.",
                     "The Lv1 Air Trick Boost provides a +20km/h speed increase effect, while Lv2 to Lv4 Air Trick Boosts provide a +25km/h speed increase effect.",
-                    "The top speed of the Air Trick Boost is held for 0.12 seconds at Lv1, 0.5 seconds at Lv2, 2 seconds at Lv3, and 4 seconds at Lv4. (Based on the Speed Document by Yoshister)",
-                    "It only goes up to a maximum of Lv4, and performing more Air Tricks beyond that will not increase the boost duration.",
+                    "The Air Trick Boost lasts 0.6 seconds at Lv1, 1.4 seconds at Lv2, 2.4 seconds at Lv3, and 4.4 seconds at Lv4. (theta kappa on YouTube) The Speed Document counts only the time spent at top speed: 0.12, 0.5, 2, and 4 seconds. (Speed Document by Yoshister)",
+                    "The level does not go up past 3 tricks, but each extra Air Trick makes the Lv3 boost last 0.1 seconds longer, up to 4.2 seconds. (theta kappa on YouTube)",
                     "Equipping 'Ultimate Air Trick' replaces Lv3 Air Tricks with Lv4 Air Tricks. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing.",
                     "You cannot trick during Flight Form, but you can when passing through a Transform Gate, within a short window. (atwiki · Fandom)"
                 ],
@@ -143,8 +150,8 @@
                     "先行入力の猶予が長いため、ジャンプ直後に続けて入力しておけば自動で複数回回転します。左右のトリックはわずかに左右へ移動もします。(atwiki)",
                     "エアトリックブーストのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、エアトリックブーストの速度と持続時間がわずかに変化します。Lv4は追加のガジェットが必要です。",
                     "Lv1のエアトリックブーストは+20km/h、Lv2～Lv4のエアトリックブーストは+25km/hの速度増加効果があります。",
-                    "エアトリックブーストの最高速度は、Lv1で0.12秒、Lv2で0.5秒、Lv3で2秒、Lv4で4秒間維持されます。（Speed Document by Yoshister 基準）",
-                    "最大Lv4までしか上がらず、それ以上エアトリックを行ってもブーストの持続時間は増加しません。",
+                    "エアトリックブーストの持続時間は、Lv1で0.6秒、Lv2で1.4秒、Lv3で2.4秒、Lv4で4.4秒です。(YouTube · theta kappa) Speed Documentでは、最高速度を維持する時間を基準に0.12秒、0.5秒、2秒、4秒としています。(Speed Document by Yoshister)",
+                    "3回を超えてもレベルは上がりませんが、1回増えるごとにLv3ブーストの持続時間が0.1秒ずつ伸び、最大4.2秒になります。(YouTube · theta kappa)",
                     "「アルティメットエアトリック」を装着すると、Lv3エアトリックがLv4エアトリックに置き換わります。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。",
                     "飛行フォーム中は使えませんが、変形ゲートを通過する時は短いタイミング内で行えます。(atwiki · Fandom)"
                 ],
@@ -154,8 +161,8 @@
                     "선입력 유예가 길어서 점프 직후 연달아 입력해 두면 자동으로 여러 번 돕니다. 좌우 트릭은 좌우로 살짝 이동도 합니다. (atwiki)",
                     "에어 트릭 부스트의 레벨은 총 4가지(Lv1, Lv2, Lv3, Lv4)가 있습니다. 레벨에 따라 속도와 지속 시간이 조금씩 달라지며, Lv4는 추가 가젯을 장착해야 발동할 수 있습니다.",
                     "Lv1 에어 트릭 부스트는 +20km/h, Lv2~Lv4 에어 트릭 부스트는 +25km/h 속도 증가 효과가 있습니다.",
-                    "에어 트릭 부스트의 최고 속도는 Lv1은 0.12초, Lv2는 0.5초, Lv3는 2초, Lv4는 4초 동안 유지됩니다. (스피드 문서 · Speed Document by Yoshister 기준)",
-                    "최대 Lv4까지만 올라가며, 그 이상 에어 트릭을 해도 부스트 지속 시간은 늘어나지 않습니다.",
+                    "에어 트릭 부스트의 지속 시간은 Lv1 0.6초, Lv2 1.4초, Lv3 2.4초, Lv4 4.4초입니다. (YouTube · theta kappa) 스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 0.12초, 0.5초, 2초, 4초로 봅니다. (Speed Document by Yoshister)",
+                    "3회를 넘겨도 레벨은 더 오르지 않지만, 1회 늘 때마다 Lv3 부스트의 지속 시간이 0.1초씩 늘어나 최대 4.2초가 됩니다. (YouTube · theta kappa)",
                     "「얼티밋 에어 트릭」을 장착하면 Lv3 에어 트릭이 Lv4 에어 트릭으로 대체됩니다. 3번 이상 에어 트릭에 성공하면 2초 동안 무적 상태가 되며, 착지 시 Lv4 에어 트릭 부스트가 발동합니다.",
                     "비행 모드 중에는 쓸 수 없지만, 변신 게이트를 지날 때는 짧은 타이밍 안에 할 수 있습니다. (atwiki · Fandom)"
                 ]
@@ -175,6 +182,7 @@
                 }
             },
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://w.atwiki.jp/sonicracingcw/pages/35.html",
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
             ]
@@ -253,6 +261,7 @@
                     "In the game, following behind a machine gives you an 'Extra Speed +20km/h' effect.",
                     "If you hit the machine ahead with an attack, you lose its slipstream too. The machine ahead is what gives you +20km/h, so staying on its tail is often better than attacking it. (オーステン on note)",
                     "This can stack with the extra speed from collecting rings and the acceleration from ring-collection dashes, but there is a cap. For more details, please refer to 'Additional Speed Increase' and 'Type Speed Cap' in the 'Speed' tab.",
+                    "At 100 Speed, 100 Rings and a slipstream give 220km/h, leaving only 4km/h to the normal speed cap (224km/h). During a boost the cap rises to 254km/h, so about +35km/h of boost fits on top. (theta kappa on YouTube)",
                     "Equipping the 'Slipstream Bounty' gadget allows you to continuously gain 1 ring every 0.6 seconds while in a slipstream state. (Every 0.5 seconds in the Super Slot; changed from 0.5 to 0.6 seconds in v2.0.0)",
                     "'Extended Slipstream' is a gadget that 'extends the horizontal width of the slipstream activation range by 100%.' Please note that it does not 'extend the longitudinal distance (vertical length) by 100%.'",
                     "Since this is the most basic technique for overtaking opponents throughout the race, it is essential to master it."
@@ -264,6 +273,7 @@
                     "ゲーム内では、マシンの後ろを走ると「追加速度+20km/h」の効果を得られます。",
                     "前のマシンに攻撃を当てると、そのスリップストリームも失います。前のマシンは自分の速度を+20km/hしてくれる存在なので、攻撃するより後ろにつく方が有利なことが多いです。(note · オーステン)",
                     "リング獲得時の追加速度や、リングゲットダッシュによる加速と重複可能ですが、上限が存在します。詳細は「速度」タブの「追加速度上昇の表」および「タイプ別追加速度上限」をご参照ください。",
+                    "スピード100なら、リング100枚とスリップストリームで220km/hになり、通常の速度上限（224km/h）まで残り4km/hです。ブースト中は上限が254km/hに上がり、ブーストを約+35km/h重ねられます。(YouTube · theta kappa)",
                     "ガジェット「スリップストリームボーナス」を装備すると、スリップストリーム状態で0.6秒ごとにリングを1個ずつ継続的に獲得できるようになります。（スーパースロットでは0.5秒ごと、v2.0.0で0.5秒 → 0.6秒）",
                     "「ロングスリップストリーム」は、「スリップストリームの発動横幅（横方向の範囲）を100%延長」するガジェットです。「縦方向（距離）の範囲が100%延長されるわけではない」ので、この点にご注意ください。",
                     "レース全般にわたって相手を追い抜くための最も基本的なテクニックであるため、必ず知っておくべきです。"
@@ -275,6 +285,7 @@
                     "게임 내에서는 머신 뒤를 따라가면 '추가 속도 +20km/h'의 효과를 얻습니다.",
                     "앞 머신을 공격해 맞히면 그 슬립스트림도 같이 잃습니다. 앞 머신은 내 속도를 +20km/h 올려 주는 존재라서, 공격보다 따라붙는 편이 유리할 때가 많습니다. (note · オーステン)",
                     "링 획득 시 추가 속도, 링 획득 대시로 얻는 가속과 중첩할 수 있지만 상한이 있습니다. 자세한 내용은 「속도」 탭의 「추가 속도 증가 표」와 「타입별 추가 속도 상한」을 참고하면 됩니다.",
+                    "스피드 100이면 링 100개와 슬립스트림으로 220km/h가 되어, 평소 속도 상한(224km/h)까지 4km/h만 남습니다. 부스트 중에는 상한이 254km/h로 올라 부스트를 약 +35km/h 더 겹칠 수 있습니다. (YouTube · theta kappa)",
                     "「슬립스트림 보너스」를 장착하면 슬립스트림 상태에서 0.6초마다 링을 1개씩 지속적으로 획득할 수 있습니다. (슈퍼 슬롯은 0.5초마다, v2.0.0에서 0.5초 → 0.6초)",
                     "「롱 슬립스트림」은 '슬립스트림 발동 너비(가로 범위)를 100% 연장'하는 가젯입니다. '수직 방향(거리) 범위 100% 연장'이 아니므로 주의해야 합니다.",
                     "레이스 전반에서 상대를 추월하는 데 가장 기초적인 테크닉이므로 꼭 익혀 두어야 합니다.",
@@ -288,6 +299,7 @@
                 "extended_slipstream_farther.mp4"
             ],
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://note.com/austen_knight/n/n778211cb4b49"
             ]
         },
@@ -420,8 +432,9 @@
                 "en": [
                     "'Counter Drift' is a technique where you release the drift key mid-drift, immediately steer in the opposite direction, and start drifting again.",
                     "By utilizing this, you can drift on straight courses and easily activate a Drift Charge Boost.",
-                    "If you activate 'Counter Drift' in charging, it will consume a certain amount of your charge gauge before drifting again. Therefore, you can minimize this gauge consumption by fully completing one charge stage before activating the technique. (No charge is consumed at the max level. · Fandom)",
-                    "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 fills one charge level when you counter drift during a drift (only once).",
+                    "A 'Counter Drift' while charging costs about half of the current level's gauge. It never drops you to a lower level, so countering the moment a level is full loses nothing. (theta kappa on YouTube) No charge is consumed at the max level. (Fandom)",
+                    "Countering at about 90% of the gauge counts as a full level and moves you to the next one. See 'Charge Round-Up' in the Advanced tab. (theta kappa on YouTube)",
+                    "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 does not reduce the loss, but your first Counter Drift fills a little over one charge level (only once). (theta kappa on YouTube)",
                     "Using 「Counter Quick Charge」 with 「Lv2 Quick Charge」 to chain Lv2 Drift Boosts is called 'Counter Snake'. See the Advanced tab for details. (X · @Tsukky_bbbb)",
                     "Repeating Counter Drifts on a straight to build charge is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
                     "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management."
@@ -429,8 +442,9 @@
                 "jp": [
                     "「切りかえしドリフト」は、ドリフト中にドリフトキーを離して解除した直後、反対方向にハンドルを切ってすぐに再びドリフトを行うテクニックです。",
                     "これを活用することで、直線コースでもドリフトを行い、ドリフトチャージダッシュを簡単に発動することができます。",
-                    "「切りかえしドリフト」をチャージ途中で発動すると、一定量のチャージゲージを消費して再びドリフトを行います。したがって、可能な限りチャージを1段階完全に溜めきった後に発動することで、チャージの消費を最小限に抑えることができます。（最大段階では消費されません。· Fandom）",
-                    "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」はドリフト中に切りかえすとチャージを1段階溜めます。（1回のみ発動）",
+                    "チャージ途中で切りかえすと、今の段階のチャージゲージを約半分失います。下のレベルに落ちることはないため、1段階が溜まりきった瞬間に切りかえせばロスはありません。(YouTube · theta kappa) 最大段階では消費されません。(Fandom)",
+                    "ゲージ約90%で切りかえすと、切り上げ補正で溜まりきった扱いになり、次の段階に進みます。詳しくは応用タブの「チャージ切り上げ」をご参照ください。(YouTube · theta kappa)",
+                    "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」は消費を減らさない代わりに、最初の切りかえしで約1段階強を溜めます。（1回のみ発動）(YouTube · theta kappa)",
                     "「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発するテクニックを「カウンタースネーク」と呼びます。詳しくは応用タブを参照してください。（X · @Tsukky_bbbb）",
                     "直線で切りかえしドリフトを繰り返してチャージを溜めることを、公式では「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
                     "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。"
@@ -438,8 +452,9 @@
                 "kr": [
                     "「방향 전환 드리프트」는 드리프트 중에 드리프트 키를 떼서 해제하자마자 반대 방향으로 핸들을 틀고 바로 다시 드리프트하는 테크닉입니다.",
                     "이를 활용하면 직선 코스에서 드리프트를 하여 드리프트 차지 대시를 쉽게 발동할 수 있습니다.",
-                    "방향 전환 드리프트를 차지 도중에 발동하면 일정량의 차지 게이지를 소모하고 다시 드리프트합니다. 따라서 최대한 차지를 한 단계 완전히 채운 뒤에 발동하면 차지 소모를 최소화할 수 있습니다. (최대 단계에서는 소모되지 않습니다. · Fandom)",
-                    "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 드리프트 중 방향 전환 시 차지를 1단계 채워 줍니다. (1회만 발동)",
+                    "차지 도중에 방향 전환 드리프트를 하면 현재 단계의 차지 게이지를 약 절반 잃습니다. 아래 단계로 떨어지지는 않으므로, 한 단계가 완전히 차는 순간에 전환하면 손실이 없습니다. (YouTube · theta kappa) 최대 단계에서는 소모되지 않습니다. (Fandom)",
+                    "게이지가 약 90%일 때 전환하면 다 모은 것으로 인정되어 다음 단계로 넘어갑니다. 자세한 내용은 심화 탭의 「빨리 모으기」를 참고하면 됩니다. (YouTube · theta kappa)",
+                    "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 소모를 줄이지 않는 대신, 첫 방향 전환에서 차지를 1단계보다 조금 더 채워 줍니다. (1회만 발동) (YouTube · theta kappa)",
                     "「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 테크닉을 「카운터 스네이킹」이라고 부릅니다. 자세한 내용은 심화 탭을 참고하면 됩니다. (X · @Tsukky_bbbb)",
                     "직선에서 방향 전환 드리프트를 반복해 차지를 모으는 것을 공식에서는 「직선 드리프트」라고 부릅니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
                     "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다."
@@ -449,6 +464,7 @@
                 "counter_drift.mp4"
             ],
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
             ]
         },
@@ -608,6 +624,7 @@
                     "Separately from the Ring Gain Boost, picking up a ring briefly lets you ignore runoff (dirt) slowdown. This is why 'Omochao' rings let you cross runoff areas without slowing down. (Official manual · Matt Beach)",
                     "By applying the 'momentary acceleration upon collecting a ring' effect, it is also suggested to 'collect rings to quickly recover top speed when slowed down by an item hit'. You can utilize 'Omochao' for this purpose as well.",
                     "The 'Ring Gain Boost' can be stacked with slipstreams and the extra speed from rings, but there is an 'Additional Speed Cap' associated with this. For more details, please refer to 'Additional Speed Increase' in the 'Speed' tab.",
+                    "During a boost the total speed cap rises from 224km/h to 254km/h, so the Ring Gain Boost has more room to work. (theta kappa on YouTube)",
                     "For the reasons mentioned above, it can be utilized in a wide variety of situations.",
                     "The video below shows an example of the speed increase from a 'Ring Gain Boost'."
                 ],
@@ -621,6 +638,7 @@
                     "リングゲットダッシュとは別に、リングを取ると一瞬ランオフ（ダート）の減速を無視できます。「オモチャオ」のリングでランオフを減速せずに通れるのもこのためです。(公式マニュアル · Matt Beach)",
                     "「リングを獲得すると瞬間的に加速する」効果を応用し、「アイテムに当たって減速した状況でリングを獲得し、最高速度へ素早く復帰する」という使い方も提案されています。「オモチャオ」をこの用途に活用することも可能です。",
                     "「リングゲットダッシュ」は、スリップストリームやリングによる追加速度と重複可能ですが、それに伴う「追加速度の上限」が存在します。詳細は「速度」タブの「追加速度上昇の表」をご参照ください。",
+                    "ブースト中は全体の速度上限が224km/hから254km/hに上がるため、リングゲットダッシュの効果も出やすくなります。(YouTube · theta kappa)",
                     "上記の理由から、非常に多岐にわたる場面で利用が可能です。",
                     "以下の動画は「リングゲットダッシュ」による速度増加の例を示しています。"
                 ],
@@ -634,6 +652,7 @@
                     "링 획득 대시와 별개로, 링을 먹으면 잠깐 런 오프(더트) 감속을 무시합니다. 「오모챠오」 링으로 런 오프를 감속 없이 지나갈 수 있는 것도 이 때문입니다. (공식 매뉴얼 · Matt Beach)",
                     "'링을 얻으면 순간적으로 가속'하는 효과를 응용해, 아이템에 맞아 감속된 상황에서 링을 얻어 최고 속도로 빠르게 복구하는 데 쓰기도 합니다. 「오모챠오」를 여기에 활용할 수도 있습니다.",
                     "「링 대시」는 슬립스트림·링으로 얻는 추가 속도와 중첩할 수 있으며, 이에 따른 「추가 속도 상한」이 있습니다. 자세한 내용은 「속도」 탭의 「추가 속도 증가 표」를 참고하면 됩니다.",
+                    "부스트 중에는 전체 속도 상한이 224km/h에서 254km/h로 오르므로, 링 획득 대시의 효과도 더 잘 나타납니다. (YouTube · theta kappa)",
                     "이처럼 다양한 상황에서 폭넓게 활용할 수 있습니다.",
                     "아래 영상은 「링 획득 대시」의 속도 증가 예시를 보여 줍니다."
                 ]
@@ -645,6 +664,7 @@
                 "https://youtu.be/1c5qaYvknC4?t=126"
             ],
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://manual.sega.jp/sonicracingcrossworlds/en/?pid=5",
                 "https://w.atwiki.jp/sonicracingcw/pages/42.html"
             ]
@@ -658,22 +678,25 @@
             "description": {
                 "en": [
                     "'Collision Boost' is a technique where you gain a momentary acceleration by colliding with another machine when equipping the exclusive gadgets 'Collision Boost' and 'Collision Mini Boost' or in special modes like 'Group Match'.",
-                    "When Collision Boost is activated, you gain an acceleration of Extra Speed +25km/h. It lasts 1.7 seconds with 'Collision Boost' (0.25 → 0.5 seconds in v1.3.1, 0.5 → 1.7 seconds in v2.0.0) and 0.5 seconds with 'Collision Mini Boost' (1 second in the Super Slot). Equipping both adds their durations together. This acceleration is applied independently from the values in the 'Extra Speed Table'.",
+                    "When Collision Boost is activated, you gain a Boost (Active) of +25km/h. It lasts 1.7 seconds with 'Collision Boost' (0.25 → 0.5 seconds in v1.3.1, 0.5 → 1.7 seconds in v2.0.0) and 0.5 seconds with 'Collision Mini Boost' (1 second in the Super Slot). Equipping both adds their durations together. It is not Additional Speed, so it does not count toward the Additional Speed cap and instead adds to other boosts through 'Boost Stacking'. (theta kappa on YouTube)",
                     "When you get hit in 1st place, you are likely to bump into the machines behind you, so it also helps you get your speed back right away. (@Kafonn_ on X)",
+                    "It gives steady boosts without drifting. It is recommended for Acceleration machines, which recover quickly from hits, and Power machines, which have a large body. It also works well with 'Collision Evolution', 'Slipstream Bounty', and 'Ring Gain Boost'. (theta kappa on YouTube)",
                     "This is an adapted version of the 'Skimboost' system from the previous game, 'Team Sonic Racing'. (In 'Team Sonic Racing', it is a technique where skimming past a teammate who was slowed down by an item grants them a boost to recover their top speed.)",
                     "In Group Match, rule that called 'Tap Dash' is exists (Official Name: Tap Your Allies!), and when this is active, touching a teammate will activate a 'Collision Boost' for both of you, just like in 'Team Sonic Racing'."
                 ],
                 "jp": [
                     "「ぶつかりダッシュ」は、専用ガジェット「ぶつかりダッシュ」、「ぶつかりダッシュミニ」などを装備するか、「グループ戦」などの特殊なモードで他のマシンと衝突して瞬間的な加速を得るテクニックです。",
-                    "「ぶつかりダッシュ」発動時、「追加速度 +25km/h」の加速を得ます。持続時間は「ぶつかりダッシュ」が1.7秒（v1.3.1で0.25秒 → 0.5秒、v2.0.0で0.5秒 → 1.7秒）、「ぶつかりダッシュミニ」が0.5秒（スーパースロットでは1秒）です。両方を装備すると持続時間が合算されます。これは「追加速度表」の数値とは別枠で加速がかかります。",
+                    "「ぶつかりダッシュ」発動時、ブースト（アクティブ）+25km/hの加速を得ます。持続時間は「ぶつかりダッシュ」が1.7秒（v1.3.1で0.25秒 → 0.5秒、v2.0.0で0.5秒 → 1.7秒）、「ぶつかりダッシュミニ」が0.5秒（スーパースロットでは1秒）です。両方を装備すると持続時間が合算されます。追加速度ではないため「追加速度上限」には含まれず、他のブーストとは「ブーストの重複」で加算されます。(YouTube · theta kappa)",
                     "1位で攻撃を受けると後ろのマシンにぶつかりやすいため、すぐに速度を取り戻すのにも使えます。(X @Kafonn_)",
+                    "ドリフトに依存せず、ブーストを安定して出せます。被弾ロスが短いアクセルタイプと、車体が大きいパワータイプのマシンにおすすめです。「ぶつかり進化」「スリップストリームボーナス」「リングゲットダッシュ」とも相性が良いです。(YouTube · theta kappa)",
                     "前作『チームソニックレーシング』の「タッチダッシュ」システムを改良したものです。（『チームソニックレーシング』において、アイテムに当たって減速したチームメイトをかすめると、そのチームメイトが最高速度に復帰できるようブースト状態で加速させるテクニックです。）",
                     "グループ戦にはルール「タッチダッシュ」が存在し（正式名称：とにかく味方にタッチせよ！）、この時は『チームソニックレーシング』と同様に同じチームメイトにタッチすると、両者に「ぶつかりダッシュ」が発動します。"
                 ],
                 "kr": [
                     "「범프 대시」는 전용 가젯 「범프 대시」, 「범프 대시 미니」 등을 장착하거나 「그룹전」 등 특수한 모드에서 다른 머신과 충돌하여 순간적인 가속을 얻는 테크닉입니다.",
-                    "범프 대시 발동 시, 추가 속도 +25km/h의 가속을 얻습니다. 지속 시간은 「범프 대시」가 1.7초(v1.3.1에서 0.25초 → 0.5초, v2.0.0에서 0.5초 → 1.7초), 「범프 대시 미니」가 0.5초(슈퍼 슬롯 1초)입니다. 둘 다 장착하면 지속 시간이 합산됩니다. 이는 「추가 속도 표」의 값들과는 별개로 가속을 받습니다.",
+                    "범프 대시 발동 시, 부스트(액티브) +25km/h의 가속을 얻습니다. 지속 시간은 「범프 대시」가 1.7초(v1.3.1에서 0.25초 → 0.5초, v2.0.0에서 0.5초 → 1.7초), 「범프 대시 미니」가 0.5초(슈퍼 슬롯 1초)입니다. 둘 다 장착하면 지속 시간이 합산됩니다. 추가 속도가 아니므로 「추가 속도 상한」에는 포함되지 않고, 다른 부스트와 「부스트 중첩」으로 더해집니다. (YouTube · theta kappa)",
                     "1위에서 공격을 맞으면 뒤따르던 머신과 부딪히기 쉬워서, 바로 속도를 되찾는 데도 쓸 수 있습니다. (X · @Kafonn_)",
+                    "드리프트에 의존하지 않고 부스트를 안정적으로 낼 수 있습니다. 피격 손실이 짧은 액셀 타입과 차체가 큰 파워 타입 머신에 추천됩니다. 「범프 진화」, 「슬립스트림 보너스」, 「링 획득 대시」와도 잘 맞습니다. (YouTube · theta kappa)",
                     "전작 「팀 소닉 레이싱」에서의 「터치 대시」 시스템을 개량한 시스템입니다. (「팀 소닉 레이싱」에서 아이템에 맞아 감속된 팀원을 스치면 그 팀원이 최고 속도를 복구할 수 있도록 부스트 상태로 가속시키는 테크닉입니다.)",
                     "그룹전 룰 「터치 대시」(정식 명칭: 어떻게든 같은 팀에게 터치하라!)가 있으며, 이때는 『팀 소닉 레이싱』처럼 같은 팀원을 터치하면 둘 모두에게 「범프 대시」가 발동합니다."
                 ]
@@ -683,6 +706,9 @@
             ],
             "twitter": [
                 "https://x.com/Kafonn_/status/1961872093798187229"
+            ],
+            "note_links": [
+                "https://youtu.be/pXVsFcYPAws"
             ]
         },
         "perfect_boost":{
@@ -695,7 +721,8 @@
                 "en": [
                     "This is an acceleration effect that triggers when equipping specific gadgets (such as 'Perfect Charge Boost' or 'Perfect Landing') and successfully performing certain actions on the exact frame.",
                     "The common effect is a momentary '+40km/h multiplier acceleration (boost)' together with '+10km/h (Additional Speed)'. The multiplier lasts only 0.05 seconds for 'Perfect Landing', and its duration is inconsistent for 'Perfect Charge Boost'. (Based on the Speed Document by Yoshister)",
-                    "The duration of the Additional Speed was extended in v2.0.0: 0.5 → 1.0 seconds for 'Perfect Charge Boost', and 0.5/0.75/1 seconds for 'Perfect Landing' depending on the number of Air Tricks (1/2/3+), or 1.5/1.75/2 seconds in the Super Slot.",
+                    "The duration of the Additional Speed was extended in v2.0.0: 0.5 → 1.0 seconds for 'Perfect Charge Boost', and 0.5/0.75/1 seconds for 'Perfect Landing' depending on the number of Air Tricks (1/2/3+), or 1/1.5/2 seconds in the Super Slot. (theta kappa on YouTube) The Speed Document lists 1.5/1.75/2 seconds for the Super Slot.",
+                    "While a Charge Boost is active, you also accelerate much faster. (theta kappa on YouTube)",
                     "'Perfect Charge Boost' is a method of gaining additional acceleration by releasing the charge at the exact timing the drift charge increases by one level.",
                     "While the 'Perfect Charge Boost' effect is active, your speed in runoff areas rises from about 125~127km/h to 132~136km/h, and up to the 180km/h range regardless of machine type when the Acceleration stat is at its maximum (100). However, if you decelerate in a runoff area, it only rises up to 140km/h. (Based on @Src_Higurin on X)",
                     "When combined with the 'Spin Dash Kit', the effect lasts for the extended Charge Boost duration, allowing you to keep this runoff speed for longer.",
@@ -707,7 +734,8 @@
                 "jp": [
                     "特定のガジェット（「ジャストチャージダッシュ」、「ジャスト着地」など）を装着後、特定の動作を正確なフレームで成功させた時に発動する加速効果です。",
                     "共通効果として、瞬間的な「倍率加速 +40km/h（ブースト）」と「+10km/h（追加速度）」が同時に発動します。倍率加速は「ジャスト着地」では0.05秒と非常に短く、「ジャストチャージダッシュ」では持続時間が一定ではありません。（Speed Document by Yoshister 基準）",
-                    "追加速度の持続時間はv2.0.0で延長されました。「ジャストチャージダッシュ」は0.5秒 → 1.0秒、「ジャスト着地」はエアトリックの回数（1/2/3回以上）に応じて0.5/0.75/1秒で、スーパースロットに装備すると1.5/1.75/2秒になります。",
+                    "追加速度の持続時間はv2.0.0で延長されました。「ジャストチャージダッシュ」は0.5秒 → 1.0秒、「ジャスト着地」はエアトリックの回数（1/2/3回以上）に応じて0.5/0.75/1秒で、スーパースロットに装備すると1/1.5/2秒になります。(YouTube · theta kappa) Speed Documentでは、スーパースロットを1.5/1.75/2秒としています。",
+                    "チャージダッシュの発動中は、加速力も大きく上がります。(YouTube · theta kappa)",
                     "「ジャストチャージダッシュ」は、ドリフトチャージが1段階溜まるタイミングでチャージを終了し、追加加速を得る方式です。",
                     "「ジャストチャージダッシュ」の効果中は、ランオフエリアの速度が約125~127km/hから132~136km/hに上昇し、アクセルの数値が最大（100）の場合はマシンタイプに関係なく180km/h台まで上昇します。ただし、ランオフエリアで減速すると140km/hまでしか上昇しません。（X @Src_Higurin 基準）",
                     "「スピンダッシュキット」と組み合わせると、延長されたチャージダッシュの間この効果が持続するため、ランオフエリアでの速度をより長く維持できます。",
@@ -719,7 +747,8 @@
                 "kr": [
                     "특정 가젯 (「저스트 차지 대시」, 「저스트 착지」 등)을 착용 후, 특정 동작을 정확한 프레임에 성공했을 때 발동되는 가속 효과입니다.",
                     "공통 효과로 순간적인 '배율 가속 +40km/h(부스트)'와 '+10km/h(추가 속도)'가 함께 발동됩니다. 배율 가속은 「저스트 착지」에서는 0.05초로 아주 짧고, 「저스트 차지 대시」에서는 지속 시간이 일정하지 않습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
-                    "추가 속도의 지속 시간은 v2.0.0에서 늘어났습니다. 「저스트 차지 대시」는 0.5초 → 1.0초, 「저스트 착지」는 에어 트릭 횟수(1/2/3회 이상)에 따라 0.5/0.75/1초이며, 슈퍼 슬롯에 장착하면 1.5/1.75/2초가 됩니다.",
+                    "추가 속도의 지속 시간은 v2.0.0에서 늘어났습니다. 「저스트 차지 대시」는 0.5초 → 1.0초, 「저스트 착지」는 에어 트릭 횟수(1/2/3회 이상)에 따라 0.5/0.75/1초이며, 슈퍼 슬롯에 장착하면 1/1.5/2초가 됩니다. (YouTube · theta kappa) 스피드 문서에서는 슈퍼 슬롯을 1.5/1.75/2초로 봅니다.",
+                    "차지 대시가 발동 중일 때는 가속력도 크게 올라갑니다. (YouTube · theta kappa)",
                     "「저스트 차지 대시」는 드리프트 차지가 한 단계 채워지는 타이밍에 차지를 종료하여 추가 가속을 얻는 방식입니다.",
                     "「저스트 차지 대시」 효과 중에는 런 오프 구역의 속도가 약 125~127km/h에서 132~136km/h로 상승하며, 액셀 수치가 최대(100)일 때는 머신 타입과 무관하게 180km/h대까지 상승합니다. 단, 런 오프 구역에서 감속하면 140km/h까지만 상승합니다. (X · @Src_Higurin 기준)",
                     "「스핀 대시 키트」와 조합하면 늘어난 차지 대시 동안 이 효과가 유지되어, 런 오프 구역에서의 속도를 더 오래 유지할 수 있습니다.",
@@ -741,6 +770,9 @@
                 "https://x.com/Src_Higurin/status/2124349866604421139",
                 "https://x.com/YearsOfMidna/status/2127341438484595005",
                 "https://x.com/kib314/status/2070153608675656136"
+            ],
+            "note_links": [
+                "https://youtu.be/pXVsFcYPAws"
             ]
         },
         "spin_dash":{
@@ -756,13 +788,15 @@
                     "Charge builds each time you press the accelerate button again while holding the drift. If you don't press it again, no charge builds at all. (atwiki)",
                     "The 25km/h deceleration effect over 2.5s while drifting is an homage to the original 'Spin Dash' mechanic of 'stopping and spinning to charge'.",
                     "To offset the demerit of decelerating while drifting, a unique effect is applied making 'Grip Driving' easier during a charge boost. Therefore, it is best to navigate corners without drifting as much as possible while the charge boost is active.",
+                    "Cornering without drifting also avoids the lower speed cap while drifting. Charge time is the same for every machine type. It is recommended for Speed machines, which are fast on straights early in a race, and Boost machines, which charge faster early on. (theta kappa on YouTube)",
                     "The button-mashing method for the accelerate button is also an homage to the original mechanic of 'pressing the button multiple times to charge'.",
                     "In v2.0.0, the issue where the charge time varied depending on the timing of button presses was fixed. However, shorter intervals between presses still give less charge per press, so mashing faster does not charge you faster. Holding the button and letting go for just an instant between presses builds charge well. (atwiki · @thetakappa__ on X)",
                     "Unlike a normal drift, how far you tilt the stick does not affect the charge. (atwiki)",
                     "Getting hit cuts off the extended Charge Boost. (@thetakappa__ on X)",
                     "Combined with 'Boundless Charge', you can keep a Lv4 Charge Boost that ignores runoff for tens of seconds, which opens up bold no-item shortcuts. (atwiki)",
-                    "The duration of the 'Charge Boost' becomes 5 times longer. In other words, even a Lv1 Charge Boost lasts for 5 seconds, and a Lv3 Charge Boost lasts for a whopping 17 seconds. (Excerpt from Official X).",
-                    "The 5x duration does not apply to Boost items or Air Trick Boosts. Instead, every boost stacks on top of the extended Charge Boost through 'Boost Stacking', so stacking three Lv3 Charge Boosts lets you keep driving at the +40km/h boost cap. (Based on the Speed Document by Yoshister)",
+                    "The 'Charge Boost' lasts 5 times as long: 3 seconds at Lv1, 9 at Lv2, 18 at Lv3, and 21 at Lv4. If released on water or in the air, Lv2 shrinks to 6.5 seconds and Lv3 to 11, while Lv4 stays at 21. (theta kappa on YouTube) Official X introduced it as 5 seconds at Lv1 and 17 seconds at Lv3.",
+                    "Once it is active, the remaining time carries over when you transform, so the trick is to release Lv3 on land right before transforming. (theta kappa on YouTube)",
+                    "The 5x duration does not apply to Boost items or Air Trick Boosts. Instead, every boost stacks on top of the extended Charge Boost through 'Boost Stacking', so stacking three Lv3 Charge Boosts lets you keep driving at the +40km/h boost cap. (Based on the Speed Document by Yoshister) At 100 Speed and 100 Rings, that is 240km/h even without a slipstream. (theta kappa on YouTube)",
                     "When activated, a blue 'Sonic spinning effect' appears on the rear wheels. In the case of 'Boost Type', a blue spin effect appears on both sides of the rear parts."
                 ],
                 "jp": [
@@ -771,13 +805,15 @@
                     "ドリフト中にアクセルボタンを押し直すたびにチャージが溜まり、押し直さなければチャージは一切溜まりません。(atwiki)",
                     "ドリフト時に2.5秒かけて25km/h減速する効果は、原作の「スピンダッシュ」である「立ち止まってスピンしながらチャージする方式」をオマージュしたものです。",
                     "ドリフト時の減速というデメリットを相殺するため、「チャージダッシュ中は『グリップ走行』が容易になる」という固有効果が適用されています。したがって、チャージダッシュ発動中は可能な限りドリフトを使わずにコーナーを突破するのが最適です。",
+                    "ドリフトせずに曲がれば、ドリフト中に下がる速度上限も避けられます。溜め時間はマシンタイプに関係なく同じです。レース序盤の直進が速いスピードタイプと、序盤のチャージ時間が短いダッシュタイプのマシンにおすすめです。(YouTube · theta kappa)",
                     "アクセルボタンを連打する方式も、原作の「ボタンを何度も押してチャージする」ギミックをオマージュしたものです。",
                     "v2.0.0で、ボタンを押すタイミングによってチャージ時間が変わる問題が修正されました。ただし押す間隔が短いと1回あたりのチャージが減る補正は残っているため、速く連打しても早くは溜まりません。長押しの合間に一瞬オフを挟む操作が溜めやすいです。(atwiki · X @thetakappa__)",
                     "通常のドリフトと違い、スティックの倒し具合はチャージに影響しません。(atwiki)",
                     "被弾すると長いチャージダッシュが切れます。(X @thetakappa__)",
                     "「サイクロンチャージダッシュ」と組み合わせると、ランオフ無視効果付きのLv4チャージダッシュを数十秒維持でき、大胆なノーアイテムショートカットが可能になります。(atwiki)",
-                    "「チャージダッシュ」の持続時間が5倍長くなります。つまり、Lv1チャージダッシュだけでも5秒間持続し、Lv3チャージダッシュはなんと17秒間も持続します。（公式Xより抜粋）",
-                    "持続時間5倍の効果は、ブーストアイテムとエアトリックブーストには適用されません。代わりに、長くなったチャージダッシュ中はすべてのブーストが「ブーストの重複」で加算され、Lv3チャージダッシュを3つ重ねると、ブーストの上限である+40km/hの状態で走り続けることができます。（Speed Document by Yoshister 基準）",
+                    "「チャージダッシュ」の持続時間が5倍になり、Lv1で3秒、Lv2で9秒、Lv3で18秒、Lv4で21秒続きます。水上・空中で解放するとLv2は6.5秒、Lv3は11秒に縮み、Lv4は21秒のままです。(YouTube · theta kappa) 公式XではLv1が5秒、Lv3が17秒と紹介されています。",
+                    "発動した後は、変形しても残り時間が維持されます。そのため、変形直前に陸上でLv3を解放するのがコツです。(YouTube · theta kappa)",
+                    "持続時間5倍の効果は、ブーストアイテムとエアトリックブーストには適用されません。代わりに、長くなったチャージダッシュ中はすべてのブーストが「ブーストの重複」で加算され、Lv3チャージダッシュを3つ重ねると、ブーストの上限である+40km/hの状態で走り続けることができます。（Speed Document by Yoshister 基準）スピード100・リング100枚なら、スリップストリームなしでも240km/hです。(YouTube · theta kappa)",
                     "発動時、後輪に青い「ソニックがスピンするエフェクト」が表示されます。「ダッシュタイプ」の場合は、リアパーツの両脇に青いスピンエフェクトが表示されます。"
                 ],
                 "kr": [
@@ -786,13 +822,15 @@
                     "드리프트 중 액셀 버튼을 다시 누를 때마다 차지가 쌓이고, 다시 누르지 않으면 차지가 전혀 쌓이지 않습니다. (atwiki)",
                     "드리프트 시 2.5초에 걸쳐 25km/h 감속하는 효과는 원작의 「스핀 대시」 방식인 '멈춰서 스핀하며 차지하는 방식'을 오마주한 것입니다.",
                     "드리프트 시 감속하는 단점을 상쇄하기 위해, 차지 대시 중에는 '그립 주행'이 수월해지는 고유 효과가 적용됩니다. 따라서 차지 대시가 발동한 동안에는 최대한 드리프트를 하지 않고 코너를 돌파하는 것이 가장 좋습니다.",
+                    "드리프트 없이 코너를 돌면 드리프트 중에 낮아지는 속도 상한도 피할 수 있습니다. 차지 시간은 머신 타입과 상관없이 같습니다. 레이스 초반 직선이 빠른 스피드 타입과 초반 차지 시간이 짧은 대시 타입 머신에 추천됩니다. (YouTube · theta kappa)",
                     "액셀 버튼을 연타하는 방식 또한 원작의 '버튼을 여러 번 눌러 차지'를 오마주한 것입니다.",
                     "v2.0.0에서 버튼을 누르는 타이밍에 따라 차지 시간이 달라지던 문제가 수정되었습니다. 다만 누르는 간격이 짧으면 1회당 차지가 줄어드는 보정이 남아 있어, 빠르게 연타한다고 더 빨리 쌓이지는 않습니다. 길게 누르다가 한순간 떼었다 다시 누르는 식이 잘 쌓입니다. (atwiki · X @thetakappa__)",
                     "일반 드리프트와 달리 스틱을 얼마나 꺾는지는 차지에 영향을 주지 않습니다. (atwiki)",
                     "피격되면 길어진 차지 대시가 끊깁니다. (X · @thetakappa__)",
                     "「사이클론 차지 대시」와 조합하면, 런 오프 무시 효과가 붙은 Lv4 차지 대시를 수십 초 동안 유지할 수 있어 과감한 노 아이템 숏컷이 가능합니다. (atwiki)",
-                    "「차지 대시」의 지속 시간이 5배 길어집니다. 즉, Lv1 차지 대시만 해도 5초 동안 지속되며, Lv3 차지 대시는 무려 17초 동안 지속됩니다. (공식 X 발췌)",
-                    "지속 시간 5배 효과는 부스트 아이템과 에어 트릭 부스트에는 적용되지 않습니다. 대신 길어진 차지 대시 중에는 모든 부스트가 「부스트 중첩」으로 더해져, Lv3 차지 대시 3개를 겹치면 부스트 상한인 +40km/h 상태로 계속 달릴 수 있습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
+                    "「차지 대시」의 지속 시간이 5배 길어져 Lv1 3초, Lv2 9초, Lv3 18초, Lv4 21초 동안 지속됩니다. 수상·공중에서 해제하면 Lv2는 6.5초, Lv3는 11초로 줄고, Lv4는 21초 그대로입니다. (YouTube · theta kappa) 공식 X에서는 Lv1 5초, Lv3 17초로 소개했습니다.",
+                    "발동한 뒤에는 변신해도 남은 시간이 유지됩니다. 그래서 변신 직전에 지상에서 Lv3를 해제하는 것이 요령입니다. (YouTube · theta kappa)",
+                    "지속 시간 5배 효과는 부스트 아이템과 에어 트릭 부스트에는 적용되지 않습니다. 대신 길어진 차지 대시 중에는 모든 부스트가 「부스트 중첩」으로 더해져, Lv3 차지 대시 3개를 겹치면 부스트 상한인 +40km/h 상태로 계속 달릴 수 있습니다. (스피드 문서 · Speed Document by Yoshister 기준) 스피드 100·링 100개라면 슬립스트림 없이도 240km/h입니다. (YouTube · theta kappa)",
                     "시전 시 뒷바퀴에 파란색 '소닉이 스핀하는 효과'가 나타납니다. 「대시 타입」의 경우에는 리어 파츠 양옆으로 파란 스핀 효과가 나타납니다."
                 ]
             },
@@ -806,6 +844,7 @@
                 "https://x.com/thetakappa__/status/2070311691091665350"
             ],
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8/edit?tab=t.0",
                 "https://w.atwiki.jp/sonicracingcw/pages/158.html"
             ]
@@ -994,45 +1033,45 @@
             },
             "description": {
                 "en": [
-                    "'Boost Stacking' is a phenomenon where acceleration stacks if you successfully activate another boost within a short time during a Boost or a 'Drift Charge Boost'.",
-                    "This is possible with the item 'Boost', 'Drift Charge Boost', 'Dash Panels', 'Dash Gates', and so on.",
-                    "For example, if you activate a 'Drift Charge Boost' while a 'Boost' is already active, it means you gain additional acceleration on top of the Boost speed.",
-                    "Stacked boosts are added with a reduced value. Each additional boost adds +10km/h, except Lv1 Drift Charge Boost and Lv1 Air Trick Boost, which add +5km/h.",
-                    "The total speed increase from stacked boosts is capped at +40km/h. (Based on the Speed Document by Yoshister)",
-                    "Normally, stacking boosts accelerates you back up to top speed, but if a Lv3/Lv4 boost is active, triggering another boost keeps your current speed. As a result, you stay above 230km/h for longer.",
-                    "Lv1 Drift Charge Boost and Lv1 Air Trick Boost serve to 'Prolong high gear state'.",
-                    "Lv2 Drift Charge Boost, Lv2 Air Trick Boost, Dash Panels, and Lv4 Drift Charge Boost serve to 'Accelerate to a higher gear'.",
-                    "Lv3 Drift Charge Boost, Special Dash Panels, Lv3 Air Trick Boost, and the 'Boost' item combine both 'Prolong high gear state' and 'Accelerate to a higher gear'. In other words, frequently triggering 'Lv3 Charge Boost' is a very important factor for Boost Stacking.",
+                    "'Boost Stacking' is a phenomenon where acceleration stacks if you activate another boost while one is still active.",
+                    "This is possible with the item 'Boost', 'Drift Charge Boost', 'Air Trick Boost', 'Dash Panels', 'Dash Gates', 'Collision Boost', 'Hit and Run', 'Duel Boost', and so on.",
+                    "Boosts are added up in stages. +20km/h counts as 1 stage, +25km/h as 2, and +30km/h as 3, and every stage after the first adds +5km/h. For example, an Lv3 Charge Boost (2 stages) plus a Dash Panel (2 stages) is 4 stages, or +35km/h. (theta kappa on YouTube)",
+                    "The cap is 5 stages in total, or +40km/h. (Speed Document by Yoshister) In Sonic Speed, the total speed cap during a boost is 254km/h. If you are already at 4 stages, a 'Boost' only adds the last stage, +5km/h, so keep boosts from running out first and stack them second. (theta kappa on YouTube)",
+                    "Normally, stacking boosts accelerates you back up to top speed, but if a Lv3/Lv4 boost is active, triggering another boost keeps your current speed. As a result, you stay above 230km/h for longer. (Based on the Speed Document by Yoshister)",
+                    "In terms of gears, boosts play two roles: 'Accelerate in High Gear' and 'Prolong High Gear'. The next three lines are a simplified breakdown by Matt Beach.",
+                    "Lv1 Drift Charge Boost and Lv1 Air Trick Boost serve to 'Prolong High Gear'. (Matt Beach)",
+                    "Lv2 Drift Charge Boost, Lv2 Air Trick Boost, Dash Panels, and Lv4 Drift Charge Boost serve to 'Accelerate in High Gear'. (Matt Beach)",
+                    "Lv3 Drift Charge Boost, Special Dash Panels, Lv3 Air Trick Boost, and the 'Boost' item do both. (Matt Beach) In other words, frequently triggering 'Lv3 Charge Boost' is a very important factor for Boost Stacking.",
                     "Each stacked boost runs on its own timer, and the extra speed only applies while they overlap. (ParTwo)",
                     "That is why Time Trial records chain as many Lv3 Drift Charge Boosts as possible and often end a chain with Lv1 rather than Lv2, since Lv2 tends to be followed by a downshift. (Matt Beach)",
                     "It is one of the factors that can help you make a comeback in a race, so it is good to know.",
                     "The sample image below is a composite of Boost Stacking effects, taken from the video 'Sonic Racing CrossWorlds Has Forever Changed' by 'Matt Beach'."
                 ],
                 "jp": [
-                    "「ブーストの重複」は、ブーストや「ドリフトチャージダッシュ」中、短い時間内にもう一度ブーストを発動することに成功すると、加速が重複する現象です。",
-                    "これはアイテムの「ブースト」や「ドリフトチャージダッシュ」、「ダッシュパネル」、「ダッシュゲート」など、すべてにおいて可能です。",
-                    "例えば、「ブースト」を発動している最中に「ドリフトチャージダッシュ」を発動した場合、ブースト中の速度に加えて、さらなる加速を得られるという意味です。",
-                    "重複したブーストは、減少した値で加算されます。追加されるブーストごとに+10km/hずつ加算され、Lv1ドリフトチャージダッシュとLv1エアトリックブーストは+5km/hのみ加算されます。",
-                    "ブーストが重複した状態の速度増加量は、合計+40km/hが上限です。（Speed Document by Yoshister 基準）",
-                    "通常はブーストを重ねると最高速度まで再び加速しますが、Lv3・Lv4のブースト中に別のブーストを発動すると、現在の速度がそのまま維持されます。そのため、230km/h以上の区間により長く留まることができます。",
-                    "Lv1ドリフトチャージダッシュ、Lv1エアトリックブーストは「ギアの最高速度状態を延長する」役割をします。",
-                    "Lv2ドリフトチャージダッシュ、Lv2エアトリックブースト、ダッシュパネル、Lv4ドリフトチャージダッシュは「より高いギアへ加速する」役割をします。",
-                    "Lv3ドリフトチャージダッシュ、スペシャルダッシュパネル、Lv3エアトリックブースト、「ブースト」アイテムは、上記の「ギアの最高速度状態を延長する」と「より高いギアへ加速する」の両方の役割を果たします。つまり、「Lv3チャージダッシュ」を頻繁に発動させることが、ブーストの重複において非常に重要な要素です。",
+                    "「ブーストの重複」は、ブーストが残っている間に別のブーストを発動すると、加速が重複する現象です。",
+                    "これはアイテムの「ブースト」や「ドリフトチャージダッシュ」、「エアトリックブースト」、「ダッシュパネル」、「ダッシュゲート」、「ぶつかりダッシュ」、「アタックダッシュ」、「デュエルブースト」など、すべてにおいて可能です。",
+                    "ブーストは段数で合算されます。+20km/hを1段、+25km/hを2段、+30km/hを3段と数え、2段目からは1段増えるごとに+5km/hずつ上がります。例えばLv3チャージダッシュ（2段）にダッシュパネル（2段）を重ねると、4段で+35km/hです。(YouTube · theta kappa)",
+                    "合計5段、+40km/hが上限です。(Speed Document by Yoshister) ソニックスピードでは、ブースト中の全体の速度上限は254km/hです。すでに4段の状態で「ブースト」を使っても、残り1段分の+5km/hしか伸びません。まず切らさないことを優先し、その上で重ねましょう。(YouTube · theta kappa)",
+                    "通常はブーストを重ねると最高速度まで再び加速しますが、Lv3・Lv4のブースト中に別のブーストを発動すると、現在の速度がそのまま維持されます。そのため、230km/h以上の区間により長く留まることができます。（Speed Document by Yoshister 基準）",
+                    "ギアの観点では、ブーストの役割を「高いギアの状態で加速する」と「高いギアの状態を延長する」に分けられます。以下の3行は、Matt Beach氏が単純化した分類です。",
+                    "Lv1ドリフトチャージダッシュ、Lv1エアトリックブーストは「高いギアの状態を延長する」役割をします。(Matt Beach)",
+                    "Lv2ドリフトチャージダッシュ、Lv2エアトリックブースト、ダッシュパネル、Lv4ドリフトチャージダッシュは「高いギアの状態で加速する」役割をします。(Matt Beach)",
+                    "Lv3ドリフトチャージダッシュ、スペシャルダッシュパネル、Lv3エアトリックブースト、「ブースト」アイテムは、両方の役割を果たします。(Matt Beach) つまり、「Lv3チャージダッシュ」を頻繁に発動させることが、ブーストの重複において非常に重要な要素です。",
                     "重ねたブーストはそれぞれの持続時間が別々に流れ、重なっている間だけ速度が加算されます。(ParTwo)",
                     "そのため、タイムトライアルの記録ではLv3チャージダッシュをできるだけつなぎ、最後はLv2よりLv1で締めることが多いです。Lv2の後はギアが下がりやすいためです。(Matt Beach)",
                     "レース中に逆転を狙える要素の一つなので、知っておくと良いでしょう。",
                     "以下のサンプル画像は、Matt Beach氏の「Sonic Racing CrossWorlds Has Forever Changed」動画から取った、ブーストの重複効果の集合画像です。"
                 ],
                 "kr": [
-                    "「부스트 중첩」은 부스트나 「드리프트 차지 대시」 중 짧은 시간 안에 한 번 더 부스트를 발동하는 데 성공하면 가속이 중첩되는 현상입니다.",
-                    "이는 아이템 「부스트」, 「드리프트 차지 대시」, 「대시 패널」, 「대시 게이트」 등 모두에 적용됩니다.",
-                    "예를 들어 「부스트」가 발동한 상태에서 「드리프트 차지 대시」를 발동하면, 부스트 속도에 더해 추가 가속을 얻을 수 있습니다.",
-                    "중첩되는 부스트는 줄어든 값으로 더해집니다. 추가되는 부스트마다 +10km/h씩 더해지며, Lv1 드리프트 차지 대시와 Lv1 에어 트릭 부스트는 +5km/h만 더해집니다.",
-                    "부스트가 중첩된 상태의 속도 증가량은 합계 +40km/h가 상한입니다. (스피드 문서 · Speed Document by Yoshister 기준)",
-                    "보통은 부스트를 겹치면 최고 속도까지 다시 가속하지만, Lv3·Lv4 부스트가 진행 중일 때 다른 부스트를 발동하면 지금 속도가 그대로 유지됩니다. 그래서 230km/h 이상 구간에 더 오래 머물 수 있습니다.",
-                    "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트는 '기어의 최고 속도 상태 연장' 역할을 합니다.",
-                    "Lv2 드리프트 차지 대시, Lv2 에어 트릭 부스트, 대시 패널, Lv4 드리프트 차지 대시는 '더 높은 기어로 가속' 역할을 합니다.",
-                    "Lv3 드리프트 차지 대시, 스페셜 대시 패널, Lv3 에어 트릭 부스트, 「부스트」 아이템은 위의 '기어의 최고 속도 상태 연장'과 '더 높은 기어로 가속' 역할을 모두 수행합니다. 즉, 'Lv3 차지 대시'를 자주 발동하는 것이 부스트 중첩의 핵심입니다.",
+                    "「부스트 중첩」은 부스트가 남아 있는 동안 다른 부스트를 발동하면 가속이 중첩되는 현상입니다.",
+                    "이는 아이템 「부스트」, 「드리프트 차지 대시」, 「에어 트릭 부스트」, 「대시 패널」, 「대시 게이트」, 「범프 대시」, 「어택 대시」, 「듀얼 부스트」 등 모두에 적용됩니다.",
+                    "부스트는 단계로 합산됩니다. +20km/h는 1단, +25km/h는 2단, +30km/h는 3단으로 세고, 2단부터는 1단 늘 때마다 +5km/h씩 오릅니다. 예를 들어 Lv3 차지 대시(2단)에 대시 패널(2단)을 겹치면 4단으로 +35km/h입니다. (YouTube · theta kappa)",
+                    "합계 5단, +40km/h가 상한입니다. (Speed Document by Yoshister) 소닉 스피드에서 부스트 중 전체 속도 상한은 254km/h입니다. 이미 4단일 때 「부스트」를 써도 남은 1단만큼 +5km/h만 오르므로, 부스트가 끊기지 않게 하는 것이 먼저이고 중첩은 그다음입니다. (YouTube · theta kappa)",
+                    "보통은 부스트를 겹치면 최고 속도까지 다시 가속하지만, Lv3·Lv4 부스트가 진행 중일 때 다른 부스트를 발동하면 지금 속도가 그대로 유지됩니다. 그래서 230km/h 이상 구간에 더 오래 머물 수 있습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
+                    "기어 관점에서 부스트의 역할을 '높은 기어 상태에서 가속'과 '높은 기어 상태 연장'으로 나눌 수 있습니다. 아래 세 줄은 Matt Beach가 단순화한 분류입니다.",
+                    "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트는 '높은 기어 상태 연장' 역할을 합니다. (Matt Beach)",
+                    "Lv2 드리프트 차지 대시, Lv2 에어 트릭 부스트, 대시 패널, Lv4 드리프트 차지 대시는 '높은 기어 상태에서 가속' 역할을 합니다. (Matt Beach)",
+                    "Lv3 드리프트 차지 대시, 스페셜 대시 패널, Lv3 에어 트릭 부스트, 「부스트」 아이템은 두 역할을 모두 수행합니다. (Matt Beach) 즉, 'Lv3 차지 대시'를 자주 발동하는 것이 부스트 중첩의 핵심입니다.",
                     "중첩된 부스트는 각자 지속 시간이 따로 흐르고, 서로 겹쳐 있는 동안에만 속도가 더해집니다. (ParTwo)",
                     "그래서 타임 트라이얼 기록은 Lv3 차지 대시를 최대한 이어 가고, 마지막은 Lv2보다 Lv1로 끝내는 경우가 많습니다. Lv2 뒤에는 기어가 내려가기 쉽기 때문입니다. (Matt Beach)",
                     "레이스에서 역전의 발판이 되는 요소 중 하나이므로 알아 두는 것이 좋습니다.",
@@ -1048,7 +1087,44 @@
                 "https://youtu.be/XlfYW7V9f9I"
             ],
             "note_links": [
+                "https://youtu.be/pXVsFcYPAws",
                 "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8/edit?tab=t.0"
+            ]
+        },
+        "charge_round_up": {
+            "title": {
+                "en": "Charge Round-Up",
+                "jp": "チャージ切り上げ",
+                "kr": "빨리 모으기"
+            },
+            "description": {
+                "en": [
+                    "'Charge Round-Up' uses an in-game system that treats the drift charge gauge as full if you Counter Drift or release at around 90%. (theta kappa on YouTube)",
+                    "Normally, a 'Counter Drift' while charging costs about half of the current level's gauge. At around 90%, however, the gauge rounds up instead and moves you into the next level. (theta kappa on YouTube)",
+                    "The same rounding applies when you release the drift. (theta kappa on YouTube)",
+                    "You no longer have to wait for the last 10% or so of each level, which saves time when you chain Counter Drifts or Charge Boosts.",
+                    "If you do it too early, nothing rounds up and the Counter Drift costs about half the gauge. The penalty for a mistake is large, so it is a risky technique for advanced players. (theta kappa on YouTube)",
+                    "Countering right as the level goes up loses no charge. (theta kappa on YouTube) Start with this until you get used to the timing."
+                ],
+                "jp": [
+                    "「チャージ切り上げ」は、ドリフトチャージのゲージが約90%のときに切りかえすか解放すると、溜まりきった扱いになるゲーム内の仕様を利用したテクニックです。(YouTube · theta kappa)",
+                    "本来、チャージ途中で「切りかえしドリフト」をすると、今の段階のゲージを約半分失います。しかし約90%まで溜まっていれば、ロスの代わりに「切り上げ補正」が入り、次の段階に進みます。(YouTube · theta kappa)",
+                    "ドリフトを解放するときも、同じように切り上げられます。(YouTube · theta kappa)",
+                    "段階ごとに最後の約10%を待たずに済むため、左右の切りかえしを繰り返すときや、チャージダッシュを連発するときに時間を節約できます。",
+                    "タイミングが手前すぎると補正は入らず、切りかえしでゲージを約半分失います。失敗時のロスが大きい、ハイリスクな上級者向けのテクニックです。(YouTube · theta kappa)",
+                    "レベルが上がる瞬間に切りかえせば、ゲージのロスはありません。(YouTube · theta kappa) 慣れないうちは、ここから練習するのがおすすめです。"
+                ],
+                "kr": [
+                    "「빨리 모으기」는 드리프트 차지 게이지가 약 90%일 때 방향 전환하거나 차지를 해제하면, 게이지를 다 모은 것으로 인정하는 게임 내 시스템을 이용한 테크닉입니다. (YouTube · theta kappa)",
+                    "원래 차지 도중에 「방향 전환 드리프트」를 하면 현재 단계의 게이지를 약 절반 잃습니다. 하지만 약 90%까지 찼다면 손실 대신 '올림 보정'이 적용되어 다음 단계로 넘어갑니다. (YouTube · theta kappa)",
+                    "드리프트를 해제할 때도 똑같이 올림됩니다. (YouTube · theta kappa)",
+                    "단계마다 마지막 약 10%를 기다리지 않아도 되므로, 좌우로 방향 전환을 반복하거나 차지 대시를 연달아 쓸 때 시간을 아낄 수 있습니다.",
+                    "타이밍이 너무 이르면 보정을 받지 못하고, 방향 전환 시 게이지를 약 절반 잃습니다. 실수했을 때 손해가 큰 상급자용 테크닉입니다. (YouTube · theta kappa)",
+                    "단계가 오르는 순간에 전환하면 게이지 손실이 없습니다. (YouTube · theta kappa) 타이밍에 익숙하지 않다면 이것부터 연습하는 것이 좋습니다."
+                ]
+            },
+            "note_links": [
+                "https://youtu.be/pXVsFcYPAws?t=360"
             ]
         },
         "short_hop_jump":{

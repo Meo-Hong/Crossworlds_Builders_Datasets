@@ -17,9 +17,9 @@
             "kr" : "가속합니다."
         },
         "detail" : {
-            "en" : "Unique items available in \"Time Trial\".\nCan be used to Dodge various attack items.\nAn essential item to go through a runoff area or shortcut without deceleration.\nCan overlap with drift charge boost.\nSince v2.0.0, even while holding either 'Boost' or 'Double Boost', the one you don't hold can still appear from item boxes.\nNo Boost from item boxes while holding a Boost (including one from Item Fever).\n\"Boost Starter\" in a Super Slot: appearance rate x5.",
-            "jp" : "「タイムトライアル」でも使用可能なアイテム。\nさまざまな攻撃アイテムを回避するのに活用できます。\nランオフエリアやショートカットを減速せずに通過するために必須のアイテム。\nドリフトチャージダッシュと重ね合わせ可能。\nv2.0.0以降、「ブースト」と「ダブルブースト」のどちらかを所持していても、所持していない方はアイテムボックスから出現します。\n「ブースト」所持中は「ブースト」出現なし(アイテムフィーバーで入手した「ブースト」も含む)。\nスーパースロットの「最初からブースト」装備時、出現率5倍。",
-            "kr" : "「타임 트라이얼」에서도 사용할 수 있는 아이템입니다.\n다양한 공격 아이템을 회피하는 데 활용할 수 있습니다.\n런 오프 구역이나 숏컷을 감속 없이 지나가기 위한 필수 아이템입니다.\n드리프트 차지 대시와 중첩할 수 있습니다.\nv2.0.0부터 「부스트」와 「더블 부스트」 중 하나를 보유하고 있어도, 보유하지 않은 쪽은 아이템 박스에서 나옵니다.\n「부스트」를 가지고 있으면 「부스트」가 등장하지 않습니다. (아이템 피버로 받은 「부스트」 포함)\n슈퍼 슬롯에 「처음부터 부스트」를 장착하면 등장 확률이 5배가 됩니다."
+            "en" : "Unique items available in \"Time Trial\".\nCan be used to Dodge various attack items.\nAn essential item to go through a runoff area or shortcut without deceleration.\nCan overlap with drift charge boost.\nSince v2.0.0, even while holding either 'Boost' or 'Double Boost', the one you don't hold can still appear from item boxes.\nNo Boost from item boxes while holding a Boost (including one from Item Fever).\n\"Boost Starter\" in a Super Slot: appearance rate x5.\nBoost of +25km/h for 3.3 seconds. When boosts are already stacked, it may add only +5km/h. (theta kappa on YouTube)",
+            "jp" : "「タイムトライアル」でも使用可能なアイテム。\nさまざまな攻撃アイテムを回避するのに活用できます。\nランオフエリアやショートカットを減速せずに通過するために必須のアイテム。\nドリフトチャージダッシュと重ね合わせ可能。\nv2.0.0以降、「ブースト」と「ダブルブースト」のどちらかを所持していても、所持していない方はアイテムボックスから出現します。\n「ブースト」所持中は「ブースト」出現なし(アイテムフィーバーで入手した「ブースト」も含む)。\nスーパースロットの「最初からブースト」装備時、出現率5倍。\n3.3秒間+25km/hのブースト。すでにブーストが重なっていると、+5km/hしか伸びないこともあります。(YouTube · theta kappa)",
+            "kr" : "「타임 트라이얼」에서도 사용할 수 있는 아이템입니다.\n다양한 공격 아이템을 회피하는 데 활용할 수 있습니다.\n런 오프 구역이나 숏컷을 감속 없이 지나가기 위한 필수 아이템입니다.\n드리프트 차지 대시와 중첩할 수 있습니다.\nv2.0.0부터 「부스트」와 「더블 부스트」 중 하나를 보유하고 있어도, 보유하지 않은 쪽은 아이템 박스에서 나옵니다.\n「부스트」를 가지고 있으면 「부스트」가 등장하지 않습니다. (아이템 피버로 받은 「부스트」 포함)\n슈퍼 슬롯에 「처음부터 부스트」를 장착하면 등장 확률이 5배가 됩니다.\n3.3초 동안 +25km/h 부스트를 받습니다. 이미 부스트가 겹쳐 있으면 +5km/h만 오를 수도 있습니다. (YouTube · theta kappa)"
         },
         "image" : "Boost.webp",
         "gadget" : [
@@ -81,9 +81,9 @@
             "kr" : "3번 가속할 수 있습니다.\n3번째에는 더욱 길고 강한 부스트를 사용합니다."
         },
         "detail" : {
-            "en" : "In \"Time Trial\", you can only get the last third boost.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.\nWhen \"Monster Truck\" and \"Drill\" hit their per-race limit (3 each), the remaining items become more likely, making \"Triple Boost\" easier to get.",
-            "jp" : "「タイムトライアル」では最後の3回目のブーストしか取得できません。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。\n「モンスタートラック」と「ドリル」が出現数制限(部屋全体で同時にそれぞれ3個)に達すると、その分ほかのアイテムの確率が上がり、「トリプルブースト」が出やすくなります。",
-            "kr" : "「타임 트라이얼」에서는 마지막 3번째 부스트만 획득할 수 있습니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다.\n「몬스터 트럭」, 「드릴」이 출현 수 제한(한 레이스 동시 각 3개)에 걸리면 그만큼 「트리플 부스트」가 나오기 쉬워집니다."
+            "en" : "In \"Time Trial\", you can only get the last third boost.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.\nWhen \"Monster Truck\" and \"Drill\" hit their per-race limit (3 each), the remaining items become more likely, making \"Triple Boost\" easier to get.\nThe 3rd boost (King Boost) gives +30km/h for 5.0 seconds. (theta kappa on YouTube)",
+            "jp" : "「タイムトライアル」では最後の3回目のブーストしか取得できません。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。\n「モンスタートラック」と「ドリル」が出現数制限(部屋全体で同時にそれぞれ3個)に達すると、その分ほかのアイテムの確率が上がり、「トリプルブースト」が出やすくなります。\n3回目（キングブースト）は5.0秒間+30km/hです。(YouTube · theta kappa)",
+            "kr" : "「타임 트라이얼」에서는 마지막 3번째 부스트만 획득할 수 있습니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다.\n「몬스터 트럭」, 「드릴」이 출현 수 제한(한 레이스 동시 각 3개)에 걸리면 그만큼 「트리플 부스트」가 나오기 쉬워집니다.\n3번째 부스트(킹 부스트)는 5.0초 동안 +30km/h입니다. (YouTube · theta kappa)"
         },
         "image" : "Triple Boost.webp",
         "gadget" : [
@@ -221,9 +221,9 @@
             "kr" : "몬스터 트럭으로 변신해 부딪히는 머신을 뭉개 버립니다."
         },
         "detail" : {
-            "en" : "The usage time varies depending on the distance from 1st place.\nTravels at a faster speed than normal.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.",
-            "jp" : "1位との距離によって使用時間が異なります。\n通常よりも速い速度で走行します。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。",
-            "kr" : "1위와의 거리에 따라 사용 시간이 달라집니다.\n평소보다 더 빠른 속도로 주행합니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다."
+            "en" : "The usage time varies depending on the distance from 1st place.\nTravels at a faster speed than normal.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.\nRuns at a base of 230km/h, up to 245km/h with stacked boosts. With a Slipstream and gadgets it can go past 270km/h. (theta kappa on YouTube)",
+            "jp" : "1位との距離によって使用時間が異なります。\n通常よりも速い速度で走行します。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。\n基本230km/hで、ブーストを重ねると最大245km/h。スリップストリームやガジェットが重なると270km/hを超えることもあります。(YouTube · theta kappa)",
+            "kr" : "1위와의 거리에 따라 사용 시간이 달라집니다.\n평소보다 더 빠른 속도로 주행합니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다.\n기본 230km/h로 달리고, 부스트를 겹치면 최대 245km/h입니다. 슬립스트림과 가젯이 겹치면 270km/h를 넘기도 합니다. (YouTube · theta kappa)"
         },
         "image" : "MonsterTruck.webp",
         "gadget" : [

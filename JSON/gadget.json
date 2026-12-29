@@ -976,9 +976,9 @@
                 "kr": "어택 대시"
             },
             "description": {
-                "en": "Land an item hit on another racer to trigger a dash. This dash works the same as the 'Boost' item: +25km/h boost for 2.67 seconds, and it ignores slowdown zones (runoff).",
-                "jp": "アイテムをヒットさせるとダッシュします。このダッシュは「ブースト」アイテムと同じ効果で、2.67秒間+25km/hのブーストを得て、減速エリアを無効化します。",
-                "kr": "아이템을 명중시키면 대시합니다. 이 대시는 「부스트」 아이템과 같은 효과로, 2.67초 동안 +25km/h 부스트를 받고 감속 구역(런 오프)을 무효화합니다."
+                "en": "Land an item hit on another racer to trigger a dash. This dash works the same as the 'Boost' item: +25km/h boost for 3.3 seconds, and it ignores slowdown zones (runoff). (Note: theta kappa on YouTube)",
+                "jp": "アイテムをヒットさせるとダッシュします。このダッシュは「ブースト」アイテムと同じ効果で、3.3秒間+25km/hのブーストを得て、減速エリアを無効化します。（参考：YouTube · theta kappa）",
+                "kr": "아이템을 명중시키면 대시합니다. 이 대시는 「부스트」 아이템과 같은 효과로, 3.3초 동안 +25km/h 부스트를 받고 감속 구역(런 오프)을 무효화합니다. (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
@@ -995,9 +995,9 @@
                 ]
             },
             "effect": {
-                "en": "Trigger a 'Boost' item dash when an item hits (+25km/h for 2.67s, ignores runoff)",
-                "jp": "アイテムヒット時、「ブースト」アイテムと同じダッシュ発動 (2.67秒間+25km/h、減速エリア無効)",
-                "kr": "아이템 명중 시, 「부스트」 아이템과 같은 대시 발동 (2.67초 동안 +25km/h, 감속 구역 무시)"
+                "en": "Trigger a 'Boost' item dash when an item hits (+25km/h for 3.3s, ignores runoff)",
+                "jp": "アイテムヒット時、「ブースト」アイテムと同じダッシュ発動 (3.3秒間+25km/h、減速エリア無効)",
+                "kr": "아이템 명중 시, 「부스트」 아이템과 같은 대시 발동 (3.3초 동안 +25km/h, 감속 구역 무시)"
             },
             "patch": {},
             "stat_table": null
@@ -1124,9 +1124,9 @@
                 "kr": "얼티밋 에어 트릭"
             },
             "description": {
-                "en": "Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. (Top speed held for 4 seconds)",
-                "jp": "3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。（最高速度 4秒維持）",
-                "kr": "3번 이상 에어 트릭을 성공하면 2초 동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (최고 속도 4초 유지)"
+                "en": "Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. (Lasts 4.4 seconds) (Note: theta kappa on YouTube)",
+                "jp": "3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。（持続時間4.4秒）（参考：YouTube · theta kappa）",
+                "kr": "3번 이상 에어 트릭을 성공하면 2초 동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (지속 시간 4.4초) (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
@@ -1574,7 +1574,7 @@
             "description": {
                 "en": "Adds a 4th level to Drift Charge. Become invincible when using a Lv4 Charge Boost. (1.5 seconds)",
                 "jp": "Lv4ドリフトを追加。Lv4ドリフトチャージを使用すると、約1.5秒間無敵になります。",
-                "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (최고 속도 4초 유지), 발동 중 약 1.5초 동안 무적입니다."
+                "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (4.2초), 발동 중 약 1.5초 동안 무적입니다. (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Charge Upgrade",
             "slots": 2,
@@ -1617,9 +1617,9 @@
                 "kr": "사이클론 차지 대시"
             },
             "description": {
-                "en": "Adds a 4th level to Drift Charge. Lv4 Charge Boosts are faster and last longer (top speed held for 4 seconds), and negate runoff (slowdown zones).",
-                "jp": "Lv4ドリフトを追加。Lv4ドリフトチャージのダッシュは速く持続時間が長くなり（最高速度4秒維持）、減速エリアを無効化します。",
-                "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (최고 속도 4초 유지), 발동 중 감속 구역(런 오프)을 무효화합니다."
+                "en": "Adds a 4th level to Drift Charge. Lv4 Charge Boosts are faster and last longer (4.2 seconds), and negate runoff (slowdown zones). (Note: theta kappa on YouTube)",
+                "jp": "Lv4ドリフトを追加。Lv4ドリフトチャージのダッシュは速く持続時間が長くなり（4.2秒）、減速エリアを無効化します。（参考：YouTube · theta kappa）",
+                "kr": "4단계 드리프트가 추가됩니다. 4단계 차지 대시는 빠르고 지속 시간이 길어집니다. (4.2초), 발동 중 감속 구역(런 오프)을 무효화합니다. (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Charge Upgrade",
             "slots": 3,
@@ -5697,9 +5697,9 @@
                 "kr": "스핀 대시 키트"
             },
             "description": {
-                "en": "A kit that recreates the 'Spin Dash'. When equipped, the drift charge method changes to 'button mashing', the duration of charge boosts increases by 5x (up to 20 seconds), and grip cornering during a charge boost is improved. However, you slow down by 25km/h over 2.5 seconds while drifting. (Note: Gadget Data Excel Sheet by Yoshister)",
-                "jp": "「スピンダッシュ」を再現するキットです。装着するとドリフトのチャージ方式が「ボタン連打式」に切り替わり、チャージダッシュの持続時間が5倍に増加し（最大20秒）、チャージダッシュ中のグリップ走行の旋回力が増加します。代わりに、ドリフト時2.5秒かけて徐々に25km/h減速します。（参考：ガジェットデータ Excelシート by Yoshister）",
-                "kr": "「스핀 대시」를 재현하는 키트입니다. 장착하면 드리프트 차지 방식이 '버튼 연타식'으로 전환되며, 차지 대시의 지속 시간이 5배 증가하고(최대 20초), 차지 대시 중 그립 주행 선회력이 증가합니다. 대신 드리프트 시 2.5초에 걸쳐 25km/h 감속됩니다. (참고: 가젯 데이터 Excel 시트 by Yoshister)"
+                "en": "A kit that recreates the 'Spin Dash'. When equipped, the drift charge method changes to 'button mashing', the duration of charge boosts increases by 5x (up to 21 seconds), and grip cornering during a charge boost is improved. However, you slow down by 25km/h over 2.5 seconds while drifting. (Note: Gadget Data Excel Sheet by Yoshister · theta kappa on YouTube)",
+                "jp": "「スピンダッシュ」を再現するキットです。装着するとドリフトのチャージ方式が「ボタン連打式」に切り替わり、チャージダッシュの持続時間が5倍に増加し（最大21秒）、チャージダッシュ中のグリップ走行の旋回力が増加します。代わりに、ドリフト時2.5秒かけて徐々に25km/h減速します。（参考：ガジェットデータ Excelシート by Yoshister · YouTube theta kappa）",
+                "kr": "「스핀 대시」를 재현하는 키트입니다. 장착하면 드리프트 차지 방식이 '버튼 연타식'으로 전환되며, 차지 대시의 지속 시간이 5배 증가하고(최대 21초), 차지 대시 중 그립 주행 선회력이 증가합니다. 대신 드리프트 시 2.5초에 걸쳐 25km/h 감속됩니다. (참고: 가젯 데이터 Excel 시트 by Yoshister · YouTube theta kappa)"
             },
             "gadget_type": "Advanced Kit",
             "slots": 3,
@@ -5719,9 +5719,9 @@
                 ]
             },
             "effect": {
-                "en": "「Button Mash Charge」 + 「5x Charge Boost Duration (up to 20s)」 + 「Increased Grip Cornering during Charge Boost」 + 「Slow down by -25km/h over 2.5s when drifting」",
-                "jp": "「ボタン連打式チャージ」 + 「チャージダッシュ持続時間5倍増加（最大20秒）」 + 「チャージダッシュ中のグリップ走行旋回力増加」 + 「ドリフト時2.5秒かけて徐々に25km/h減速」",
-                "kr": "「버튼 연타식 차지」 + 「차지 대시 지속 시간 5배 증가 (최대 20초)」 + 「차지 대시 중 그립 주행 선회력 증가」 + 「드리프트 시 2.5초에 걸쳐 25km/h 감속」"
+                "en": "「Button Mash Charge」 + 「5x Charge Boost Duration (up to 21s)」 + 「Increased Grip Cornering during Charge Boost」 + 「Slow down by -25km/h over 2.5s when drifting」",
+                "jp": "「ボタン連打式チャージ」 + 「チャージダッシュ持続時間5倍増加（最大21秒）」 + 「チャージダッシュ中のグリップ走行旋回力増加」 + 「ドリフト時2.5秒かけて徐々に25km/h減速」",
+                "kr": "「버튼 연타식 차지」 + 「차지 대시 지속 시간 5배 증가 (최대 21초)」 + 「차지 대시 중 그립 주행 선회력 증가」 + 「드리프트 시 2.5초에 걸쳐 25km/h 감속」"
             },
             "patch": {
                 "v2.0.0": {

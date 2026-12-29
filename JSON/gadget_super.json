@@ -605,9 +605,9 @@
                 "kr": "저스트 착지"
             },
             "description": {
-                "en": "Pressing the Acceleration button/key again the exact moment you land after an air trick grants a momentary +40km/h boost and +10km/h Additional Speed. The Additional Speed lasts longer with more Air Tricks. (1 trick: 1.5s / 2 tricks: 1.75s / 3+ tricks: 2s)",
-                "jp": "エアトリック後に着地した瞬間、アクセルボタンを再度押すと、瞬間的な+40km/hのブースト加速と+10km/hの追加速度を付与します。追加速度の持続時間はエアトリックの回数に応じて長くなります。（1回 1.5秒 / 2回 1.75秒 / 3回以上 2秒）",
-                "kr": "에어 트릭을 한 후에 착지하는 순간, 액셀 버튼을 다시 누르면 순간 +40km/h 부스트 가속과 +10km/h 추가 속도를 부여합니다. 추가 속도의 지속 시간은 에어 트릭 횟수에 따라 늘어납니다. (1회 1.5초 / 2회 1.75초 / 3회 이상 2초)"
+                "en": "Pressing the Acceleration button/key again the exact moment you land after an air trick grants a momentary +40km/h boost and +10km/h Additional Speed. The Additional Speed lasts longer with more Air Tricks. (1 trick: 1s / 2 tricks: 1.5s / 3+ tricks: 2s) (Note: theta kappa on YouTube)",
+                "jp": "エアトリック後に着地した瞬間、アクセルボタンを再度押すと、瞬間的な+40km/hのブースト加速と+10km/hの追加速度を付与します。追加速度の持続時間はエアトリックの回数に応じて長くなります。（1回 1秒 / 2回 1.5秒 / 3回以上 2秒）（参考：YouTube · theta kappa）",
+                "kr": "에어 트릭을 한 후에 착지하는 순간, 액셀 버튼을 다시 누르면 순간 +40km/h 부스트 가속과 +10km/h 추가 속도를 부여합니다. 추가 속도의 지속 시간은 에어 트릭 횟수에 따라 늘어납니다. (1회 1초 / 2회 1.5초 / 3회 이상 2초) (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 1,
@@ -624,9 +624,9 @@
                 ]
             },
             "effect": {
-                "en": "Pressing accelerate again the moment you land: momentary +40km/h boost + 1.5/1.75/2s of +10km/h Additional Speed (1/2/3+ Air Tricks)",
-                "jp": "着地した瞬間、アクセルを再度押すと瞬間+40km/hのブースト加速 ＋ 1.5/1.75/2秒間+10km/hの追加速度 (エアトリック1/2/3回以上)",
-                "kr": "땅에 착지하는 순간, 액셀을 다시 누르면 순간 +40km/h 부스트 가속 + 1.5/1.75/2초 동안 +10km/h 추가 속도 (에어 트릭 1/2/3회 이상)"
+                "en": "Pressing accelerate again the moment you land: momentary +40km/h boost + 1/1.5/2s of +10km/h Additional Speed (1/2/3+ Air Tricks)",
+                "jp": "着地した瞬間、アクセルを再度押すと瞬間+40km/hのブースト加速 ＋ 1/1.5/2秒間+10km/hの追加速度 (エアトリック1/2/3回以上)",
+                "kr": "땅에 착지하는 순간, 액셀을 다시 누르면 순간 +40km/h 부스트 가속 + 1/1.5/2초 동안 +10km/h 추가 속도 (에어 트릭 1/2/3회 이상)"
             },
             "stat_table": null
         },

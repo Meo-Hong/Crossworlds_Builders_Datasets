@@ -12,50 +12,308 @@
     },
     "rows": {
       "en": [
-        ["Boost", "Drift Charge Boost, Air Trick Boost, Dash Panels, Boost / King Boost items, Collision Boost", "+40km/h in total, each extra boost adds +10km/h (Lv1 Drift / Air Trick: +5km/h)"],
-        ["Additional Speed", "Ring count, Slipstream, Ring Gain Boost, Shield, Ring Engine gadgets", "+38km/h, added as is"],
-        ["Base Speed", "Speed stat, drift speed correction", "No cap (Speed stat up to 100), added as is"]
+        ["Boost (Active)", "Drift Charge Boost, Air Trick Boost, Dash Panels, Boost items, Collision Boost, Hit and Run, Duel Boost", "+40km/h in total (5 stages). +20 is 1 stage, +25 is 2, +30 is 3, and each extra stage adds +5km/h"],
+        ["Additional Speed (Passive)", "Ring count, Slipstream, Ring Gain Boost, Shield, Ring Engine gadgets, drift speed correction", "+38km/h, added as is"],
+        ["Base Speed", "Speed stat", "No cap (Speed stat up to 100), added as is"]
       ],
       "jp": [
-        ["ブースト", "ドリフトチャージダッシュ、エアトリックブースト、ダッシュパネル、ブースト・キングブーストアイテム、ぶつかりダッシュ", "合計+40km/h、重なるたびに+10km/h（Lv1ドリフト・エアトリックは+5km/h）"],
-        ["追加速度", "リング数、スリップストリーム、リングゲットダッシュ、シールド、リングエンジン系ガジェット", "+38km/h、そのまま加算"],
-        ["基本速度", "スピードのパラメータ、ドリフト中の速度補正", "上限なし（スピードは100まで）、そのまま加算"]
+        ["ブースト（アクティブ）", "ドリフトチャージダッシュ、エアトリックブースト、ダッシュパネル、加速アイテム、ぶつかりダッシュ、アタックダッシュ、デュエルブースト", "合計+40km/h（5段）。+20は1段、+25は2段、+30は3段で、1段増えるごとに+5km/h"],
+        ["追加速度（パッシブ）", "リング数、スリップストリーム、リングゲットダッシュ、シールド、リングエンジン系ガジェット、ドリフト中の速度補正", "+38km/h、そのまま加算"],
+        ["基本速度", "スピードのパラメータ", "上限なし（スピードは100まで）、そのまま加算"]
       ],
       "kr": [
-        ["부스트", "드리프트 차지 대시, 에어 트릭 부스트, 대시 패널, 부스트·킹 부스트 아이템, 범프 대시", "합계 +40km/h, 겹칠 때마다 +10km/h (Lv1 드리프트·에어 트릭은 +5km/h)"],
-        ["추가 속도", "링 개수, 슬립스트림, 링 획득 대시, 방패, 링 엔진 계열 가젯", "+38km/h, 그대로 합산"],
-        ["기본 속도", "스피드 파라미터, 드리프트 중 속도 보정", "상한 없음 (스피드 파라미터는 100까지), 그대로 합산"]
+        ["부스트 (액티브)", "드리프트 차지 대시, 에어 트릭 부스트, 대시 패널, 가속 아이템, 범프 대시, 어택 대시, 듀얼 부스트", "합계 +40km/h (5단). +20은 1단, +25는 2단, +30은 3단이며 1단 늘 때마다 +5km/h"],
+        ["추가 속도 (패시브)", "링 개수, 슬립스트림, 링 획득 대시, 방패, 링 엔진 계열 가젯, 드리프트 중 속도 보정", "+38km/h, 그대로 합산"],
+        ["기본 속도", "스피드 파라미터", "상한 없음 (스피드 파라미터는 100까지), 그대로 합산"]
       ]
     },
     "notes": {
       "en": [
-        "The three types are calculated separately and added together.",
+        "The three types are calculated separately and added together, but there is a total speed cap: 224km/h normally and 254km/h during a boost. (Speed 100)",
         "Drift Charge Boost and Air Trick Boost show orange (Lv1) / purple (Lv2) / blue (Lv3) / rainbow (Lv4) flames by level, while Additional Speed has no visual effect.",
         "Boosts and Base Speed build up gradually and decay at a set rate.",
-        "A Perfect Boost grants a momentary +40km/h boost and +10km/h Additional Speed for 0.5 seconds at the same time.",
+        "Perfect Charge Boost and Perfect Landing give a momentary +40km/h boost together with +10km/h Additional Speed. The Additional Speed lasts 1.0 second for Perfect Charge Boost, and 0.5 to 1.0 seconds for Perfect Landing (1.0 to 2.0 seconds in a Super Slot).",
         "The in-game speedometer flickers between two whole numbers when the value has a decimal; the number it stays on longer is closer to the actual value.",
         "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
-        "Based on the Speed Document by Yoshister."
+        "'Active' covers every boost that shows flames and lasts for a set time, such as Drift Charge Boost, Air Tricks, Dash Panels, and Boost items. 'Passive' covers speed that is simply added on top. Both names are used for convenience in the source video and the Speed Document."
       ],
       "jp": [
-        "3種類の速度はそれぞれ別に計算され、合算されます。",
+        "3種類の速度は別々に計算して合算されますが、全体の速度上限があります。通常は224km/h、ブースト中は254km/hで頭打ちになります。（スピード100）",
         "ドリフトチャージダッシュとエアトリックブーストは、レベルに応じてオレンジ色(Lv1) / 紫色(Lv2) / 青色(Lv3) / 虹色(Lv4)の炎が出ます。追加速度には目に見える効果がありません。",
         "ブーストと基本速度は徐々に上がり、一定の速度で徐々に下がります。",
-        "ジャストダッシュは、瞬間的な+40km/hのブーストと0.5秒間+10km/hの追加速度を同時に得ます。",
+        "ジャストチャージダッシュとジャスト着地は、瞬間的な+40km/hのブーストと+10km/hの追加速度を同時に得ます。追加速度はジャストチャージダッシュが1.0秒、ジャスト着地が0.5〜1.0秒（スーパースロットは1.0〜2.0秒）続きます。",
         "ゲーム内の速度計は、小数点の値のとき2つの整数の間で点滅し、長く留まる方が実際の値に近いです。",
         "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
-        "Speed Document by Yoshister を基準としています。"
+        "「アクティブ」はドリフトチャージダッシュ、エアトリック、ダッシュパネル、加速アイテムなど、炎が出て一定時間続く加速の総称です。「パッシブ」は速度にそのまま上乗せされるものを指します。どちらも出典の動画とSpeed Documentで便宜上使われている呼び方です。"
       ],
       "kr": [
-        "세 종류의 속도는 서로 따로 계산되어 더해집니다.",
+        "세 종류의 속도는 따로 계산되어 더해지지만, 전체 속도 상한이 있습니다. 평소에는 224km/h, 부스트 중에는 254km/h에서 멈춥니다. (스피드 100)",
         "드리프트 차지 대시와 에어 트릭 부스트는 레벨에 따라 주황색(Lv1) / 자주색(Lv2) / 파란색(Lv3) / 무지개색(Lv4) 불꽃이 나오고, 추가 속도는 눈에 보이는 효과가 없습니다.",
         "부스트와 기본 속도는 서서히 올랐다가 일정한 속도로 서서히 줄어듭니다.",
-        "저스트 대시는 순간 +40km/h 부스트와 0.5초 동안 +10km/h 추가 속도를 함께 받습니다.",
+        "저스트 차지 대시와 저스트 착지는 순간 +40km/h 부스트와 +10km/h 추가 속도를 함께 받습니다. 추가 속도는 저스트 차지 대시가 1.0초, 저스트 착지가 0.5~1.0초(슈퍼 슬롯은 1.0~2.0초) 동안 이어집니다.",
         "게임 속도계는 소수점 값일 때 두 정수 사이를 깜빡이며, 더 오래 머무는 쪽이 실제 값에 가깝습니다.",
         "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
-        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
+        "'액티브'는 드리프트 차지 대시, 에어 트릭, 대시 패널, 가속 아이템처럼 불꽃이 나오며 일정 시간 이어지는 가속을 모두 묶은 이름이고, '패시브'는 속도에 그대로 더해지는 것을 가리킵니다. 둘 다 출처 영상과 스피드 문서에서 편의상 쓰는 이름입니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=47"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
+  },
+  "speedModes": {
+    "sectionTitle": {
+      "en": "Speed classes compared",
+      "jp": "スピードクラス別の比較",
+      "kr": "속도 모드별 비교"
+    }
+  },
+  "speedModeCompare": {
+    "title": {
+      "en": "Top speed and caps (Speed 100, 100 rings)",
+      "jp": "最高速度と上限（スピード100・リング100枚）",
+      "kr": "최고 속도와 상한 (스피드 100 · 링 100개)"
+    },
+    "columns": {
+      "en": ["Speed class", "Speed at 100 rings", "Cap (normal)", "Cap (during boost)", "Charge time"],
+      "jp": ["スピードクラス", "リング100枚の速度", "上限（通常）", "上限（ブースト中）", "チャージ時間"],
+      "kr": ["속도 모드", "링 100개 속도", "상한 (평소)", "상한 (부스트 중)", "차지 시간"]
+    },
+    "rows": {
+      "en": [
+        ["Group Speed", "170km/h (-30km/h)", "224km/h", "254km/h", "1.1x"],
+        ["Sonic Speed", "200km/h", "224km/h", "254km/h", "1x"],
+        ["Super Sonic Speed", "About 250km/h", "255km/h", "270km/h", "0.9x"]
+      ],
+      "jp": [
+        ["グループスピード", "170km/h (-30km/h)", "224km/h", "254km/h", "1.1倍"],
+        ["ソニックスピード", "200km/h", "224km/h", "254km/h", "1倍"],
+        ["スーパーソニックスピード", "約250km/h", "255km/h", "270km/h", "0.9倍"]
+      ],
+      "kr": [
+        ["그룹 스피드", "170km/h (-30km/h)", "224km/h", "254km/h", "1.1배"],
+        ["소닉 스피드", "200km/h", "224km/h", "254km/h", "1배"],
+        ["슈퍼 소닉 스피드", "약 250km/h", "255km/h", "270km/h", "0.9배"]
+      ]
+    },
+    "mergedCells": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [2, 3],
+      "label": {
+        "en": "Same cap",
+        "jp": "上限は同じ",
+        "kr": "상한 동일"
+      }
+    },
+    "notes": {
+      "en": [
+        "Group Speed is 30km/h slower than Sonic Speed at 100 rings, yet its caps are exactly the same. The room left below the normal cap is 54km/h in Group Speed, compared with 24km/h in Sonic Speed.",
+        "Sonic Speed: 100 rings plus a Slipstream is 220km/h, so only +4km/h is left before the normal cap. During a boost there is room for about +35km/h more.",
+        "Group Speed (Festa) has plenty of room below the cap, so Additional Speed such as 'Ring Gain Boost' is easy to stack.",
+        "Super Sonic Speed leaves only about +5km/h of room for Additional Speed, and each boost stage adds just +3km/h.",
+        "Top Super Sonic Speed Time Trial players mainly use a Handling machine with 'Hyper Ring Engine' and 'Lv2 Quick Charge' to chain Lv2 Charge Boosts."
+      ],
+      "jp": [
+        "グループスピードはリング100枚の速度がソニックスピードより30km/h低いのに、上限はまったく同じです。通常上限までの余裕は、ソニックスピードが24km/h、グループスピードは54km/hあります。",
+        "ソニックスピードは、リング100枚とスリップストリームで220km/hになり、通常上限までの余裕は+4km/hだけです。ブースト中はさらに約+35km/hを重ねられます。",
+        "グループスピード（フェスタ）は上限まで余裕が大きく、「リングゲットダッシュ」などの追加速度を重ねやすいです。",
+        "スーパーソニックスピードは追加速度の余裕が約+5km/hしかなく、ブーストも1段につき+3km/hだけです。",
+        "スーパーソニックスピードのタイムトライアル上位では、ハンドリングマシンに「ハイパーリングエンジン」と「セカンドファストチャージ」を付け、Lv2チャージを連打する走り方が主流です。"
+      ],
+      "kr": [
+        "그룹 스피드는 링 100개 속도가 소닉 스피드보다 30km/h 낮지만, 상한은 완전히 같습니다. 평소 상한까지 남는 여유는 소닉 스피드가 24km/h, 그룹 스피드가 54km/h입니다.",
+        "소닉 스피드는 링 100개와 슬립스트림으로 220km/h가 되어, 평소 상한까지 +4km/h만 남습니다. 부스트 중에는 약 +35km/h를 더 얹을 수 있습니다.",
+        "그룹 스피드(페스타)는 상한까지 여유가 커서 「링 획득 대시」 같은 추가 속도를 겹치기 좋습니다.",
+        "슈퍼 소닉 스피드는 추가 속도 여유가 약 +5km/h뿐이고, 부스트도 1단에 +3km/h만 오릅니다.",
+        "슈퍼 소닉 스피드 타임 트라이얼 상위권은 핸들링 머신에 「하이퍼 링 엔진」과 「세컨드 패스트 차지」를 달고 Lv2 차지 대시를 연달아 쓰는 방식이 주류입니다."
       ]
     }
+  },
+  "groupSpeedDistance": {
+    "title": {
+      "en": "Group Speed: distance from the leading teammate",
+      "jp": "グループスピード：味方の先頭からの距離補正",
+      "kr": "그룹 스피드: 팀 선두와의 거리 보정"
+    },
+    "columns": {
+      "en": ["Distance", "Additional Speed"],
+      "jp": ["味方の先頭からの距離", "追加速度"],
+      "kr": ["팀 선두와의 거리", "추가 속도"]
+    },
+    "rows": {
+      "en": [
+        ["30m", "+4km/h"],
+        ["150m", "+20km/h"],
+        ["300m or more", "+40km/h (cap)"]
+      ],
+      "jp": [
+        ["30m", "+4km/h"],
+        ["150m", "+20km/h"],
+        ["300m以上", "+40km/h（上限）"]
+      ],
+      "kr": [
+        ["30m", "+4km/h"],
+        ["150m", "+20km/h"],
+        ["300m 이상", "+40km/h (상한)"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Rises by about +4km/h for every 30m. (3-team match, driving straight)",
+        "When the Team Gauge fills up, 'Super Team Boost' triggers: +25km/h for 4 to 10 seconds, ignoring runoff slowdown."
+      ],
+      "jp": [
+        "30mごとに約+4km/hずつ上がります。（3チーム戦・直進時）",
+        "チームゲージが溜まると「スーパーチームダッシュ」が発動し、+25km/hが4〜10秒続きます。ランオフ減速も無視します。"
+      ],
+      "kr": [
+        "30m마다 약 +4km/h씩 오릅니다. (3팀전 · 직진 기준)",
+        "팀 게이지가 차면 「슈퍼 팀 대시」가 발동해 4~10초 동안 +25km/h를 받고, 런 오프 감속도 무시합니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=619"
+      }
+    ]
+  },
+  "boostStages": {
+    "sectionTitle": {
+      "en": "Boost stages (stacking)",
+      "jp": "ブーストの段数（重複）",
+      "kr": "부스트 단계 (중첩)"
+    }
+  },
+  "boostStageTypes": {
+    "title": {
+      "en": "Stages per boost",
+      "jp": "ブーストごとの段数",
+      "kr": "부스트별 단수"
+    },
+    "columns": {
+      "en": ["Stages", "Alone", "Boosts"],
+      "jp": ["段数", "単独", "対象"],
+      "kr": ["단수", "단독 발동", "해당 부스트"]
+    },
+    "rows": {
+      "en": [
+        ["1 stage", "+20km/h", "Lv1 Drift Charge Boost, Lv1 Air Trick Boost"],
+        ["2 stages", "+25km/h", "Lv2 to Lv4 Drift Charge Boost and Air Trick Boost, Dash Panels, Boost, Collision Boost, Hit and Run, Super Team Boost"],
+        ["3 stages", "+30km/h", "3rd Triple Boost (King Boost), Duel Boost"]
+      ],
+      "jp": [
+        ["1段", "+20km/h", "Lv1ドリフトチャージダッシュ、Lv1エアトリックブースト"],
+        ["2段", "+25km/h", "Lv2〜Lv4のドリフトチャージダッシュ・エアトリックブースト、ダッシュパネル、ブースト、ぶつかりダッシュ、アタックダッシュ、スーパーチームダッシュ"],
+        ["3段", "+30km/h", "トリプルブースト3回目（キングブースト）、デュエルブースト"]
+      ],
+      "kr": [
+        ["1단", "+20km/h", "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트"],
+        ["2단", "+25km/h", "Lv2~Lv4 드리프트 차지 대시·에어 트릭 부스트, 대시 패널, 부스트, 범프 대시, 어택 대시, 슈퍼 팀 대시"],
+        ["3단", "+30km/h", "트리플 부스트 3번째 (킹 부스트), 듀얼 부스트"]
+      ]
+    },
+    "notes": {
+      "en": [],
+      "jp": [],
+      "kr": []
+    }
+  },
+  "boostStageTotals": {
+    "title": {
+      "en": "Speed by total stages",
+      "jp": "合計段数ごとの速度",
+      "kr": "합계 단수별 속도"
+    },
+    "columns": {
+      "en": ["Total stages", "Speed increase"],
+      "jp": ["合計段数", "速度上昇"],
+      "kr": ["합계 단수", "속도 증가"]
+    },
+    "rows": {
+      "en": [
+        ["1", "+20km/h"],
+        ["2", "+25km/h"],
+        ["3", "+30km/h"],
+        ["4", "+35km/h"],
+        ["5 (cap)", "+40km/h"]
+      ],
+      "jp": [
+        ["1段", "+20km/h"],
+        ["2段", "+25km/h"],
+        ["3段", "+30km/h"],
+        ["4段", "+35km/h"],
+        ["5段（上限）", "+40km/h"]
+      ],
+      "kr": [
+        ["1단", "+20km/h"],
+        ["2단", "+25km/h"],
+        ["3단", "+30km/h"],
+        ["4단", "+35km/h"],
+        ["5단 (상한)", "+40km/h"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Example: Lv3 Charge Boost (2 stages) + Dash Panel (2 stages) = 4 stages, +35km/h. Adding a Boost item on top only gives the last stage, +5km/h.",
+        "This is why a Boost item late in a race may not add much speed. Keep boosts from running out first, then stack them when you can.",
+        "Based on Sonic Speed. In Super Sonic Speed each stage adds only +3km/h."
+      ],
+      "jp": [
+        "例：Lv3チャージダッシュ（2段）＋ダッシュパネル（2段）＝4段で+35km/h。さらにブーストを使っても、残り1段分の+5km/hしか伸びません。",
+        "レース終盤にブーストが伸びきらないのはこのためです。まずブーストを切らさないことを優先し、余裕があれば重ねましょう。",
+        "「ソニックスピード」基準です。スーパーソニックスピードでは1段につき+3km/hしか伸びません。"
+      ],
+      "kr": [
+        "예: Lv3 차지 대시(2단) + 대시 패널(2단) = 4단으로 +35km/h입니다. 여기에 「부스트」를 써도 남은 1단만큼 +5km/h만 오릅니다.",
+        "레이스 후반에 「부스트」를 써도 속도가 잘 안 오르는 이유입니다. 부스트가 끊기지 않게 하는 것을 먼저 챙기고, 여유가 있으면 겹치는 것이 좋습니다.",
+        "소닉 스피드 기준입니다. 슈퍼 소닉 스피드에서는 1단에 +3km/h만 오릅니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=187"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
   },
   "slipstreamRingDashCap": {
     "sectionTitle": {
@@ -78,24 +336,24 @@
         ["Slipstream", "+20km/h"],
         ["Ring Gain Boost", "+17km/h"],
         ["Acceleration Character Kit", "+17km/h"],
-        ["Ring Gain Mini Boost", "+7km/h"],
         ["Ring Gain Mini Boost (Super Slot)", "+11km/h"],
+        ["Ring Gain Mini Boost", "+7km/h"],
         ["Speed Machine Kit", "+7km/h"]
       ],
       "jp": [
         ["スリップストリーム", "+20km/h"],
         ["リングゲットダッシュ", "+17km/h"],
         ["アクセルキャラキット", "+17km/h"],
-        ["リングゲットダッシュミニ", "+7km/h"],
         ["リングゲットダッシュミニ（スーパースロット）", "+11km/h"],
+        ["リングゲットダッシュミニ", "+7km/h"],
         ["スピードマシンキット", "+7km/h"]
       ],
       "kr": [
         ["슬립스트림", "+20km/h"],
         ["링 획득 대시", "+17km/h"],
         ["액셀 캐릭터 키트", "+17km/h"],
-        ["링 획득 대시 미니", "+7km/h"],
         ["링 획득 대시 미니 (슈퍼 슬롯)", "+11km/h"],
+        ["링 획득 대시 미니", "+7km/h"],
         ["스피드 머신 키트", "+7km/h"]
       ]
     },
@@ -153,18 +411,21 @@
         "Indicates the speed increase by ring count.",
         "This effect is applied together with Slipstream and Ring Gain Boost. However, effects from Boosts, Dash Panels, and similar sources are applied separately.",
         "\"Spin Down\" refers to the phenomenon where your speed is drastically reduced while spinning upon taking damage. It primarily occurs when getting hit with 0 rings, or when struck by \"King Boom Boo\"'s attack.",
+        "Online, Rings on the course respawn in 0.5 seconds, so it is easy to stay at 100. (theta kappa on YouTube)",
         "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps."
       ],
       "jp": [
         "リング数に応じた速度の増加量を表します。",
         "「スリップストリーム」・「リングゲットダッシュ」と共に適用される効果です。ただし、ブーストやダッシュパネルなどは別途適用されます。",
         "「スピンダウン」とは、被弾時にスピンしながら速度が大幅に減速する現象です。主にリング0個での被弾、または「キングブーブ」の攻撃を受けた際に発生します。",
+        "オンラインではコース上のリングが0.5秒で復活するため、100枚を保ちやすいです。(YouTube · theta kappa)",
         "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。"
       ],
       "kr": [
         "링 개수에 따른 속도 증가량을 나타냅니다.",
         "슬립스트림·링 획득 대시와 함께 적용되는 효과입니다. 단, 부스트와 대시 패널 등은 별도로 적용됩니다.",
         "'스핀 다운'은 피격 시 스핀하며 속도가 크게 줄어드는 현상입니다. 주로 링 0개 상태에서 피격되거나 「킹 부부」의 공격을 맞았을 때 발생합니다.",
+        "온라인에서는 코스 위의 링이 0.5초 만에 다시 나타나 100개를 유지하기 쉽습니다. (YouTube · theta kappa)",
         "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다."
       ]
     }
@@ -481,30 +742,47 @@
     },
     "notes": {
       "en": [
-        "Indicates the maximum Additional Speed from ring count + Slipstream + Ring Gain Boost. Boosts are calculated separately.",
-        "The Speed stat and drift speed correction are Base Speed, so they are not affected by this cap and are added separately.",
+        "Indicates the maximum Additional Speed from ring count + Slipstream + Ring Gain Boost + drift speed correction. Boosts are calculated separately.",
+        "With Speed 100 this cap equals 224km/h. During a boost the total speed cap rises to 254km/h. While drifting, the cap drops for every type except Handling (see 'Speed cap while drifting').",
         "Since v1.2.0, a stealth patch has raised the Additional Speed cap by +20km/h.",
         "The bug that gave only the Power Type a higher cap (+48km/h) was fixed in v2.0.0, so all types now share +38km/h.",
-        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps.",
-        "Based on the Speed Document by Yoshister."
+        "Based on Sonic Speed. Higher speed modes have smaller speed increases and lower caps."
       ],
       "jp": [
-        "リング数による速度増加 ＋ スリップストリーム ＋ リングゲットダッシュで得られる最大の追加速度を表します。ブーストは別途計算されます。",
-        "スピードのパラメータとドリフト中の速度補正は「基本速度」のため、この上限の影響を受けず、別途加算されます。",
+        "リング数による速度増加 ＋ スリップストリーム ＋ リングゲットダッシュ ＋ ドリフト中の速度補正で得られる最大の追加速度を表します。ブーストは別途計算されます。",
+        "スピード100ならこの上限は224km/hにあたり、ブースト中は全体の速度上限が254km/hまで上がります。ドリフト中はハンドリング以外のタイプで上限が下がります。（「ドリフト中の速度上限」参照）",
         "v1.2.0以降、サイレント修正により追加速度の上限が+20km/h増加しました。",
         "パワータイプのみ上限が+48km/hと高かった不具合がv2.0.0で修正され、すべてのタイプが+38km/hで同じになりました。",
-        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。",
-        "Speed Document by Yoshister を基準としています。"
+        "「ソニックスピード」基準です。速度モードが高いほど、速度増加量と上限は小さくなります。"
       ],
       "kr": [
-        "링 개수에 따른 속도 증가 + 슬립스트림 + 링 획득 대시로 얻을 수 있는 최대 추가 속도를 나타냅니다. 부스트는 별도로 계산됩니다.",
-        "스피드 파라미터와 드리프트 중 속도 보정은 '기본 속도'이므로, 이 상한의 영향을 받지 않고 별도로 더해집니다.",
+        "링 개수에 따른 속도 증가 + 슬립스트림 + 링 획득 대시 + 드리프트 중 속도 보정으로 얻을 수 있는 최대 추가 속도를 나타냅니다. 부스트는 별도로 계산됩니다.",
+        "스피드 100이면 이 상한은 224km/h에 해당하고, 부스트 중에는 전체 속도 상한이 254km/h까지 오릅니다. 드리프트 중에는 핸들링을 제외한 타입의 상한이 낮아집니다. ('드리프트 중 속도 상한' 참고)",
         "v1.2.0 이후 잠수함 패치로 추가 속도 상한이 +20km/h 증가했습니다.",
         "파워 타입만 상한이 +48km/h로 더 높았던 오류가 v2.0.0에서 수정되어, 모든 타입이 +38km/h로 같아졌습니다.",
-        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다.",
-        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
+        "소닉 스피드 기준입니다. 속도 모드가 높을수록 속도 증가량과 상한이 작아집니다."
       ]
-    }
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=117"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
   },
   "driftSpeedCorrection": {
     "sectionTitle": {
@@ -522,25 +800,25 @@
     "columns": {
       "en": ["Machine type", "Speed effect (normal)", "Speed effect (during boost)"],
       "jp": ["マシンタイプ", "速度効果（通常）", "速度効果（ブースト中）"],
-      "kr": ["머신 타입", "속도 증가 효과 (노멀)", "속도 증가 효과 (부스트 중)"]
+      "kr": ["머신 타입", "속도 증가 효과 (평소)", "속도 증가 효과 (부스트 중)"]
     },
     "rows": {
       "en": [
         ["Handling", "+2km/h", "+4km/h"],
-        ["Acceleration, Boost", "+0.5km/h", "+2km/h"],
-        ["Speed", "0", "+2km/h"],
+        ["Acceleration, Boost", "+0.5km/h", "+2.5km/h"],
+        ["Speed", "±0", "+2km/h"],
         ["Power", "-4km/h", "-2km/h"]
       ],
       "jp": [
         ["ハンドリング", "+2km/h", "+4km/h"],
-        ["アクセル・ダッシュ", "+0.5km/h", "+2km/h"],
-        ["スピード", "0", "+2km/h"],
+        ["アクセル・ダッシュ", "+0.5km/h", "+2.5km/h"],
+        ["スピード", "±0", "+2km/h"],
         ["パワー", "-4km/h", "-2km/h"]
       ],
       "kr": [
         ["핸들링", "+2km/h", "+4km/h"],
-        ["액셀, 대시", "+0.5km/h", "+2km/h"],
-        ["스피드", "0", "+2km/h"],
+        ["액셀, 대시", "+0.5km/h", "+2.5km/h"],
+        ["스피드", "±0", "+2km/h"],
         ["파워", "-4km/h", "-2km/h"]
       ]
     },
@@ -548,17 +826,106 @@
       "en": [
         "Only Power Type is slowed during drift.",
         "Values apply to ground (car) form only; not applied in air/water modes.",
-        "Drift speed correction is Base Speed, so it is not affected by the Additional Speed cap or the boost cap."
+        "Drift speed correction is Additional Speed (Passive), so it counts toward the Additional Speed cap.",
+        "The Speed Document lists +2km/h for Acceleration and Boost during a boost."
       ],
       "jp": [
         "ドリフト中はパワーマシンのみ減速が発生します。",
         "数値は地上型（車型）のみに適用され、空中・水上フォームには適用されません。",
-        "ドリフト中の速度補正は「基本速度」のため、追加速度の上限やブーストの上限の影響を受けません。"
+        "ドリフト中の速度補正は「追加速度（パッシブ）」扱いのため、追加速度の上限に含まれます。",
+        "Speed Documentでは、アクセル・ダッシュのブースト中の値を+2km/hとしています。"
       ],
       "kr": [
         "드리프트 중 파워 타입 머신만 감속이 발생합니다.",
         "위 수치는 지상 모드(자동차형)에만 적용되며, 비행/수상 모드에는 적용되지 않습니다.",
-        "드리프트 중 속도 보정은 '기본 속도'이므로, 추가 속도 상한과 부스트 상한의 영향을 받지 않습니다."
+        "드리프트 중 속도 보정은 '추가 속도(패시브)'로 취급되어 추가 속도 상한에 포함됩니다.",
+        "스피드 문서에서는 액셀·대시의 부스트 중 값을 +2km/h로 봅니다."
+      ]
+    }
+  },
+  "driftSpeedCap": {
+    "title": {
+      "en": "Speed cap while drifting (Sonic Speed)",
+      "jp": "ドリフト中の速度上限（ソニックスピード）",
+      "kr": "드리프트 중 속도 상한 (소닉 스피드)"
+    },
+    "columns": {
+      "en": ["Machine type", "Cap (normal)", "Cap (during boost)"],
+      "jp": ["マシンタイプ", "上限（通常）", "上限（ブースト中）"],
+      "kr": ["머신 타입", "상한 (평소)", "상한 (부스트 중)"]
+    },
+    "rows": {
+      "en": [
+        ["Handling", "224km/h", "254km/h"],
+        ["Boost", "220km/h", "250km/h"],
+        ["Speed, Acceleration, Power", "217km/h", "247km/h"]
+      ],
+      "jp": [
+        ["ハンドリング", "224km/h", "254km/h"],
+        ["ダッシュ", "220km/h", "250km/h"],
+        ["スピード・アクセル・パワー", "217km/h", "247km/h"]
+      ],
+      "kr": [
+        ["핸들링", "224km/h", "254km/h"],
+        ["대시", "220km/h", "250km/h"],
+        ["스피드, 액셀, 파워", "217km/h", "247km/h"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Only Handling keeps the full cap while drifting. The difference is easiest to notice in a Slipstream.",
+        "Cornering without drifting avoids the lower cap."
+      ],
+      "jp": [
+        "ドリフト中も上限が下がらないのはハンドリングだけです。差はスリップストリーム中に出やすいです。",
+        "ドリフトせずに曲がれば、上限の低下を避けられます。"
+      ],
+      "kr": [
+        "드리프트 중에도 상한이 그대로인 타입은 핸들링뿐입니다. 차이는 슬립스트림 중에 잘 드러납니다.",
+        "드리프트 없이 코너를 돌면 상한이 낮아지는 것을 피할 수 있습니다."
+      ]
+    }
+  },
+  "driftSpeedCorrectionGroup": {
+    "title": {
+      "en": "Group Speed",
+      "jp": "グループスピード",
+      "kr": "그룹 스피드"
+    },
+    "columns": {
+      "en": ["Machine type", "Speed effect (normal)", "Speed effect (during boost)"],
+      "jp": ["マシンタイプ", "速度効果（通常）", "速度効果（ブースト中）"],
+      "kr": ["머신 타입", "속도 증가 효과 (평소)", "속도 증가 효과 (부스트 중)"]
+    },
+    "rows": {
+      "en": [
+        ["Handling", "+8km/h", "+4km/h"],
+        ["Boost", "+7km/h", "+3km/h"],
+        ["Speed, Acceleration", "+6km/h", "+2km/h"],
+        ["Power", "+4km/h", "±0"]
+      ],
+      "jp": [
+        ["ハンドリング", "+8km/h", "+4km/h"],
+        ["ダッシュ", "+7km/h", "+3km/h"],
+        ["スピード・アクセル", "+6km/h", "+2km/h"],
+        ["パワー", "+4km/h", "±0"]
+      ],
+      "kr": [
+        ["핸들링", "+8km/h", "+4km/h"],
+        ["대시", "+7km/h", "+3km/h"],
+        ["스피드, 액셀", "+6km/h", "+2km/h"],
+        ["파워", "+4km/h", "±0"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Every type speeds up while drifting, but the bonus shrinks during a boost."
+      ],
+      "jp": [
+        "ドリフト中は全タイプで速度が上がりますが、ブースト中は上がり幅が小さくなります。"
+      ],
+      "kr": [
+        "드리프트 중에는 모든 타입의 속도가 오르지만, 부스트 중에는 증가 폭이 줄어듭니다."
       ]
     }
   },
@@ -569,53 +936,73 @@
       "kr": "슈퍼 소닉 스피드"
     },
     "columns": {
-      "en": ["Machine type", "Speed effect (normal)", "Speed effect (during boost)"],
-      "jp": ["マシンタイプ", "速度効果（通常）", "速度効果（ブースト中）"],
-      "kr": ["머신 타입", "속도 증가 효과 (노멀)", "속도 증가 효과 (부스트 중)"]
+      "en": ["Machine type", "Under 100 rings (normal / during boost)", "100 rings or more (normal / during boost)"],
+      "jp": ["マシンタイプ", "リング100枚未満（通常 / ブースト中）", "リング100枚以上（通常 / ブースト中）"],
+      "kr": ["머신 타입", "링 100개 미만 (평소 / 부스트 중)", "링 100개 이상 (평소 / 부스트 중)"]
     },
     "rows": {
       "en": [
-        ["Handling", "+2km/h", "0"],
-        ["Acceleration", "-4km/h", "-2km/h"],
-        ["Boost", "-2km/h?", "0?"],
-        ["Speed", "-4km/h", "-2km/h"],
-        ["Power", "-4km/h", "-3km/h"]
+        ["Handling", "+2 / +4km/h", "±0 / ±0"],
+        ["Boost", "-4 / -4km/h", "-2 / -1km/h"],
+        ["Acceleration", "-7 / -6km/h", "-4 / -2km/h"],
+        ["Speed", "-8 / -6km/h", "-4 / -2km/h"],
+        ["Power", "-11 / -7km/h", "-7 / -3km/h"]
       ],
       "jp": [
-        ["ハンドリング", "+2km/h", "0"],
-        ["アクセル", "-4km/h", "-2km/h"],
-        ["ダッシュ", "-2km/h?", "0?"],
-        ["スピード", "-4km/h", "-2km/h"],
-        ["パワー", "-4km/h", "-3km/h"]
+        ["ハンドリング", "+2 / +4km/h", "±0 / ±0"],
+        ["ダッシュ", "-4 / -4km/h", "-2 / -1km/h"],
+        ["アクセル", "-7 / -6km/h", "-4 / -2km/h"],
+        ["スピード", "-8 / -6km/h", "-4 / -2km/h"],
+        ["パワー", "-11 / -7km/h", "-7 / -3km/h"]
       ],
       "kr": [
-        ["핸들링", "+2km/h", "0"],
-        ["액셀", "-4km/h", "-2km/h"],
-        ["대시", "-2km/h?", "0?"],
-        ["스피드", "-4km/h", "-2km/h"],
-        ["파워", "-4km/h", "-3km/h"]
+        ["핸들링", "+2 / +4km/h", "±0 / ±0"],
+        ["대시", "-4 / -4km/h", "-2 / -1km/h"],
+        ["액셀", "-7 / -6km/h", "-4 / -2km/h"],
+        ["스피드", "-8 / -6km/h", "-4 / -2km/h"],
+        ["파워", "-11 / -7km/h", "-7 / -3km/h"]
       ]
     },
     "notes": {
       "en": [
         "All types except Handling are slowed during drift.",
         "Values apply to ground (car) form only; not applied in air/water modes.",
-        "Values marked with ? (Boost Type) have not been verified yet.",
+        "With 100 rings or more the slowdown is smaller, and Handling becomes ±0.",
         "In Super Sonic Speed, speed tends to drop further the longer you drift, so Handling machines have the advantage."
       ],
       "jp": [
         "ドリフト中はハンドリングマシン以外のすべてのマシンで減速が発生します。",
         "数値は地上型（車型）のみに適用され、空中・水上フォームには適用されません。",
-        "?が付いた数値（ダッシュタイプ）はまだ確認されていない値です。",
+        "リング100枚以上では下がり幅が抑えられ、ハンドリングは±0になります。",
         "スーパーソニックスピードでは、ドリフトを長く続けるほど速度がさらに落ちる傾向があるため、ハンドリングマシンが有利です。"
       ],
       "kr": [
         "드리프트 중 핸들링 타입을 제외한 모든 머신에서 감속이 발생합니다.",
         "위 수치는 지상 모드(자동차형)에만 적용되며, 비행/수상 모드에는 적용되지 않습니다.",
-        "?가 붙은 수치(대시 타입)는 아직 확인되지 않은 값입니다.",
+        "링이 100개 이상이면 감속 폭이 줄어들고, 핸들링은 ±0이 됩니다.",
         "슈퍼 소닉 스피드에서는 드리프트를 오래 할수록 속도가 더 떨어지는 경향이 있어, 핸들링 머신이 유리합니다."
       ]
-    }
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=507"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
   },
   "driftBoostAirTrick": {
     "sectionTitle": {
@@ -637,48 +1024,45 @@
     },
     "rows": {
       "en": [
-        ["Lv1", "+20km/h (0.12 sec)"],
-        ["Lv2", "+25km/h (1.75 sec)"],
-        ["Lv3", "+25km/h (3.5 sec)"],
-        ["Lv4", "+25km/h (4 sec)"]
+        ["Lv1", "+20km/h (0.6 sec)"],
+        ["Lv2", "+25km/h (1.8 sec)"],
+        ["Lv3", "+25km/h (3.6 sec)"],
+        ["Lv4", "+25km/h (4.2 sec)"]
       ],
       "jp": [
-        ["Lv1", "+20km/h (0.12 秒)"],
-        ["Lv2", "+25km/h (1.75 秒)"],
-        ["Lv3", "+25km/h (3.5 秒)"],
-        ["Lv4", "+25km/h (4 秒)"]
+        ["Lv1", "+20km/h (0.6 秒)"],
+        ["Lv2", "+25km/h (1.8 秒)"],
+        ["Lv3", "+25km/h (3.6 秒)"],
+        ["Lv4", "+25km/h (4.2 秒)"]
       ],
       "kr": [
-        ["Lv1", "+20km/h (0.12초)"],
-        ["Lv2", "+25km/h (1.75초)"],
-        ["Lv3", "+25km/h (3.5초)"],
-        ["Lv4", "+25km/h (4초)"]
+        ["Lv1", "+20km/h (0.6초)"],
+        ["Lv2", "+25km/h (1.8초)"],
+        ["Lv3", "+25km/h (3.6초)"],
+        ["Lv4", "+25km/h (4.2초)"]
       ]
     },
     "notes": {
       "en": [
         "Indicates the speed increase and duration of the boost from drift charging.",
         "The duration of the boost varies depending on the level.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
+        "In the Speed Document, duration means the time spent at the top speed gained: 0.12 / 1.75 / 3.5 / 4 seconds for Lv1 to Lv4.",
         "The Lv4 boost can be used by equipping the 'Ultimate Charge', 'Boundless Charge' or 'Lv4 Quick Charge' gadget or during Drift Charge Frenzy Time (Crossworlds Frenzy Time).",
-        "In Water Form, it changes to a 'Charge Jump Boost,' and the jump height increases depending on the level.",
-        "Based on the Speed Document by Yoshister."
+        "In Water Form, it changes to a 'Charge Jump Boost,' and the jump height increases depending on the level."
       ],
       "jp": [
         "ドリフトチャージによるブーストの速度増加と持続時間を表します。",
         "ブーストの持続時間はレベルによって異なります。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
+        "Speed Documentでは、最高速度を維持する時間を基準にLv1〜Lv4を0.12 / 1.75 / 3.5 / 4秒としています。",
         "Lv4チャージダッシュは、ガジェット「アルティメットチャージ」・「サイクロンチャージダッシュ」・「フォースファストチャージ」を装備するか、ドリフトチャージフィーバータイム(クロスワールドフィーバータイム)中に使用可能です。",
-        "水上フォームでは「チャージジャンプブースト」に変化し、レベルに応じてジャンプする高さが増加します。",
-        "Speed Document by Yoshister を基準としています。"
+        "水上フォームでは「チャージジャンプブースト」に変化し、レベルに応じてジャンプする高さが増加します。"
       ],
       "kr": [
         "드리프트 차지로 얻는 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "부스트의 지속 시간은 레벨에 따라 다릅니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
+        "스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 Lv1~Lv4를 0.12 / 1.75 / 3.5 / 4초로 봅니다.",
         "Lv4 부스트는 가젯 「얼티밋 차지」·「사이클론 차지 대시」·「포스 패스트 차지」를 장착하거나, 드리프트 차지 피버 타임(크로스월드 피버 타임)에서 사용할 수 있습니다.",
-        "수상 모드에서는 「차지 점프 부스트」로 바뀌며, 레벨에 따라 점프 높이가 증가합니다.",
-        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
+        "수상 모드에서는 「차지 점프 부스트」로 바뀌며, 레벨에 따라 점프 높이가 증가합니다."
       ]
     }
   },
@@ -695,22 +1079,22 @@
     },
     "rows": {
       "en": [
-        ["Lv1", "+20km/h (0.12 sec)"],
-        ["Lv2", "+25km/h (0.5 sec)"],
-        ["Lv3", "+25km/h (2 sec)"],
-        ["Lv4", "+25km/h (4 sec)"]
+        ["Lv1", "+20km/h (0.6 sec)"],
+        ["Lv2", "+25km/h (1.4 sec)"],
+        ["Lv3", "+25km/h (2.4 sec, up to 4.2 sec)"],
+        ["Lv4", "+25km/h (4.4 sec)"]
       ],
       "jp": [
-        ["Lv1", "+20km/h (0.12 秒)"],
-        ["Lv2", "+25km/h (0.5 秒)"],
-        ["Lv3", "+25km/h (2 秒)"],
-        ["Lv4", "+25km/h (4 秒)"]
+        ["Lv1", "+20km/h (0.6 秒)"],
+        ["Lv2", "+25km/h (1.4 秒)"],
+        ["Lv3", "+25km/h (2.4 秒、最大4.2 秒)"],
+        ["Lv4", "+25km/h (4.4 秒)"]
       ],
       "kr": [
-        ["Lv1", "+20km/h (0.12초)"],
-        ["Lv2", "+25km/h (0.5초)"],
-        ["Lv3", "+25km/h (2초)"],
-        ["Lv4", "+25km/h (4초)"]
+        ["Lv1", "+20km/h (0.6초)"],
+        ["Lv2", "+25km/h (1.4초)"],
+        ["Lv3", "+25km/h (2.4초, 최대 4.2초)"],
+        ["Lv4", "+25km/h (4.4초)"]
       ]
     },
     "notes": {
@@ -718,24 +1102,389 @@
         "Indicates the speed increase and duration of the Air Trick Boost.",
         "The Air Trick Boost has a total of 4 stages, and the speed increase and duration increase depending on the level.",
         "The Lv4 Air Trick Boost can be used by equipping the 'Ultimate Air Trick' gadget.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
-        "Based on the Speed Document by Yoshister."
+        "In the Speed Document, duration means the time spent at the top speed gained: 0.12 / 0.5 / 2 / 4 seconds for Lv1 to Lv4.",
+        "From the 3rd Air Trick on, each extra trick makes the Lv3 boost last 0.1 seconds longer, up to 4.2 seconds."
       ],
       "jp": [
         "エアトリックブーストの速度増加と持続時間を表します。",
         "エアトリックブーストは全4段階があり、レベルに応じて速度増加と持続時間が増加します。",
         "Lv4のエアトリックブーストは、ガジェット「アルティメットエアトリック」を装着すると使用可能です。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
-        "Speed Document by Yoshister を基準としています。"
+        "Speed Documentでは、最高速度を維持する時間を基準にLv1〜Lv4を0.12 / 0.5 / 2 / 4秒としています。",
+        "エアトリック3回以降は、1回増えるごとにLv3の持続時間が0.1秒ずつ伸び、最大4.2秒になります。"
       ],
       "kr": [
         "에어 트릭 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "에어 트릭 부스트는 총 4단계로 나뉘며, 레벨에 따라 속도 증가량과 지속 시간이 커집니다.",
         "Lv4 에어 트릭 부스트는 가젯 「얼티밋 에어 트릭」을 장착하면 사용할 수 있습니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
-        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
+        "스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 Lv1~Lv4를 0.12 / 0.5 / 2 / 4초로 봅니다.",
+        "에어 트릭 3회 이후에는 1회 늘 때마다 Lv3의 지속 시간이 0.1초씩 늘어나 최대 4.2초가 됩니다."
       ]
     }
+  },
+  "spinDashBoost": {
+    "title": {
+      "en": "Spin Dash Kit Charge Boost duration",
+      "jp": "スピンダッシュキットのチャージダッシュ持続時間",
+      "kr": "스핀 대시 키트 차지 대시 지속 시간"
+    },
+    "columns": {
+      "en": ["Drift charge level", "Released on land", "Released on water / in the air"],
+      "jp": ["ドリフトチャージレベル", "陸上で解放", "水上・空中で解放"],
+      "kr": ["드리프트 차지 레벨", "지상에서 해제", "수상·공중에서 해제"]
+    },
+    "rows": {
+      "en": [
+        ["Lv1", "3 sec", "-"],
+        ["Lv2", "9 sec", "6.5 sec"],
+        ["Lv3", "18 sec", "11 sec"],
+        ["Lv4", "21 sec", "21 sec"]
+      ],
+      "jp": [
+        ["Lv1", "3 秒", "-"],
+        ["Lv2", "9 秒", "6.5 秒"],
+        ["Lv3", "18 秒", "11 秒"],
+        ["Lv4", "21 秒", "21 秒"]
+      ],
+      "kr": [
+        ["Lv1", "3초", "-"],
+        ["Lv2", "9초", "6.5초"],
+        ["Lv3", "18초", "11초"],
+        ["Lv4", "21초", "21초"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Time left on the boost carries over when you transform, so releasing Lv3 on land right before transforming keeps the full 18 seconds.",
+        "Stacking Lv3 three times reaches 240km/h without a Slipstream. (Speed 100, 100 rings)",
+        "The source does not list a Lv1 value for water or air."
+      ],
+      "jp": [
+        "発動後に変形しても残り時間は維持されます。変形直前に陸上でLv3を解放すれば、18秒をそのまま使えます。",
+        "Lv3を3回重ねると、スリップストリームなしでも240km/hに届きます。（スピード100・リング100枚）",
+        "水上・空中のLv1の値は出典に記載がありません。"
+      ],
+      "kr": [
+        "발동 후 변신해도 남은 시간이 유지됩니다. 변신 직전 지상에서 Lv3를 해제하면 18초를 그대로 쓸 수 있습니다.",
+        "Lv3를 3번 겹치면 슬립스트림 없이도 240km/h에 도달합니다. (스피드 100 · 링 100개)",
+        "수상·공중의 Lv1 값은 출처에 나와 있지 않습니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=144"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
+  },
+  "driftChargeTime": {
+    "sectionTitle": {
+      "en": "Drift charge time",
+      "jp": "ドリフトチャージ時間",
+      "kr": "드리프트 차지 시간"
+    }
+  },
+  "chargeTimeByStat": {
+    "title": {
+      "en": "By Boost stat",
+      "jp": "ダッシュのパラメータ別",
+      "kr": "대시 파라미터별"
+    },
+    "stackedBars": {
+      "unit": {
+        "en": "s",
+        "jp": "秒",
+        "kr": "초"
+      },
+      "labelWithColumn": true
+    },
+    "columns": {
+      "en": ["Boost", "To Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "Total"],
+      "jp": ["ダッシュ", "～Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "合計"],
+      "kr": ["대시", "~Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "합계"]
+    },
+    "rows": {
+      "en": [
+        ["20", "1.15", "1.19", "1.36", "3.7"],
+        ["40", "1.04", "1.14", "1.23", "3.4"],
+        ["60", "0.94", "1.08", "1.09", "3.1"],
+        ["88", "0.80", "1.00", "0.90", "2.7"]
+      ],
+      "jp": [
+        ["20", "1.15", "1.19", "1.36", "3.7"],
+        ["40", "1.04", "1.14", "1.23", "3.4"],
+        ["60", "0.94", "1.08", "1.09", "3.1"],
+        ["88", "0.80", "1.00", "0.90", "2.7"]
+      ],
+      "kr": [
+        ["20", "1.15", "1.19", "1.36", "3.7"],
+        ["40", "1.04", "1.14", "1.23", "3.4"],
+        ["60", "0.94", "1.08", "1.09", "3.1"],
+        ["88", "0.80", "1.00", "0.90", "2.7"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "Shortest time with the stick held straight inward, without gadgets.",
+        "The Boost stat stops at 88. The Lv1 → Lv2 step shrinks the least."
+      ],
+      "jp": [
+        "ガジェットなしで、スティックを内側真横に入れたときの最短時間です。",
+        "ダッシュは88で頭打ちになります。Lv1→Lv2の区間は最も縮みにくいです。"
+      ],
+      "kr": [
+        "가젯 없이 스틱을 안쪽(바로 옆)으로 넣었을 때의 최단 시간입니다.",
+        "대시는 88에서 멈춥니다. Lv1 → Lv2 구간이 가장 적게 줄어듭니다."
+      ]
+    }
+  },
+  "chargeTimeByGadget": {
+    "title": {
+      "en": "By gadget setup (Boost 88)",
+      "jp": "ガジェット構成別（ダッシュ88）",
+      "kr": "가젯 구성별 (대시 88)"
+    },
+    "stackedBars": {
+      "unit": {
+        "en": "s",
+        "jp": "秒",
+        "kr": "초"
+      },
+      "groups": {
+        "en": [
+          "",
+          "1 slot",
+          "1 slot",
+          "1 slot",
+          "2 slots",
+          "2 slots",
+          "3 slots",
+          "3 slots",
+          "3 slots"
+        ],
+        "jp": [
+          "",
+          "1スロット",
+          "1スロット",
+          "1スロット",
+          "2スロット",
+          "2スロット",
+          "3スロット",
+          "3スロット",
+          "3スロット"
+        ],
+        "kr": [
+          "",
+          "1슬롯",
+          "1슬롯",
+          "1슬롯",
+          "2슬롯",
+          "2슬롯",
+          "3슬롯",
+          "3슬롯",
+          "3슬롯"
+        ]
+      },
+      "images": [
+        [],
+        ["gadget_121.png"],
+        ["gadget_027.png"],
+        ["gadget_028.png"],
+        ["gadget_027.png", "gadget_028.png"],
+        ["gadget_031.png"],
+        ["gadget_076.png"],
+        ["gadget_136.png"],
+        ["gadget_031.png", "gadget_027.png"]
+      ]
+    },
+    "columns": {
+      "en": ["Gadgets", "To Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "Total"],
+      "jp": ["ガジェット構成", "～Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "合計"],
+      "kr": ["가젯 구성", "~Lv1", "Lv1 → Lv2", "Lv2 → Lv3", "합계"]
+    },
+    "rows": {
+      "en": [
+        ["None", "0.80", "1.00", "0.90", "2.70"],
+        ["Mini Lv1 Quick Charge", "0.67", "1.00", "0.90", "2.57"],
+        ["Lv2 Quick Charge", "0.80", "0.67", "0.90", "2.37"],
+        ["Lv3 Quick Charge", "0.80", "1.00", "0.60", "2.40"],
+        ["Lv2 + Lv3 Quick Charge", "0.80", "0.67", "0.60", "2.07"],
+        ["Technical Drift", "0.62", "0.77", "0.69", "2.08"],
+        ["Drift Charge Kit", "0.47", "0.67", "0.90", "2.04"],
+        ["Drift Charge Kit 2", "0.67", "0.67", "0.60", "1.93"],
+        ["Technical Drift + Lv2 Quick Charge", "0.62", "0.56", "0.69", "1.86"]
+      ],
+      "jp": [
+        ["装備なし", "0.80", "1.00", "0.90", "2.70"],
+        ["ファーストファストチャージミニ", "0.67", "1.00", "0.90", "2.57"],
+        ["セカンドファストチャージ", "0.80", "0.67", "0.90", "2.37"],
+        ["サードファストチャージ", "0.80", "1.00", "0.60", "2.40"],
+        ["セカンド＋サードファストチャージ", "0.80", "0.67", "0.60", "2.07"],
+        ["テクニカルドリフト", "0.62", "0.77", "0.69", "2.08"],
+        ["ドリフトチャージ短縮キット", "0.47", "0.67", "0.90", "2.04"],
+        ["ドリフトチャージ短縮キット2", "0.67", "0.67", "0.60", "1.93"],
+        ["テクニカルドリフト＋セカンドファストチャージ", "0.62", "0.56", "0.69", "1.86"]
+      ],
+      "kr": [
+        ["장착 없음", "0.80", "1.00", "0.90", "2.70"],
+        ["퍼스트 패스트 차지 미니", "0.67", "1.00", "0.90", "2.57"],
+        ["세컨드 패스트 차지", "0.80", "0.67", "0.90", "2.37"],
+        ["서드 패스트 차지", "0.80", "1.00", "0.60", "2.40"],
+        ["세컨드 + 서드 패스트 차지", "0.80", "0.67", "0.60", "2.07"],
+        ["테크니컬 드리프트", "0.62", "0.77", "0.69", "2.08"],
+        ["드리프트 차지 단축 키트", "0.47", "0.67", "0.90", "2.04"],
+        ["드리프트 차지 단축 키트 2", "0.67", "0.67", "0.60", "1.93"],
+        ["테크니컬 드리프트 + 세컨드 패스트 차지", "0.62", "0.56", "0.69", "1.86"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "With 1 slot, Lv2 Quick Charge is fastest because it shortens the longest step.",
+        "With 2 slots the total is almost the same, but Technical Drift reaches Lv1 and Lv2 sooner.",
+        "Technical Drift makes the machine slide more on land, and it has no effect in the air or on water."
+      ],
+      "jp": [
+        "1スロットでは、最も長い区間を縮めるセカンドファストチャージが最短です。",
+        "2スロットは合計がほぼ同じですが、Lv1とLv2に早く届くのはテクニカルドリフトです。",
+        "テクニカルドリフトは陸上で滑りやすくなり、空中・水上では効果がありません。"
+      ],
+      "kr": [
+        "1슬롯에서는 가장 긴 구간을 줄이는 세컨드 패스트 차지가 가장 빠릅니다.",
+        "2슬롯은 합계가 거의 같지만, Lv1과 Lv2에 먼저 도달하는 쪽은 테크니컬 드리프트입니다.",
+        "테크니컬 드리프트는 지상에서 더 미끄러지고, 공중·수상에서는 효과가 없습니다."
+      ]
+    }
+  },
+  "chargeGadgetEffect": {
+    "title": {
+      "en": "Charge gadget effects",
+      "jp": "チャージ短縮ガジェットの効果",
+      "kr": "차지 단축 가젯 효과"
+    },
+    "columns": {
+      "en": ["Gadget", "Charge speed", "Time saved", "Applies to"],
+      "jp": ["ガジェット", "速さ", "短縮率", "対象"],
+      "kr": ["가젯", "차지 속도", "단축률", "적용 구간"]
+    },
+    "rows": {
+      "en": [
+        ["Mini Lv1 Quick Charge", "1.2x", "About 17%", "To Lv1"],
+        ["Lv2 Quick Charge", "1.5x", "About 33%", "Lv1 → Lv2"],
+        ["Lv3 Quick Charge", "1.5x", "About 33%", "Lv2 → Lv3"],
+        ["Technical Drift", "1.3x", "About 23%", "All levels, land only"],
+        ["Friction Drift", "1.7x", "About 41%", "All levels, -10km/h while drifting"],
+        ["Brake Charge", "4x", "About 75%", "While braking"],
+        ["Air Drift Mobility UP", "1.7x", "About 41%", "Flight Form"],
+        ["Charge Jump Mobility UP", "1.7x", "About 41%", "Water Form"]
+      ],
+      "jp": [
+        ["ファーストファストチャージミニ", "1.2倍", "約17%", "～Lv1"],
+        ["セカンドファストチャージ", "1.5倍", "約33%", "Lv1 → Lv2"],
+        ["サードファストチャージ", "1.5倍", "約33%", "Lv2 → Lv3"],
+        ["テクニカルドリフト", "1.3倍", "約23%", "全段階、陸上のみ"],
+        ["フリクションドリフト", "1.7倍", "約41%", "全段階、ドリフト中-10km/h"],
+        ["ブレーキチャージ", "4倍", "約75%", "ブレーキ中"],
+        ["空中ドリフト自由度アップ", "1.7倍", "約41%", "飛行フォーム"],
+        ["チャージジャンプ自由度アップ", "1.7倍", "約41%", "水上フォーム"]
+      ],
+      "kr": [
+        ["퍼스트 패스트 차지 미니", "1.2배", "약 17%", "~Lv1"],
+        ["세컨드 패스트 차지", "1.5배", "약 33%", "Lv1 → Lv2"],
+        ["서드 패스트 차지", "1.5배", "약 33%", "Lv2 → Lv3"],
+        ["테크니컬 드리프트", "1.3배", "약 23%", "전 단계, 지상 한정"],
+        ["프릭션 드리프트", "1.7배", "약 41%", "전 단계, 드리프트 중 -10km/h"],
+        ["브레이크 차지", "4배", "약 75%", "브레이크 중"],
+        ["공중 드리프트 자유도 UP", "1.7배", "약 41%", "비행 모드"],
+        ["차지 점프 자유도 UP", "1.7배", "약 41%", "수상 모드"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "When gadgets are stacked, their speed bonuses are added. (1.3x and 1.5x become 1 + 0.3 + 0.5 = 1.8x)"
+      ],
+      "jp": [
+        "重ねると速さの増加分が足されます。（1.3倍と1.5倍なら 1＋0.3＋0.5＝1.8倍）"
+      ],
+      "kr": [
+        "겹치면 속도 증가분이 더해집니다. (1.3배와 1.5배라면 1 + 0.3 + 0.5 = 1.8배)"
+      ]
+    }
+  },
+  "chargeTimeByStick": {
+    "title": {
+      "en": "Charge time by stick direction",
+      "jp": "スティックの向き別の溜め時間",
+      "kr": "스틱 방향별 차지 시간"
+    },
+    "columns": {
+      "en": ["Machine type", "Straight inward", "Neutral", "Straight outward"],
+      "jp": ["マシンタイプ", "内側真横", "ニュートラル", "外側真横"],
+      "kr": ["머신 타입", "안쪽 (바로 옆)", "중립", "바깥쪽 (바로 옆)"]
+    },
+    "rows": {
+      "en": [
+        ["Handling", "1x", "1.25x", "3.3x"],
+        ["Boost", "1x", "1.3x", "3.3x"],
+        ["Speed", "1x", "1.4x", "3.3x"],
+        ["Acceleration", "1x", "1.6x", "3.3x"],
+        ["Power", "1x", "1.7x", "3.3x"]
+      ],
+      "jp": [
+        ["ハンドリング", "1倍", "1.25倍", "3.3倍"],
+        ["ダッシュ", "1倍", "1.3倍", "3.3倍"],
+        ["スピード", "1倍", "1.4倍", "3.3倍"],
+        ["アクセル", "1倍", "1.6倍", "3.3倍"],
+        ["パワー", "1倍", "1.7倍", "3.3倍"]
+      ],
+      "kr": [
+        ["핸들링", "1배", "1.25배", "3.3배"],
+        ["대시", "1배", "1.3배", "3.3배"],
+        ["스피드", "1배", "1.4배", "3.3배"],
+        ["액셀", "1배", "1.6배", "3.3배"],
+        ["파워", "1배", "1.7배", "3.3배"]
+      ]
+    },
+    "notes": {
+      "en": [
+        "A lower number charges faster. Straight inward and straight outward are the same for every type.",
+        "Diagonally inward is about 1.1x, so there is almost no loss.",
+        "With the Spin Dash Kit, stick direction does not matter."
+      ],
+      "jp": [
+        "数字が小さいほど早く溜まります。内側真横と外側真横は全タイプ共通です。",
+        "内側への斜め入力は約1.1倍で、ほとんどロスがありません。",
+        "スピンダッシュキットでは、スティックの向きは影響しません。"
+      ],
+      "kr": [
+        "숫자가 작을수록 빨리 모입니다. 안쪽·바깥쪽 바로 옆 입력은 모든 타입이 같습니다.",
+        "안쪽 대각선 입력은 약 1.1배로 손해가 거의 없습니다.",
+        "스핀 대시 키트에서는 스틱 방향이 영향을 주지 않습니다."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=268"
+      }
+    ]
   },
   "ItemBoostSpeed": {
     "title": {
@@ -751,73 +1500,102 @@
     "rows": {
       "en": [
         ["Shield", "+10km/h (5 sec)", "X"],
-        ["Boost", "+25km/h (2.67 sec)", "O"],
-        ["King Boost", "+30km/h (4 sec)", "O"],
-        ["Monster Truck", "+30km/h (until disappears)", "O"],
+        ["Boost", "+25km/h (3.3 sec)", "O"],
+        ["King Boost (3rd Triple Boost)", "+30km/h (5.0 sec)", "O"],
+        ["Duel Boost", "+30km/h (3.0 sec)", "O"],
+        ["Super Team Boost", "+25km/h (4 to 10 sec)", "O"],
+        ["Hit and Run", "+25km/h (3.3 sec)", "O"],
+        ["Monster Truck", "Base 230km/h, up to 245km/h with stacked boosts (until disappears)", "O"],
         ["Drill", "Set 360km/h, after 250km/h", "-"],
         ["Laser", "Set 500km/h, after 250km/h", "-"],
-        ["Dash Panel", "+25km/h (1 sec)", "Δ (slightly ignored runoff)"],
-        ["Special Dash Panel", "+25km/h (1.67 sec)", "O"]
+        ["Dash Panel", "+25km/h (1.3 sec)", "O"],
+        ["Special Dash Panel", "+25km/h (2.2 sec)", "O"]
       ],
       "jp": [
         ["シールド", "+10km/h (5 秒)", "X"],
-        ["ブースト", "+25km/h (2.67 秒)", "O"],
-        ["キングブースト", "+30km/h (4 秒)", "O"],
-        ["モンスタートラック", "+30km/h (消えるまで)", "O"],
+        ["ブースト", "+25km/h (3.3 秒)", "O"],
+        ["キングブースト（トリプルブースト3回目）", "+30km/h (5.0 秒)", "O"],
+        ["デュエルブースト", "+30km/h (3.0 秒)", "O"],
+        ["スーパーチームダッシュ", "+25km/h (4〜10 秒)", "O"],
+        ["アタックダッシュ", "+25km/h (3.3 秒)", "O"],
+        ["モンスタートラック", "基本230km/h、ブーストを重ねて最大245km/h (消えるまで)", "O"],
         ["ドリル", "360km/hに設定, その後250km/h", "-"],
         ["レーザー", "500km/hに設定, その後250km/h", "-"],
-        ["ダッシュパネル", "+25km/h (1 秒)", "Δ (軽微なランオフ無視)"],
-        ["スペシャルダッシュパネル", "+25km/h (1.67 秒)", "O"]
+        ["ダッシュパネル", "+25km/h (1.3 秒)", "O"],
+        ["スペシャルダッシュパネル", "+25km/h (2.2 秒)", "O"]
       ],
       "kr": [
         ["방패", "+10km/h (5초)", "X"],
-        ["부스트", "+25km/h (2.67초)", "O"],
-        ["킹 부스트", "+30km/h (4초)", "O"],
-        ["몬스터 트럭", "+30km/h (사라질 때까지)", "O"],
+        ["부스트", "+25km/h (3.3초)", "O"],
+        ["킹 부스트 (트리플 부스트 3번째)", "+30km/h (5.0초)", "O"],
+        ["듀얼 부스트", "+30km/h (3.0초)", "O"],
+        ["슈퍼 팀 대시", "+25km/h (4~10초)", "O"],
+        ["어택 대시", "+25km/h (3.3초)", "O"],
+        ["몬스터 트럭", "기본 230km/h, 부스트 중첩 시 최대 245km/h (사라질 때까지)", "O"],
         ["드릴", "360km/h로 주행, 이후 250km/h", "-"],
         ["레이저", "500km/h로 주행, 이후 250km/h", "-"],
-        ["대시 패널", "+25km/h (1초)", "Δ (아주 잠깐 존재)"],
-        ["스페셜 대시 패널", "+25km/h (1.67초)", "O"]
+        ["대시 패널", "+25km/h (1.3초)", "O"],
+        ["스페셜 대시 패널", "+25km/h (2.2초)", "O"]
       ]
     },
     "notes": {
       "en": [
         "Indicates the speed increase and duration of item and Dash Panel boosts.",
-        "Duration is the time spent at the top speed gained; the boost then decays at a set rate.",
-        "The 'Monster Truck' gives the same +30km/h boost as the 'King Boost' and lasts until the item disappears.",
+        "In the Speed Document, duration means the time spent at the top speed gained: Boost 2.67, King Boost 4, Hit and Run 4, Dash Panel 1, Special Dash Panel 1.67 seconds.",
+        "The 'Monster Truck' has a much higher speed cap (about 285km/h), so a Slipstream and gadgets can take it past 270km/h.",
         "'Drill' and 'Laser' run at a constant speed, then adjust their speed to 250km/h before the item effect ends.",
         "The 'Drill' changes to 250km/h once you reach 1st-4th place or pass 2 racers.",
         "The 'Shield' +10km/h is Additional Speed, not a boost, so it counts toward the Additional Speed cap (+38km/h).",
         "There are two kinds: 'Dash Panel' and 'Special Dash Panel', and the 'Special Dash Panel' only appears on Final Lap.",
-        "The 'Dash Panel' has a very slight runoff ignore effect, which can be seen in the 'Pumpkin Mansion' Final Lap.",
+        "The 'Dash Panel' also ignores runoff slowdown while its boost lasts, which can be seen in the 'Pumpkin Mansion' Final Lap.",
         "Since v2.0.0, hitting a 'bollard' no longer slows you down while boosting from a Dash Panel or Dash Gate. (Previously, hitting one reduced your speed.)",
-        "Based on the Speed Document by Yoshister."
+        "Dash Gates in the air give the same boost as a Dash Panel, and passing through the center counts as a Special Dash Panel."
       ],
       "jp": [
         "アイテム・ダッシュパネルのブーストの速度増加と持続時間を表します。",
-        "持続時間は最高速度を維持する時間で、その後は一定の速度で徐々に下がります。",
-        "「モンスタートラック」は「キングブースト」と同じ+30km/hのブーストで、アイテムが消えるまで持続します。",
+        "Speed Documentでは、最高速度を維持する時間を基準にブースト2.67秒、キングブースト4秒、アタックダッシュ4秒、ダッシュパネル1秒、スペシャルダッシュパネル1.67秒としています。",
+        "「モンスタートラック」中は速度上限が約285km/hまで上がるため、スリップストリームやガジェットが重なると270km/hを超えることもあります。",
         "「ドリル」や「レーザー」は一定の速度で走行した後、速度を250km/hに調整してからアイテムの使用が終了します。",
         "「ドリル」は1〜4位に入るか、レーサーを2人追い抜くと250km/hに変わります。",
         "「シールド」の+10km/hはブーストではなく「追加速度」のため、追加速度の上限（+38km/h）に含まれます。",
         "ダッシュパネルは「ダッシュパネル」と「スペシャルダッシュパネル」が存在し、「スペシャルダッシュパネル」はファイナルラップでのみ登場します。",
-        "「ダッシュパネル」は非常に軽微なランオフ無視効果があり、 \"パンプキンマンション\" のファイナルラップで確認できます。",
+        "「ダッシュパネル」もブースト中はランオフ減速を無視します。 \"パンプキンマンション\" のファイナルラップで確認できます。",
         "v2.0.0から、ダッシュパネル・ダッシュゲートのブースト中は「ボラード」にぶつかっても減速しなくなりました。（以前はぶつかると減速していました。）",
-        "Speed Document by Yoshister を基準としています。"
+        "空中の「ダッシュゲート」もダッシュパネルと同じ加速で、中心付近を通るとスペシャル扱いになります。"
       ],
       "kr": [
         "아이템·대시 패널 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
-        "지속 시간은 최고 속도를 유지하는 시간이며, 이후 일정한 속도로 서서히 줄어듭니다.",
-        "「몬스터 트럭」은 「킹 부스트」와 같은 +30km/h 부스트이며, 아이템이 사라질 때까지 유지됩니다.",
+        "스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 부스트 2.67초, 킹 부스트 4초, 어택 대시 4초, 대시 패널 1초, 스페셜 대시 패널 1.67초로 봅니다.",
+        "「몬스터 트럭」 중에는 속도 상한이 약 285km/h로 크게 올라, 슬립스트림과 가젯이 겹치면 270km/h를 넘기도 합니다.",
         "「드릴」과 「레이저」는 일정한 속도로 달린 뒤, 250km/h로 속도를 줄이다가 효과가 종료됩니다.",
         "「드릴」은 1~4위에 들어서거나 레이서 2명을 추월하면 250km/h로 바뀝니다.",
         "「방패」의 +10km/h는 부스트가 아닌 '추가 속도'이므로, 추가 속도 상한(+38km/h)에 포함됩니다.",
         "대시 패널은 「대시 패널」과 「스페셜 대시 패널」이 있으며, 「스페셜 대시 패널」은 파이널 랩에서만 등장합니다.",
-        "「대시 패널」은 아주 잠깐 런 오프 무시 효과가 있습니다. 이는 「펌킨 맨션」 파이널 랩에서 확인할 수 있습니다.",
+        "「대시 패널」도 부스트 중에는 런 오프 감속을 무시합니다. 이는 「펌킨 맨션」 파이널 랩에서 확인할 수 있습니다.",
         "v2.0.0부터 대시 패널·대시 게이트의 부스트 중에는 '볼라드'에 부딪혀도 감속되지 않습니다. (이전에는 부딪히면 속도가 줄었습니다.)",
-        "스피드 문서 (Speed Document by Yoshister) 기준입니다."
+        "공중의 「대시 게이트」도 대시 패널과 같은 가속을 주며, 중심 부근을 통과하면 스페셜 대시 패널로 취급됩니다."
       ]
-    }
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "theta kappa — 10分でわかる！速度の仕組み",
+        "url": "https://youtu.be/pXVsFcYPAws?t=162"
+      },
+      {
+        "label": {
+          "en": "Source",
+          "jp": "出典",
+          "kr": "출처"
+        },
+        "text": "Yoshister — Speed Document",
+        "url": "https://docs.google.com/document/d/1aDX8yf3Q0ZpbSn4LEvO-kRPyKS1dzLQ2l9XnpGF9RU8"
+      }
+    ]
   },
   "speedLoss": {
     "title": {
