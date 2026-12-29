@@ -237,6 +237,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Ring interval adjusted (30f (0.5s) → 36f (0.6s))\nRing interval when stacked adjusted (20f → 24f)",
+                    "jp": "リングを獲得する間隔を調整 (30f(0.5秒) → 36f(0.6秒))\n重複装着時のリングを獲得する間隔を調整 (20f → 24f)",
                     "kr": "링 획득 간격 조정 (30f(0.5초) → 36f(0.6초))\n중복 장착 시 링 획득 간격 조정 (20f → 24f)"
                 }
             },
@@ -275,6 +277,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased the number of Rings received (15 → 25)",
+                    "jp": "獲得できるリング数を強化 (15コ → 25コ)",
                     "kr": "획득 링 개수 조정 (15개 → 25개)"
                 }
             },
@@ -313,6 +317,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased the number of Rings received (4 → 6)",
+                    "jp": "獲得できるリング数を強化 (4コ → 6コ)",
                     "kr": "획득 링 개수 조정 (4개 → 6개)"
                 }
             },
@@ -363,6 +369,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Lowered the Rings awarded by a Perfect Charge (3/6/9 → 2/4/6)\nUnchanged in Time Trial (3/6/9)",
+                    "jp": "ジャストチャージ成功時に獲得できるリング数を調整 (3/6/9コ → 2/4/6コ)\nタイムトライアルでは従来通り (3/6/9コ)",
                     "kr": "저스트 차지 성공 시 획득 링 개수 조정 (3/6/9개 → 2/4/6개)\n타임 트라이얼에서는 기존과 동일 (3/6/9개)"
                 }
             },
@@ -591,6 +599,8 @@
                     "kr": "링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고 속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
                 },
                 "v2.0.0": {
+                    "en": "Lowered the stat boost when carrying 1 or more Rings (+12 → +8)\nReduced the top speed bonus (+3km/h → +2km/h), which now scales with the number of Rings held\nIn Time Trial, the top speed bonus is a fixed +2km/h (+3km/h → +2km/h), remaining at +3km/h when equipped in the Super Slot",
+                    "jp": "リングを1コ以上所持している際のパラメータ加算を調整 (+12 → +8)\n最高速度の上昇値を調整 (+3km/h → +2km/h)、リング数に応じて変動するように変更\nタイムトライアルでは最高速度上昇効果が固定値で +2km/h (+3km/h → +2km/h)、スーパースロット装着時は +3km/h のまま",
                     "kr": "링 1개 이상 보유 시 파라미터 상승량 조정 (+12 → +8)\n최고 속도 상승량 조정 (+3km/h → +2km/h), 링 개수에 따라 상승량이 달라지도록 변경\n타임 트라이얼에서는 최고 속도 +2km/h 고정 상승 (+3km/h → +2km/h), 슈퍼 슬롯 장착 시 +3km/h 유지"
                 }
             },
@@ -654,6 +664,8 @@
                     "kr": "단독 사용 시, 최고 속도 증가가 적용되지 않는 버그 수정\n최고 속도 상승량 조정 (+8km/h → +4km/h)\n링 엔진 + 하이퍼 링 엔진 조합 시 효과 조정 (최고 속도 상승량 조정 '11km/h → 9km/h', 링이 적은 상태에서 성능이 과도하게 상승하던 문제 수정)"
                 },
                 "v2.0.0": {
+                    "en": "Lowered the top speed bonus (+4km/h → +3km/h), which now scales with the number of Rings held\nRemoved the additional +2km/h top speed effect when paired with Ring Engine\nSame performance as Ver. 1.4 in Time Trial (the additional boost when paired with Ring Engine is removed)",
+                    "jp": "最高速度の上昇値を調整 (+4km/h → +3km/h)、リング数に応じて変動するように変更\nリングエンジンと組み合わせたときに、さらに最高速度が +2km/h 上昇する効果を削除\nタイムトライアルではVer.1.4の性能のまま (リングエンジンと組み合わせたときの追加上昇効果は削除)",
                     "kr": "최고 속도 상승량 조정 (+4km/h → +3km/h), 링 개수에 따라 상승량이 달라지도록 변경\n링 엔진과 함께 장착 시 최고 속도 +2km/h 추가 상승 효과 삭제\n타임 트라이얼에서는 Ver.1.4 성능 유지 (링 엔진과 함께 장착 시 추가 상승 효과는 삭제)"
                 }
             },
@@ -804,6 +816,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased the number of Rings stolen (5 → 8)",
+                    "jp": "奪うリング数を強化 (5コ → 8コ)",
                     "kr": "빼앗는 링 개수 조정 (5개 → 8개)"
                 }
             },
@@ -877,6 +891,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased top speed boost while collecting Rings (+15km/h → +17km/h)",
+                    "jp": "リングを獲得中の最高速度上昇を強化 (+15km/h → +17km/h)",
                     "kr": "링 획득 중 최고 속도 상승량 조정 (+15km/h → +17km/h)"
                 }
             },
@@ -1053,6 +1069,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Added an effect that makes all Levels charge 1.7x faster while in Flight Form",
+                    "jp": "飛行フォーム中、すべての段階のチャージが1.7倍たまりやすくなる効果を追加",
                     "kr": "비행 모드에서 모든 단계의 차지가 1.7배 빠르게 모이는 효과 추가"
                 }
             },
@@ -1091,6 +1109,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Added an effect that makes all Levels charge 1.7x faster while in Water Form",
+                    "jp": "水上フォーム中、すべての段階のチャージが1.7倍たまりやすくなる効果を追加",
                     "kr": "수상 모드에서 모든 단계의 차지가 1.7배 빠르게 모이는 효과 추가"
                 }
             },
@@ -1163,6 +1183,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "The top speed boost duration after a Perfect Landing now increases with the number of Air Tricks performed (0.5s → 0.5/0.75/1s for 1/2/3+ Air Tricks)",
+                    "jp": "ジャスト着地成功時の最高速度上昇時間が、エアトリック回数に応じてより長くなるよう強化 (0.5秒 → エアトリック1/2/3回以上: 0.5/0.75/1秒)",
                     "kr": "저스트 착지 성공 시 최고 속도 상승 시간이 에어 트릭 횟수에 따라 더 길어지도록 강화 (0.5초 → 에어 트릭 1/2/3회 이상: 0.5/0.75/1초)"
                 }
             },
@@ -1202,6 +1224,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased the Air Trick rotation speed multiplier (1.25x → 1.375x)",
+                    "jp": "エアトリックの回転速度上昇効果を強化 (1.25倍 → 1.375倍)",
                     "kr": "에어 트릭 회전 속도 상승 효과 조정 (1.25배 → 1.375배)"
                 }
             },
@@ -1314,6 +1338,8 @@
                     "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
+                    "en": "Increased boost duration (0.5s → 1.7s)",
+                    "jp": "ダッシュ継続時間を強化 (0.5秒 → 1.7秒)",
                     "kr": "대시 지속 시간 조정 (0.5초 → 1.7초)"
                 }
             },
@@ -1429,6 +1455,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Charging speed multiplier increased (1.4x → 1.7x)\nFixed an issue where the effect was weaker than intended",
+                    "jp": "チャージのたまりやすさを強化 (1.4倍 → 1.7倍)\n意図せずに効果が弱まっていた不具合を修正",
                     "kr": "차지 속도 조정 (1.4배 → 1.7배)\n의도치 않게 효과가 약해지던 오류 수정"
                 }
             },
@@ -1653,6 +1681,8 @@
                     "kr": "타이밍을 맞춰 해제에 성공하면 발생하는 가속 효과의 지속 시간이 조금 연장되었습니다. (?? → 0.5초)"
                 },
                 "v2.0.0": {
+                    "en": "Extended the top speed boost duration after a successful Perfect Charge Boost (0.5s → 1.0s)",
+                    "jp": "ジャストチャージダッシュ成功時の最高速度上昇時間を強化 (0.5秒 → 1.0秒)",
                     "kr": "저스트 차지 대시 성공 시 최고 속도 상승 시간 조정 (0.5초 → 1.0초)"
                 }
             },
@@ -1725,6 +1755,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "No changes to performance, graphical adjustments only\nLighting effects for Boost Type Machines now apply only to the outer edges instead of the entire Machine\nLv4 charge lighting effect is now exclusive to Ultimate Charge\nFixed an issue where the lighting effects of some tires, such as those on the Trail Runner, would flicker",
+                    "jp": "性能の変化なし、演出面の調整\nダッシュタイプマシンの発光演出をマシン全体ではなく外周部分のみに変更\nアルティメットチャージの4段階目チャージ時の発光演出を専用の演出に変更\nトレイルランナーのタイヤなど、一部のタイヤで発光が点滅していた不具合を修正",
                     "kr": "성능 변화 없음, 연출 조정\n대시 타입 머신의 발광 연출을 머신 전체가 아닌 외곽에만 적용\n얼티밋 차지 4단계 차지 시 전용 발광 연출 적용\nTrail Runner TIRE 등 일부 타이어의 발광이 깜빡이던 오류 수정"
                 }
             },
@@ -1768,6 +1800,8 @@
                     "kr": "드리프트를 하지 않아도 약간의 감속이 발생하는 오류를 수정했습니다."
                 },
                 "v2.0.0": {
+                    "en": "Charging speed multiplier increased (1.5x → 1.7x)",
+                    "jp": "チャージのたまりやすさを強化 (1.5倍 → 1.7倍)",
                     "kr": "차지 속도 조정 (1.5배 → 1.7배)"
                 }
             },
@@ -2130,6 +2164,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2188,6 +2224,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2246,6 +2284,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2304,6 +2344,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2362,6 +2404,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2420,6 +2464,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2478,6 +2524,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2536,6 +2584,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2594,6 +2644,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2652,6 +2704,8 @@
                     "kr": "타입별 튠 계열 가젯의 성능 상승량을 기존의 2배로 강화했습니다.\n타입이 일치하지 않을 경우: +4 → +8\n타입이 일치할 경우: +10 → +20"
                 },
                 "v2.0.0": {
+                    "en": "Increased stat bonus when Machine Type does not match (+8 → +15)",
+                    "jp": "マシンタイプ不一致時のパラメータ上昇効果を強化 (+8 → +15)",
                     "kr": "머신 타입 불일치 시 파라미터 상승량 조정 (+8 → +15)"
                 }
             },
@@ -2845,6 +2899,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Raised the number of Rings required to evolve (10 → 15)\nUnchanged in Time Trial (10)",
+                    "jp": "進化に必要なリング数を調整 (10コ → 15コ)\nタイムトライアルでは従来通り (10コ)",
                     "kr": "진화에 필요한 링 개수 조정 (10개 → 15개)\n타임 트라이얼에서는 기존과 동일 (10개)"
                 }
             },
@@ -3154,6 +3210,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Extended invincibility duration after taking damage (8s → 10s)",
+                    "jp": "ダメージを受けた後の無敵時間を強化 (8秒 → 10秒)",
                     "kr": "피격 후 무적 시간 조정 (8초 → 10초)"
                 }
             },
@@ -3226,6 +3284,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Handling added to current effects",
+                    "jp": "これまでの効果に加え、ハンドリング +10 を追加",
                     "kr": "기존 효과에 핸들링 +10 추가"
                 }
             },
@@ -3272,6 +3332,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Now grants a Double Boost when you fall off the course",
+                    "jp": "落下時にダブルブーストを獲得するように変更",
                     "kr": "낙하 시 더블 부스트를 획득하도록 변경"
                 }
             },
@@ -3310,6 +3372,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Power added to current effects",
+                    "jp": "これまでの効果に加え、パワー +10 を追加",
                     "kr": "기존 효과에 파워 +10 추가"
                 }
             },
@@ -3589,6 +3653,8 @@
                     "kr": "필요 가젯 슬롯 수를 '1개'로 변경했습니다."
                 },
                 "v2.0.0": {
+                    "en": "Weakened the effect against Ring loss when taking damage (50% → 30%)",
+                    "jp": "ダメージを受けた際にばらまくリングを抑える効果を変更 (50% → 30%)",
                     "kr": "피격 시 떨어뜨리는 링 감소 효과 조정 (50% → 30%)"
                 }
             },
@@ -3663,6 +3729,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Reduced the number of Rings needed to summon (40 → 30)",
+                    "jp": "召喚に必要なリング数を減少 (40コ → 30コ)",
                     "kr": "소환에 필요한 링 개수 조정 (40개 → 30개)"
                 }
             },
@@ -3851,6 +3919,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Speed added to current effects",
+                    "jp": "これまでの効果に加え、スピード +10 を追加",
                     "kr": "기존 효과에 스피드 +10 추가"
                 }
             },
@@ -3965,6 +4035,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Reduced the number of slots needed (3 slots → 2 slots)",
+                    "jp": "必要スロット数を減少 (3スロット → 2スロット)",
                     "kr": "필요 슬롯 수 조정 (3슬롯 → 2슬롯)"
                 }
             },
@@ -4045,6 +4117,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased Omochao Ring dispensing time (8s → 10s)",
+                    "jp": "オモチャオがリングを並べる時間を強化 (8秒 → 10秒)",
                     "kr": "오모챠오가 링을 흩뿌리는 시간 조정 (8초 → 10초)"
                 }
             },
@@ -4083,6 +4157,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Boost added to current effects",
+                    "jp": "これまでの効果に加え、ダッシュ +10 を追加",
                     "kr": "기존 효과에 대시 +10 추가"
                 }
             },
@@ -4242,6 +4318,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Handling added to current effects",
+                    "jp": "これまでの効果に加え、ハンドリング +10 を追加",
                     "kr": "기존 효과에 핸들링 +10 추가"
                 }
             },
@@ -4288,6 +4366,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Speed added to current effects",
+                    "jp": "これまでの効果に加え、スピード +10 を追加",
                     "kr": "기존 효과에 스피드 +10 추가"
                 }
             },
@@ -4334,6 +4414,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "+10 Handling added to current effects",
+                    "jp": "これまでの効果に加え、ハンドリング +10 を追加",
                     "kr": "기존 효과에 핸들링 +10 추가"
                 }
             },
@@ -4411,6 +4493,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Lv1 Quick Charge」 Charging speed multiplier increased (1.4x → 1.7x)\n「Lv1 Quick Charge」 Fixed an issue where the effect was weaker than intended",
+                    "jp": "「ファーストファストチャージ」 チャージのたまりやすさを強化 (1.4倍 → 1.7倍)\n「ファーストファストチャージ」 意図せずに効果が弱まっていた不具合を修正",
                     "kr": "「퍼스트 패스트 차지」 차지 속도 조정 (1.4배 → 1.7배)\n「퍼스트 패스트 차지」 의도치 않게 효과가 약해지던 오류 수정"
                 }
             },
@@ -4583,6 +4667,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Second Wind」 Now grants a Double Boost when you fall off the course",
+                    "jp": "「落下時ブーストリカバー」 落下時にダブルブーストを獲得するように変更",
                     "kr": "「낙하 시 부스트 리커버」 낙하 시 더블 부스트를 획득하도록 변경"
                 }
             },
@@ -4709,6 +4795,8 @@
                     "kr": "공격당한 후 다시 움직일 수 있기까지의 시간을 더욱 단축하였습니다. (정확한 수치 제보 부탁드립니다)"
                 },
                 "v2.0.0": {
+                    "en": "Shortened stun duration after taking normal damage (hit stun: 13f for other types, 6f for Acceleration Type)",
+                    "jp": "通常ダメージを受けた後の行動不能時間を短縮 (被弾硬直時間: 他タイプ 13f、アクセルタイプ 6f)",
                     "kr": "일반 대미지를 받은 뒤의 행동 불능 시간 단축 (피격 경직 시간: 다른 타입 13f, 액셀 타입 6f)"
                 }
             },
@@ -4835,6 +4923,8 @@
                     "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
+                    "en": "「Collision Boost」 Increased boost duration (0.5s → 1.7s)",
+                    "jp": "「ぶつかりダッシュ」 ダッシュ継続時間を強化 (0.5秒 → 1.7秒)",
                     "kr": "「범프 대시」 대시 지속 시간 조정 (0.5초 → 1.7초)"
                 }
             },
@@ -4956,6 +5046,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Adjusted stats for Speed Characters (Speed +7 / Acceleration -5 → Speed +3)",
+                    "jp": "スピードタイプのキャラクターのパラメータ調整を変更 (スピード +7 / アクセル -5 → スピード +3)",
                     "kr": "스피드 캐릭터일 경우 파라미터 조정 변경 (스피드 +7 / 액셀 -5 → 스피드 +3)"
                 }
             },
@@ -5011,6 +5103,8 @@
                     "kr": "이 키트에서 「링 스틸 미니」 효과를 제거했습니다."
                 },
                 "v2.0.0": {
+                    "en": "「Slipstream Bounty」 Ring interval adjusted (0.5s → 0.6s)\n「Ring Gain Boost」 Increased top speed boost (+15km/h → +17km/h)\nAdjusted stats for Acceleration Characters (Acceleration +7 / Boost -5 → Acceleration +3)",
+                    "jp": "「スリップストリームボーナス」 リングを獲得する間隔を調整 (0.5秒 → 0.6秒)\n「リングゲットダッシュ」 最高速度上昇を強化 (+15km/h → +17km/h)\nアクセルタイプのキャラクターのパラメータ調整を変更 (アクセル +7 / ダッシュ -5 → アクセル +3)",
                     "kr": "「슬립스트림 보너스」 링 획득 간격 조정 (0.5초 → 0.6초)\n「링 획득 대시」 최고 속도 상승량 조정 (+15km/h → +17km/h)\n액셀 캐릭터일 경우 파라미터 조정 변경 (액셀 +7 / 대시 -5 → 액셀 +3)"
                 }
             },
@@ -5074,6 +5168,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Ring Thief」 Increased the number of Rings stolen (5 → 8, Kit total 7 → 10)\nAdjusted stats for Handling Characters (Handling +7 / Speed -5 → Handling +3)",
+                    "jp": "「リングスティール」 奪うリング数を強化 (5コ → 8コ、キット合計 7コ → 10コ)\nハンドリングタイプのキャラクターのパラメータ調整を変更 (ハンドリング +7 / スピード -5 → ハンドリング +3)",
                     "kr": "「링 스틸」 빼앗는 링 개수 조정 (5개 → 8개, 키트 합계 7개 → 10개)\n핸들링 캐릭터일 경우 파라미터 조정 변경 (핸들링 +7 / 스피드 -5 → 핸들링 +3)"
                 }
             },
@@ -5142,6 +5238,8 @@
                     "kr": "범프 대시 지속 시간을 늘렸습니다. (0.25초 → 0.5초)"
                 },
                 "v2.0.0": {
+                    "en": "「Collision Boost」 Increased boost duration (0.5s → 1.7s)\nAdjusted stats for Power Characters (Power +7 / Handling -5 → Power +3)",
+                    "jp": "「ぶつかりダッシュ」 ダッシュ継続時間を強化 (0.5秒 → 1.7秒)\nパワータイプのキャラクターのパラメータ調整を変更 (パワー +7 / ハンドリング -5 → パワー +3)",
                     "kr": "「범프 대시」 대시 지속 시간 조정 (0.5초 → 1.7초)\n파워 캐릭터일 경우 파라미터 조정 변경 (파워 +7 / 핸들링 -5 → 파워 +3)"
                 }
             },
@@ -5205,6 +5303,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Adjusted stats for Boost Characters (Boost +7 / Power -5 → Boost +3)",
+                    "jp": "ダッシュタイプのキャラクターのパラメータ調整を変更 (ダッシュ +7 / パワー -5 → ダッシュ +3)",
                     "kr": "대시 캐릭터일 경우 파라미터 조정 변경 (대시 +7 / 파워 -5 → 대시 +3)"
                 }
             },
@@ -5332,6 +5432,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Air Trick Adept」 Increased the Air Trick rotation speed multiplier (1.25x → 1.375x)",
+                    "jp": "「高速エアトリック」 エアトリックの回転速度上昇効果を強化 (1.25倍 → 1.375倍)",
                     "kr": "「고속 에어 트릭」 에어 트릭 회전 속도 상승 효과 조정 (1.25배 → 1.375배)"
                 }
             },
@@ -5387,6 +5489,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Perfect Charge Boost」 Extended the top speed boost duration (0.5s → 1.0s)",
+                    "jp": "「ジャストチャージダッシュ」 最高速度上昇時間を強化 (0.5秒 → 1.0秒)",
                     "kr": "「저스트 차지 대시」 최고 속도 상승 시간 조정 (0.5초 → 1.0초)"
                 }
             },
@@ -5442,6 +5546,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Slipstream Bounty」 Ring interval adjusted (0.5s → 0.6s)",
+                    "jp": "「スリップストリームボーナス」 リングを獲得する間隔を調整 (0.5秒 → 0.6秒)",
                     "kr": "「슬립스트림 보너스」 링 획득 간격 조정 (0.5초 → 0.6초)"
                 }
             },
@@ -5551,6 +5657,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "「Boost Starter」 +10 Boost added to current effects",
+                    "jp": "「最初からブースト」 これまでの効果に加え、ダッシュ +10 を追加",
                     "kr": "「처음부터 부스트」 기존 효과에 대시 +10 추가"
                 }
             },
@@ -5617,6 +5725,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Fixed an issue where the time required to charge differed depending on the timing of the button presses\nFixed an issue where getting crushed sometimes caused the Spin Dash visual effect to stretch vertically",
+                    "jp": "ボタンを押すタイミングによってチャージにかかる時間が変わっていた問題を修正\n踏みつぶされた際にスピンダッシュのエフェクトが縦方向に引き伸ばされることがある不具合を修正",
                     "kr": "버튼을 누르는 타이밍에 따라 차지 시간이 달라지던 문제 수정\n밟혔을 때 스핀 대시 이펙트가 세로로 늘어나던 오류 수정"
                 }
             },
@@ -5856,6 +5966,8 @@
                     "kr": "비행 모드일 때 모든 성능이 증가하는 효과의 증가량을 +10 → +20으로 변경했습니다."
                 },
                 "v2.0.0": {
+                    "en": "「Air Drift Mobility UP」 Added an effect that makes all Levels charge 1.7x faster while in Flight Form",
+                    "jp": "「空中ドリフト自由度アップ」 飛行フォーム中、すべての段階のチャージが1.7倍たまりやすくなる効果を追加",
                     "kr": "「공중 드리프트 자유도 UP」 비행 모드에서 모든 단계의 차지가 1.7배 빠르게 모이는 효과 추가"
                 }
             },
@@ -5927,6 +6039,8 @@
                     "kr": "수상 모드일 때 모든 성능이 증가하는 효과의 증가량을 +10 → +20으로 변경했습니다."
                 },
                 "v2.0.0": {
+                    "en": "「Charge Jump Mobility UP」 Added an effect that makes all Levels charge 1.7x faster while in Water Form",
+                    "jp": "「チャージジャンプ自由度アップ」 水上フォーム中、すべての段階のチャージが1.7倍たまりやすくなる効果を追加",
                     "kr": "「차지 점프 자유도 UP」 수상 모드에서 모든 단계의 차지가 1.7배 빠르게 모이는 효과 추가"
                 }
             },
@@ -5993,6 +6107,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "The speed penalty reduction effect in deceleration areas is now 3x stronger\n「Maximum Traction」 +10 Handling added to current effects",
+                    "jp": "減速エリアの速度低下を抑える効果を従来の3倍に強化\n「グリップ力強化」 これまでの効果に加え、ハンドリング +10 を追加",
                     "kr": "감속 구역의 속도 저하 완화 효과를 기존의 3배로 강화\n「접지력 강화」 기존 효과에 핸들링 +10 추가"
                 }
             },
@@ -6120,6 +6236,8 @@
             },
             "patch": {
                 "v2.0.0": {
+                    "en": "Increased Ring Limit (110 → 130)",
+                    "jp": "リングの獲得上限効果を強化 (110コ → 130コ)",
                     "kr": "링 획득 상한 조정 (110개 → 130개)"
                 }
             },
