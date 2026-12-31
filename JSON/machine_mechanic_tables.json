@@ -1460,17 +1460,17 @@
     "notes": {
       "en": [
         "A lower number charges faster. Straight inward and straight outward are the same for every type.",
-        "Diagonally inward is about 1.1x, so there is almost no loss.",
+        "Diagonally inward is about 1.1x, so there is almost no loss. See 'Soft Drift' in the 'Technique' tab for how to use it.",
         "With the Spin Dash Kit, stick direction does not matter."
       ],
       "jp": [
         "数字が小さいほど早く溜まります。内側真横と外側真横は全タイプ共通です。",
-        "内側への斜め入力は約1.1倍で、ほとんどロスがありません。",
+        "内側への斜め入力は約1.1倍で、ほとんどロスがありません。活用方法は「テクニック」タブの「ソフトドリフト」をご参照ください。",
         "スピンダッシュキットでは、スティックの向きは影響しません。"
       ],
       "kr": [
         "숫자가 작을수록 빨리 모입니다. 안쪽·바깥쪽 바로 옆 입력은 모든 타입이 같습니다.",
-        "안쪽 대각선 입력은 약 1.1배로 손해가 거의 없습니다.",
+        "안쪽 대각선 입력은 약 1.1배로 손해가 거의 없습니다. 이를 활용하는 방법은 「테크닉」 탭의 「소프트 드리프트」를 참고하면 됩니다.",
         "스핀 대시 키트에서는 스틱 방향이 영향을 주지 않습니다."
       ]
     },

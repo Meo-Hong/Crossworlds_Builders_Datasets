@@ -8,7 +8,7 @@
         "description": {
             "en": [
                 "The basics of shortcuts are the 'Out-In-Out technique', 'course familiarity', and 'passing through runoff areas'.",
-                "The 'Out-In-Out technique' is a method where you enter a corner from the outside, pass through the inside of the corner, and exit toward the outside again.",
+                "The 'Out-In-Out technique' is a method where you enter a corner from the outside, pass through the inside of the corner, and exit toward the outside again. For how it works and comparison videos, see 'Out-In-Out' under 'Basic' in the 'Technique' tab of the 'Guide'.",
                 "The 'Out-In-Out technique' is the easiest way to maintain your racing line while minimizing corner deceleration, making it the most important technique in racing. Since it applies to almost all racing games, mastering it will be incredibly helpful.",
                 "The game is designed to naturally encourage the 'Out-In-Out technique' by placing rings on the inside line of the corners, alongside the center course line, so players can easily recognize the path.",
                 "Normally, your speed drops significantly in runoff areas, taking a long time to pass through. However, if you are 'collecting rings' or in a 'boost state', you can pass through without losing speed.",
@@ -22,7 +22,7 @@
             ],
             "jp": [
                 "ショートカットの基本は、「アウト・イン・アウトのテクニック」と「コースの熟知」、そして「ランオフエリアの通過」です。",
-                "「アウト・イン・アウトのテクニック」とは、コーナーの外側から進入し、コーナーの内側を通って、再び外側へ抜けながらコーナーを通過する運転テクニックです。",
+                "「アウト・イン・アウトのテクニック」とは、コーナーの外側から進入し、コーナーの内側を通って、再び外側へ抜けながらコーナーを通過する運転テクニックです。詳しい原理と比較動画は、「ガイド」の「テクニック」タブ「基本」にある「アウト・イン・アウト」をご参照ください。",
                 "「アウト・イン・アウト」は、コーナーでの減速を最小限に抑つつラインを維持するための最も簡単な方法であり、レースにおいて最も重要な運転テクニックです。ほぼすべてのレースゲームで通用するテクニックなので、これをしっかり熟知しておくと非常に役立ちます。",
                 "ゲーム内では、コースの中央ラインとともに、コーナーの内側のラインにリングが配置されており、これを意識することで自然と「アウト・イン・アウトのテクニック」を使えるように設計されています。",
                 "ランオフエリアは通常、速度が大幅に落ちて通過に時間がかかりますが、「リングを獲得している状態」や「ブースト状態」であれば、減速せずに通過できます。",
@@ -36,7 +36,7 @@
             ],
             "kr": [
                 "숏컷의 기본은 '아웃-인-아웃 기법'과 '코스의 숙지'와 '런 오프 구역의 통과'입니다.",
-                "'아웃-인-아웃 기법'이란, 코너의 바깥쪽에서 진입하여 코너 안쪽으로 통과하여 다시 바깥으로 빠져나가 코너를 통과하는 운전 기법입니다.",
+                "'아웃-인-아웃 기법'이란, 코너의 바깥쪽에서 진입하여 코너 안쪽으로 통과하여 다시 바깥으로 빠져나가 코너를 통과하는 운전 기법입니다. 자세한 원리와 비교 영상은 「가이드」의 「테크닉」 탭 「기본」에 있는 「아웃-인-아웃」을 참고하면 됩니다.",
                 "'아웃-인-아웃 기법'은 코너 감속을 최소화하면서 라인을 유지하는 가장 쉬운 방법이므로, 레이싱에서 가장 중요한 운전 기법입니다. 거의 모든 레이싱 게임에서 통용되는 기법이므로, 이를 잘 숙지하시면 매우 큰 도움이 됩니다.",
                 "게임 내에서는 코스 라인 중앙과 함께 코너 안쪽 라인에 링을 배치하여 이를 인지하고 자연스럽게 '아웃-인-아웃 기법'을 사용하도록 설계되어 있습니다.",
                 "런 오프 구역은 일반적으로는 속도가 크게 떨어져 통과하는 데 시간이 오래 걸리지만 '링을 획득 중인 상태'이거나 '부스트 상태'라면 속도 감속 없이 통과할 수 있습니다.",
@@ -278,16 +278,19 @@
                         "en": [
                             "This is a 'runoff area' shortcut located at the final corner.",
                             "By riding up onto the red flowerbed railing before entering this area, you can easily execute the 'Out-In-Out technique'.",
+                            "To compare the lines with and without riding the flowerbed, see the example video of 'Out-In-Out' under 'Basic' in the 'Technique' tab of the 'Guide'.",
                             "Shortcuts at the final corner are highly critical in competitive races, so it is strongly recommended to take this path if you are able to."
                         ],
                         "jp": [
                             "最終コーナーの「ランオフエリア」のショートカットです。",
                             "このエリアに進入する前に赤い花壇の手すりに乗り上げることで、簡単に「アウト・イン・アウトのテクニック」を駆使することができます。",
+                            "花壇に乗った場合と乗らない場合の走行ラインの比較は、「ガイド」の「テクニック」タブ「基本」にある「アウト・イン・アウト」のサンプル動画で見られます。",
                             "最終コーナーのショートカットは競争において非常に重要なので、通過できるなら必ず通ることをお勧めします。"
                         ],
                         "kr": [
                             "마지막 코너의 '런 오프 구역' 숏컷입니다.",
                             "이 구역에 진입하기 전에 빨간 꽃밭 난간 쪽으로 올라타면 '아웃-인-아웃 기법'을 손쉽게 구사할 수 있습니다.",
+                            "꽃밭을 탔을 때와 타지 않았을 때의 주행 라인 비교는 「가이드」의 「테크닉」 탭 「기본」에 있는 「아웃-인-아웃」 예시 영상에서 볼 수 있습니다.",
                             "마지막 코너의 숏컷은 경쟁에서 매우 중요하기 때문에 통과할 수 있으면 반드시 통과하는 것을 추천합니다."
                         ]
                     },

@@ -55,6 +55,85 @@
                 "https://w.atwiki.jp/sonicracingcw/pages/38.html"
             ]
         },
+        "out_in_out":{
+            "title": {
+                "en": "Out-In-Out",
+                "jp": "アウト・イン・アウト",
+                "kr": "아웃-인-아웃"
+            },
+            "description": {
+                "en": [
+                    "'Out-In-Out' is a racing line where you enter a corner from the outside, brush the inside, and exit toward the outside again. It is the foundation of cornering in almost every racing game and in real racing.",
+                    "Using the full width of the course lets you drive a much larger circle than the corner itself suggests. The larger the circle, the less you need to steer, and the less speed you lose.",
+                    "In the image below, 1 is where you start turning from the outside edge, 2 is where you get closest to the inside (the clipping point, or apex), and 3 is where you run back out to the outside. The red dashed line that hugs the inside has to follow a much smaller circle.",
+                    "The key point is that 'even with the stick held all the way, there is a limit to how sharply the machine turns'. The circle you draw at full stick is the smallest one you can drive at that speed, and you cannot turn any tighter than that.",
+                    "So if you enter a sharp corner hugging the inside, you often cannot make the turn even at full stick and get pushed out to the outer wall or a runoff area. You have no more steering left at that point, so you need to move to the outside before the corner begins.",
+                    "Entering from the outside lets you take the same corner with stick input to spare. You can use that margin to correct your line or to dodge other machines and items.",
+                    "The order is 'move to the outside as soon as you see the corner', 'start drifting toward the inside edge', then 'ease off the stick after brushing the inside and run out to the outside'. Release the drift key on the way out and the Charge Boost carries your speed down the next straight.",
+                    "There are three common mistakes. 'Entering while hugging the inside' and 'turning in too early' both push you wide at the exit, while 'turning in too late' forces a sharp turn that costs speed.",
+                    "In CrossWorlds, the machine turns more while drifting than it does normally, so drifting is the standard way to take corners. The higher your Handling, the sharper your maximum turn. If full stick is still not enough, briefly release the accelerator during the drift to turn even tighter. (atwiki)",
+                    "On the other hand, the lower your Handling or the higher your speed, the wider your tightest possible circle becomes. In fast modes such as 'Super Sonic Speed', move to the outside even earlier.",
+                    "Machines with very high Handling are often faster going 'In-In-In', hugging the inside the whole way. Learn Out-In-Out first, then adjust it to how sharply your own machine turns. (マダ・ムシオス on note)",
+                    "For 'In-In-In', 'Snap Drift' helps: two very quick 'Counter Drifts' in a row that snap your machine sharply toward the inside. See the Advanced tab for details.",
+                    "When corners come back to back, do not run all the way out of the first one. Exit to a position that puts you on the outside of the next corner.",
+                    "The first example video is actual gameplay from the final corner of 'Rainbow Garden', and the lines in the top view follow the position shown on the in-game minimap. The green line enters from the outside over the red flowerbed and has room left before the wall at the exit, while the yellow line enters from the center of the road and gets pushed close to the wall.",
+                    "The second example video shows how the entry position changes the result with the same full stick input. It is an animation made by this site and does not use actual in-game values.",
+                    "To see the lines compared with real cars, check the first YouTube link in the references (HMG Driving Experience 'DRIVE TO RACE', in Korean)."
+                ],
+                "jp": [
+                    "「アウト・イン・アウト」は、コーナーの外側から進入して内側をかすめ、再び外側へ抜けていく走行ラインです。ほぼすべてのレースゲームや実際のレースで通用する、コーナリングの基本です。",
+                    "コース幅をいっぱいに使うと、コーナーの見た目よりもずっと大きな円を描いて曲がれます。円が大きいほどスティックを倒す量が少なくて済み、その分スピードも落ちにくくなります。",
+                    "下の図の1は外側に寄って曲がり始める地点、2は内側に最も近づく地点（クリッピングポイント）、3は外側へ抜けていく地点です。内側に張り付いて曲がる赤い点線は、ずっと小さな円を回らなければなりません。",
+                    "ここで必ず知っておきたいのは、「スティックを最大まで倒しても、マシンが曲がる角度には限界がある」ということです。スティックを最大まで倒した時に描く円が、その速度で曲がれる最も小さな円で、それより急には曲がれません。",
+                    "そのため、急なコーナーに内側へ張り付いたまま入ると、スティックを最大まで倒しても曲がりきれず、外側の壁やランオフエリアへ膨らみやすくなります。そこからはもうそれ以上曲げられないので、コーナーに入る前に外側へ寄っておく必要があります。",
+                    "外側から進入すれば、同じコーナーをスティックに余裕を残したまま曲がれます。残した余裕は、ラインの修正や、ほかのマシンやアイテムを避けるために使えます。",
+                    "手順は、「コーナーが見えたら早めに外側へ寄る」、「内側の端に向けてドリフトを始める」、「内側をかすめたらスティックを少しずつ戻しながら外側へ抜ける」です。抜ける時にドリフトキーを離してチャージダッシュを発動すると、次の直線までスピードをつなげられます。",
+                    "よくあるミスは3つです。「内側に張り付いたまま進入する」と「曲がり始めが早すぎる」は出口で外側に膨らみ、「曲がり始めが遅すぎる」は急に曲げることになってスピードを失います。",
+                    "クロスワールドではドリフト中の方が通常時よりよく曲がるため、コーナーはドリフトで曲がるのが基本です。最大でどれだけ曲がれるかは、「ハンドリング」が高いほど大きくなります。スティックを最大まで倒しても足りない時は、ドリフト中にアクセルを少し離すとさらに急に曲がれます。(atwiki)",
+                    "逆に、「ハンドリング」が低いほど、また速度が速いほど、曲がれる最小の円も大きくなります。「スーパーソニックスピード」のような速いモードでは、より早めに外側へ寄っておきましょう。",
+                    "ハンドリングがとても高いマシンは、内側を突き続ける「イン・イン・イン」の方が速いことも多いです。まずはアウト・イン・アウトを身につけてから、自分のマシンの曲がり具合に合わせて調整しましょう。(note · マダ・ムシオス)",
+                    "「イン・イン・イン」で曲がる時は、「切りかえしドリフト」を素早く2回続けてマシンを内側へ鋭く曲げる「スナップドリフト」が役立ちます。詳しくは応用タブをご参照ください。",
+                    "コーナーが連続する場所では、手前のコーナーで外側いっぱいまで出ずに、次のコーナーの外側に立てる位置へ抜けるのがおすすめです。",
+                    "1つ目のサンプル動画は「レインボーガーデン」最終コーナーの実際の走行で、トップビューの走行ラインはゲーム内ミニマップの位置に沿って描いたものです。緑は赤い花壇に乗って外側から進入し、出口で壁まで余裕が残ります。黄色は道の中央から進入し、出口で壁の近くまで膨らみます。",
+                    "2つ目のサンプル動画は、同じようにスティックを最大まで倒した時の、進入位置による違いです。当サイトで制作したアニメーションで、実際のゲームの数値とは異なります。",
+                    "実車でラインを比較する場面は、参考資料の1つ目のYouTubeリンク（HMG Driving Experience「DRIVE TO RACE」、韓国語）で見られます。"
+                ],
+                "kr": [
+                    "「아웃-인-아웃」은 코너의 바깥쪽에서 진입해 안쪽을 스치고, 다시 바깥쪽으로 빠져나가는 주행 라인입니다. 거의 모든 레이싱 게임과 실제 레이싱에서 통하는 코너링의 기본입니다.",
+                    "코스 폭을 끝까지 쓰면 코너의 생김새보다 훨씬 큰 원을 그리며 돌 수 있습니다. 원이 클수록 스틱을 덜 꺾어도 되고, 그만큼 속도도 덜 잃습니다.",
+                    "아래 그림에서 1번은 바깥쪽에 붙어 꺾기 시작하는 곳, 2번은 안쪽에 가장 가까워지는 곳(클리핑 포인트), 3번은 바깥쪽으로 빠져나가는 곳입니다. 안쪽에만 붙어 도는 빨간 점선은 훨씬 작은 원을 돌아야 합니다.",
+                    "여기서 꼭 알아야 할 점은 '스틱을 끝까지 꺾어도 머신이 꺾이는 각도에는 한계가 있다'는 것입니다. 스틱을 끝까지 꺾었을 때 그려지는 원이 그 속도에서 돌 수 있는 가장 작은 원이고, 그보다 급하게는 돌 수 없습니다.",
+                    "그래서 급한 코너에 안쪽에 붙은 채 들어가면, 스틱을 끝까지 꺾어도 다 돌지 못하고 바깥쪽 벽이나 런 오프 구역으로 밀려나기 쉽습니다. 이때는 더 꺾을 방법이 없으므로, 코너에 들어가기 전에 미리 바깥쪽으로 자리를 옮겨 두어야 합니다.",
+                    "바깥쪽에서 진입하면 같은 코너를 스틱에 여유를 남긴 채 돌 수 있습니다. 남은 여유는 라인을 고치거나 다른 머신과 아이템을 피하는 데 쓸 수 있습니다.",
+                    "순서는 '코너가 보이면 미리 바깥쪽에 붙기', '안쪽 끝을 향해 드리프트 시작하기', '안쪽을 스친 뒤 스틱을 조금씩 풀며 바깥쪽으로 빠져나가기'입니다. 빠져나갈 때 드리프트 키를 떼어 차지 대시를 발동하면 다음 직선까지 속도가 이어집니다.",
+                    "자주 하는 실수는 세 가지입니다. '안쪽에 붙은 채 진입하기'와 '너무 일찍 꺾기'는 출구에서 바깥쪽으로 밀려나고, '너무 늦게 꺾기'는 급하게 꺾어야 해서 속도를 잃습니다.",
+                    "크로스월드에서는 드리프트 중에 평소보다 더 많이 꺾이므로, 코너는 드리프트로 도는 것이 기본입니다. 최대로 꺾이는 정도는 「핸들링」이 높을수록 커집니다. 스틱을 끝까지 꺾어도 모자라면 드리프트 중 액셀을 잠깐 떼어 더 급하게 꺾을 수 있습니다. (atwiki)",
+                    "반대로 「핸들링」이 낮거나 속도가 빠를수록 돌 수 있는 가장 작은 원도 커집니다. 「슈퍼 소닉 스피드」처럼 빠른 모드에서는 더 일찍 바깥쪽으로 자리를 옮겨 두는 것이 좋습니다.",
+                    "핸들링이 매우 높은 머신은 안쪽에만 붙어 도는 '인-인-인'이 더 빠를 때도 많습니다. 아웃-인-아웃을 기본으로 익힌 뒤, 자신의 머신이 꺾이는 정도에 맞춰 조절하면 됩니다. (note · マダ・ムシオス)",
+                    "'인-인-인'으로 돌 때는 「방향 전환 드리프트」를 빠르게 두 번 이어 머신을 안쪽으로 확 꺾는 「스냅 드리프트」가 도움이 됩니다. 자세한 내용은 심화 탭을 참고하면 됩니다.",
+                    "코너가 연달아 나오면 앞 코너에서 바깥쪽 끝까지 나가지 말고, 다음 코너의 바깥쪽에 설 수 있는 위치로 빠져나가는 것이 좋습니다.",
+                    "첫 번째 예시 영상은 「레인보우 가든」 마지막 코너의 실제 주행이며, 탑뷰의 주행 라인은 게임 미니맵의 위치를 따라 그린 것입니다. 초록색은 빨간 꽃밭을 타고 바깥쪽에서 진입해 출구에서 벽까지 여유가 남고, 노란색은 도로 가운데에서 진입해 출구에서 벽 가까이까지 밀려납니다.",
+                    "두 번째 예시 영상은 똑같이 스틱을 끝까지 꺾었을 때 진입 위치에 따른 차이입니다. 사이트에서 제작한 애니메이션이며, 실제 게임 수치와는 다릅니다.",
+                    "실제 차량으로 라인을 비교하는 장면은 참고 자료의 첫 번째 YouTube 링크(HMG 드라이빙 익스피리언스 「DRIVE TO RACE」)에서 볼 수 있습니다."
+                ]
+            },
+            "line_images": {
+                "2": "out_in_out_line.png"
+            },
+            "sample": [
+                "out_in_out_ingame.mp4",
+                "out_in_out_steer_limit.mp4"
+            ],
+            "youtube": [
+                "https://youtu.be/79pxkH0gmYA?t=635",
+                "https://youtu.be/aZlOkt1oU2k"
+            ],
+            "note_links": [
+                "https://w.atwiki.jp/sonicracingcw/pages/5.html",
+                "https://w.atwiki.jp/sonicracingcw/pages/38.html",
+                "https://note.com/hagiwara_ogami/n/n43d45b48a76f"
+            ]
+        },
         "drift_level":{
             "title": {
                 "en": "Drift Charge Boost",
@@ -65,7 +144,7 @@
                 "en": [
                     "When you drift, you start charging. Filling the charge gauge and releasing the drift key activates the 'Drift Boost'.",
                     "The deeper you steer into the drift, the faster the charge builds. Steering the other way (counter-steer) slows it down. (atwiki · Fandom)",
-                    "Stick direction also changes the charge time. With straight inward as 1x, neutral takes about 1.3x and straight outward 3.3x. Diagonally inward is about 1.1x with almost no loss, so keep the stick between neutral and inward on gentle corners. (theta kappa on YouTube)",
+                    "Stick direction also changes the charge time. With straight inward as 1x, neutral takes about 1.3x and straight outward 3.3x. Diagonally inward is about 1.1x with almost no loss, so keep the stick between neutral and inward on gentle corners. See 'Soft Drift' in the Skilled tab for details. (theta kappa on YouTube)",
                     "There are a total of 4 levels of Drift Boost: Lv1, Lv2, Lv3, and Lv4. The length and speed of the Drift Boost vary slightly depending on the level.",
                     "Lv1 'Drift Boost' adds +20km/h, Lv2~Lv4 'Drift Boost' adds +25km/h speed increase effect.",
                     "It lasts 0.6 seconds at Lv1, 1.8 seconds at Lv2, 3.6 seconds at Lv3, and 4.2 seconds at Lv4. (theta kappa on YouTube) The Speed Document counts only the time spent at top speed: 0.12, 1.75, 3.5, and 4 seconds. (Speed Document by Yoshister)",
@@ -78,7 +157,7 @@
                 "jp": [
                     "ドリフトを行うと「チャージ」を開始します。チャージゲージを溜めてドリフトキーを離すと、「ドリフトチャージダッシュ」が発動します。",
                     "ドリフト方向へ深く曲げるほどチャージが早く溜まり、逆に曲げる（カウンターステア）と遅くなります。(atwiki · Fandom)",
-                    "スティックの向きで溜め時間も変わります。内側真横を1倍とすると、ニュートラルは約1.3倍、外側真横は3.3倍です。内側斜めは約1.1倍でほぼロスがないため、緩いコーナーではニュートラル〜内側を保つのがおすすめです。(YouTube · theta kappa)",
+                    "スティックの向きで溜め時間も変わります。内側真横を1倍とすると、ニュートラルは約1.3倍、外側真横は3.3倍です。内側斜めは約1.1倍でほぼロスがないため、緩いコーナーではニュートラル〜内側を保つのがおすすめです。詳しくは熟練タブの「ソフトドリフト」をご参照ください。(YouTube · theta kappa)",
                     "ドリフトチャージダッシュのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、ドリフトチャージダッシュの長さと速度がわずかに変化します。",
                     "Lv1のドリフトチャージダッシュは+20km/h、Lv2～Lv4のドリフトチャージダッシュは+25km/hの速度増加効果があります。",
                     "持続時間はLv1で0.6秒、Lv2で1.8秒、Lv3で3.6秒、Lv4で4.2秒です。(YouTube · theta kappa) Speed Documentでは、最高速度を維持する時間を基準に0.12秒、1.75秒、3.5秒、4秒としています。(Speed Document by Yoshister)",
@@ -91,7 +170,7 @@
                 "kr": [
                     "드리프트를 하면 「차지」가 시작됩니다. 차지 게이지를 채운 뒤 드리프트 키를 떼면 「드리프트 차지 대시」가 발동합니다.",
                     "드리프트 방향으로 깊게 꺾을수록 차지가 빨리 쌓이고, 반대로 꺾으면(카운터 스티어) 느려집니다. (atwiki · Fandom)",
-                    "스틱 방향에 따라 차지 시간도 달라집니다. 안쪽(바로 옆)을 1배로 보면 중립은 약 1.3배, 바깥쪽은 3.3배 걸립니다. 안쪽 대각선은 약 1.1배로 손해가 거의 없으니, 완만한 코너에서는 중립~안쪽을 유지하는 것이 좋습니다. (YouTube · theta kappa)",
+                    "스틱 방향에 따라 차지 시간도 달라집니다. 안쪽(바로 옆)을 1배로 보면 중립은 약 1.3배, 바깥쪽은 3.3배 걸립니다. 안쪽 대각선은 약 1.1배로 손해가 거의 없으니, 완만한 코너에서는 중립~안쪽을 유지하는 것이 좋습니다. 자세한 내용은 숙련 탭의 「소프트 드리프트」를 참고하면 됩니다. (YouTube · theta kappa)",
                     "드리프트 차지 대시의 레벨은 총 4가지(Lv1, Lv2, Lv3, Lv4)가 있습니다. 레벨에 따라 드리프트 차지 대시의 길이와 속도가 조금씩 달라집니다.",
                     "Lv1 드리프트 차지 대시는 +20km/h, Lv2~Lv4 드리프트 차지 대시는 +25km/h 속도 증가 효과가 있습니다.",
                     "지속 시간은 Lv1 0.6초, Lv2 1.8초, Lv3 3.6초, Lv4 4.2초입니다. (YouTube · theta kappa) 스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 0.12초, 1.75초, 3.5초, 4초로 봅니다. (Speed Document by Yoshister)",
@@ -437,6 +516,7 @@
                     "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 does not reduce the loss, but your first Counter Drift fills a little over one charge level (only once). (theta kappa on YouTube)",
                     "Using 「Counter Quick Charge」 with 「Lv2 Quick Charge」 to chain Lv2 Drift Boosts is called 'Counter Snake'. See the Advanced tab for details. (X · @Tsukky_bbbb)",
                     "Repeating Counter Drifts on a straight to build charge is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
+                    "If you swing left and right too much on straights, combine it with 'Soft Drift', holding the stick diagonally inward, to keep your line more easily.",
                     "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management."
                 ],
                 "jp": [
@@ -447,6 +527,7 @@
                     "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」は消費を減らさない代わりに、最初の切りかえしで約1段階強を溜めます。（1回のみ発動）(YouTube · theta kappa)",
                     "「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発するテクニックを「カウンタースネーク」と呼びます。詳しくは応用タブを参照してください。（X · @Tsukky_bbbb）",
                     "直線で切りかえしドリフトを繰り返してチャージを溜めることを、公式では「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
+                    "直線で左右に大きく振れすぎる場合は、スティックを内側斜めに入れる「ソフトドリフト」を組み合わせると、ラインを保ちやすくなります。",
                     "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。"
                 ], 
                 "kr": [
@@ -457,6 +538,7 @@
                     "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 소모를 줄이지 않는 대신, 첫 방향 전환에서 차지를 1단계보다 조금 더 채워 줍니다. (1회만 발동) (YouTube · theta kappa)",
                     "「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 테크닉을 「카운터 스네이킹」이라고 부릅니다. 자세한 내용은 심화 탭을 참고하면 됩니다. (X · @Tsukky_bbbb)",
                     "직선에서 방향 전환 드리프트를 반복해 차지를 모으는 것을 공식에서는 「직선 드리프트」라고 부릅니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
+                    "직선에서 좌우로 너무 크게 흔들린다면, 스틱을 안쪽 대각선에 두는 「소프트 드리프트」를 함께 쓰면 라인을 유지하기 쉽습니다.",
                     "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다."
                 ]
             },
@@ -466,6 +548,61 @@
             "note_links": [
                 "https://youtu.be/pXVsFcYPAws",
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
+            ]
+        },
+        "soft_drift":{
+            "title": {
+                "en": "Soft Drift",
+                "jp": "ソフトドリフト",
+                "kr": "소프트 드리프트"
+            },
+            "description": {
+                "en": [
+                    "'Soft Drift' is a technique where you hold the stick 'diagonally inward' during a drift instead of pushing it all the way inward. Your machine turns less, but the charge builds almost as fast. (The term is borrowed from another racing game.)",
+                    "If the charge time with the stick held straight inward is 1x, diagonally inward is about 1.1x. A charge that took 2.7 seconds becomes about 3 seconds, so there is almost no loss. (theta kappa on YouTube)",
+                    "In contrast, neutral takes 1.25x to 1.7x depending on the machine type, and outward takes up to 3.3x. The green area in the image below (neutral to diagonally inward) is the efficient input range for building charge on gentle corners and straights, and the closer you are to the diagonal, the faster it builds. (theta kappa on YouTube)",
+                    "A 'Hard Drift', with the stick pushed all the way, turns too much on gentle corners. You end up using 'Counter Drift' often to fix your line, and each one costs about half of the current level's gauge and leaves you zigzagging. Steering back outward instead (counter-steer) also slows your charge a lot in the meantime.",
+                    "With a 'Soft Drift', you keep drifting in one direction and take the corner by adjusting only the stick. For a right drift, tilt it to the upper right or lower right, then move it a little toward straight inward as the corner tightens and toward neutral as it opens up.",
+                    "Keep to the 'Out-In-Out' line here as well. Enter from the outside, brush the inside, then ease the stick toward neutral and run out to the outside.",
+                    "It works well on long, gentle corners and when building charge on straights with 'Counter Drift'. You do not swing left and right as much, so your line is easier to keep. It also suits machines with high Handling that turn too much at full stick.",
+                    "On sharp corners, full stick is still better. You can mix the two within one corner: full stick for the sharp part, then the diagonal once it opens up.",
+                    "With the 'Spin Dash Kit' equipped, stick direction does not affect the charge, so you do not need to worry about this for charging. (atwiki)",
+                    "The example video below is an animation made by this site. The turning angle and speed differ from actual in-game values. (Left: repeated Counter Drifts with Hard Drift, Right: Soft Drift on the Out-In-Out line, adjusting only the stick)"
+                ],
+                "jp": [
+                    "「ソフトドリフト」は、ドリフト中にスティックを内側いっぱいまで倒さず、「内側斜め」に入れるテクニックです。マシンの曲がりは緩やかになりますが、チャージはほぼ同じ速さで溜まります。（別のレースゲームで使われていた用語です。）",
+                    "内側真横に最大まで倒した時の溜め時間を1倍とすると、内側斜めは約1.1倍です。2.7秒かかるチャージが約3秒になる程度なので、ほとんどロスがありません。(YouTube · theta kappa)",
+                    "一方、ニュートラルはマシンタイプによって1.25～1.7倍、外側は3.3倍まで遅くなります。下の図の緑の範囲（ニュートラル～内側斜め）が、緩いコーナーや直線でチャージを溜めたい時に効率的な入力範囲で、斜めに近いほど早く溜まります。(YouTube · theta kappa)",
+                    "スティックを最大まで倒す「ハードドリフト」は、緩いコーナーでは曲がりすぎます。ラインを合わせるために「切りかえしドリフト」が増え、そのたびに今の段階のチャージゲージを約半分失い、ラインもジグザグに乱れます。切りかえす代わりにスティックを外側へ戻しても（カウンターステア）、その間はチャージが大きく遅くなります。",
+                    "「ソフトドリフト」では、同じ方向のドリフトを維持したまま、スティックの調整だけでコーナーを抜けます。右ドリフトならスティックを右上か右下に倒し、コーナーが急になったら内側真横の方へ、緩くなったらニュートラルの方へ少しずつ動かします。",
+                    "この時も「アウト・イン・アウト」のラインを守りましょう。外側から進入して内側をかすめたら、スティックをニュートラルの方へ戻しながら外側へ抜けます。",
+                    "緩くて長いコーナーや、「切りかえしドリフト」で直線のチャージを溜める時におすすめです。左右に大きく振れないので、走行ラインを保ちやすくなります。「ハンドリング」が高く、最大まで倒すと曲がりすぎるマシンにも合っています。",
+                    "急なコーナーでは最大まで倒す方が有効です。1つのコーナーの中でも、急な部分は最大まで倒し、緩くなったら斜めに切り替えるというように使い分けましょう。",
+                    "「スピンダッシュキット」を装備すると、スティックの向きがチャージに影響しないため、チャージの面では気にする必要がありません。(atwiki)",
+                    "以下のサンプル動画は当サイトで制作したアニメーションです。曲がる角度と速度は実際のゲームの数値とは異なります。（左：ハードドリフトで切りかえしを繰り返す場合、右：ソフトドリフトでスティックを調整しながらアウト・イン・アウトで抜ける場合）"
+                ],
+                "kr": [
+                    "「소프트 드리프트」는 드리프트 중 스틱을 안쪽으로 끝까지 꺾지 않고 '안쪽 대각선'에 두는 테크닉입니다. 머신은 덜 꺾이는데 차지는 거의 그대로 빠르게 모입니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
+                    "스틱을 안쪽 바로 옆으로 끝까지 꺾었을 때의 차지 시간을 1배로 보면, 안쪽 대각선은 약 1.1배입니다. 2.7초 걸리던 차지가 약 3초로 늘어나는 정도라 손해가 거의 없습니다. (YouTube · theta kappa)",
+                    "반면 중립은 머신 타입에 따라 1.25~1.7배, 바깥쪽은 3.3배까지 느려집니다. 아래 그림의 초록색 범위(중립~안쪽 대각선)가 완만한 코너나 직선에서 차지를 모을 때 효율적인 입력 범위이고, 대각선에 가까울수록 더 빨리 모입니다. (YouTube · theta kappa)",
+                    "스틱을 끝까지 꺾는 「하드 드리프트」는 완만한 코너에서 너무 많이 꺾입니다. 라인을 맞추려고 「방향 전환 드리프트」를 자주 하게 되고, 그때마다 현재 단계의 차지 게이지를 약 절반 잃으면서 라인도 지그재그로 흐트러집니다. 전환하는 대신 스틱을 바깥쪽으로 되돌려도(카운터 스티어) 그동안 차지가 크게 느려집니다.",
+                    "「소프트 드리프트」는 한 방향 드리프트를 유지한 채 스틱만 조절해 코너를 통과합니다. 오른쪽 드리프트라면 스틱을 오른쪽 위나 오른쪽 아래로 기울이고, 코너가 급해지면 안쪽 바로 옆으로, 완만해지면 중립 쪽으로 조금씩 옮기면 됩니다.",
+                    "이때도 「아웃-인-아웃」 라인을 지키는 것이 좋습니다. 바깥쪽에서 진입해 안쪽을 스친 뒤, 스틱을 중립 쪽으로 풀며 바깥쪽으로 빠져나가면 됩니다.",
+                    "완만하고 긴 코너나, 「방향 전환 드리프트」로 직선에서 차지를 모을 때 쓰기 좋습니다. 좌우로 크게 흔들리지 않아 주행 라인을 유지하기 쉽습니다. 「핸들링」이 높아 스틱을 끝까지 꺾으면 너무 많이 꺾이는 머신에도 잘 맞습니다.",
+                    "급한 코너에서는 끝까지 꺾는 편이 좋습니다. 한 코너 안에서도 급한 부분은 끝까지 꺾고, 완만해지면 대각선으로 바꾸는 식으로 섞어 쓰면 됩니다.",
+                    "「스핀 대시 키트」를 장착하면 스틱 방향이 차지에 영향을 주지 않으므로, 차지 면에서는 신경 쓰지 않아도 됩니다. (atwiki)",
+                    "아래 예시 영상은 사이트에서 제작한 애니메이션입니다. 꺾이는 각도와 속도는 실제 게임 수치와 다릅니다. (왼쪽: 하드 드리프트로 방향 전환을 반복하는 경우, 오른쪽: 소프트 드리프트로 스틱을 조절하며 아웃-인-아웃으로 통과하는 경우)"
+                ]
+            },
+            "line_images": {
+                "2": "soft_drift_stick.png"
+            },
+            "sample": [
+                "soft_drift_compare_v3.mp4"
+            ],
+            "note_links": [
+                "https://youtu.be/pXVsFcYPAws?t=394",
+                "https://w.atwiki.jp/sonicracingcw/pages/158.html"
             ]
         },
         "accel_control" :{

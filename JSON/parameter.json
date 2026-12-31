@@ -118,8 +118,9 @@
         "detail":{
             "en": [
                 "The higher it is, the sharper you turn, and the easier it is to fine-tune your drift angle with the stick.",
+                "Even with the stick held all the way, there is a limit to how sharply the machine turns, and Handling raises that limit. The lower your Handling, the more important it is to enter corners from the outside. See 'Out-In-Out' in the 'Technique' tab for details.",
                 "The difference is hard to show in a video, but you feel it right away when Handling rises a lot, for example with 'Hyper Ring Engine'.",
-                "Too high is a problem too. With something like a Handling machine plus a Handling character, you turn too much even with the stick in neutral or pointed inward. You end up steering outward more, which slows your charge and makes straight-line drifting harder.",
+                "Too high is a problem too. With something like a Handling machine plus a Handling character, you turn too much even with the stick in neutral or pointed inward. You end up steering outward more, which slows your charge and makes straight-line drifting harder. In that case, use 'Soft Drift', holding the stick diagonally inward, to turn less. (See the 'Technique' tab)",
                 "Around 40~60 is usually easy to handle. Adjust it to the course and your own feel.",
                 "Handling itself does not change charge speed. Charge builds faster the deeper you steer into the drift, and Handling only changes how much you need to steer.",
                 "High Handling does not mean faster cornering. Handling-type machines are fast in corners because of their machine type bonus (+2 km/h while drifting, +4 km/h during a boost).",
@@ -127,8 +128,9 @@
             ],
             "jp": [
                 "高いほど鋭く曲がり、ドリフト中にスティックで角度を細かく調整しやすくなります。",
+                "スティックを最大まで倒しても曲がる角度には限界があり、ハンドリングが高いほどその限界が上がります。ハンドリングが低いほど、コーナーに外側から進入することが大切です。詳細は「テクニック」タブの「アウト・イン・アウト」をご参照ください。",
                 "違いを動画で見せるのは難しいですが、「ハイパーリングエンジン」などでハンドリングが大きく上がるとすぐに体感できます。",
-                "高すぎるのも問題です。「ハンドリングマシン＋ハンドリングキャラ」のように高くすると、スティックを内側やニュートラルにしても曲がりすぎます。外側に入れる場面が増えてチャージが遅くなり、直線ドリフトもしにくくなります。",
+                "高すぎるのも問題です。「ハンドリングマシン＋ハンドリングキャラ」のように高くすると、スティックを内側やニュートラルにしても曲がりすぎます。外側に入れる場面が増えてチャージが遅くなり、直線ドリフトもしにくくなります。その場合は、スティックを内側斜めに入れる「ソフトドリフト」で曲がる量を抑えましょう。（「テクニック」タブ参照）",
                 "基本的には40～60くらいが扱いやすいです。コースや自分の感覚に合わせて調整しましょう。",
                 "ハンドリング自体はチャージ速度に影響しません。チャージはドリフト方向へ深く曲げるほど速くなり、ハンドリングで曲げる量が変わるだけです。",
                 "ハンドリングが高いからといってコーナーが速くなるわけではありません。ハンドリングタイプのマシンがコーナーで速いのは、マシンタイプの補正によるものです。（ドリフト中+2km/h、ブースト中+4km/h）",
@@ -136,8 +138,9 @@
             ],
             "kr": [
                 "높을수록 더 많이 꺾이고, 드리프트 중 스틱으로 각도를 세밀하게 조절하기 쉬워집니다.",
+                "스틱을 끝까지 꺾어도 꺾이는 각도에는 한계가 있고, 핸들링이 높을수록 그 한계가 커집니다. 핸들링이 낮을수록 코너에 바깥쪽에서 진입하는 것이 중요합니다. 자세한 내용은 「테크닉」 탭의 「아웃-인-아웃」을 참고하면 됩니다.",
                 "차이를 영상으로 보여 주기는 어렵지만, 「하이퍼 링 엔진」처럼 핸들링이 크게 오르면 바로 체감됩니다.",
-                "너무 높아도 문제입니다. '핸들링 머신 + 핸들링 캐릭터'처럼 높게 맞추면 스틱을 안쪽이나 중립에 둬도 너무 많이 꺾입니다. 바깥으로 꺾는 일이 늘어 차지가 느려지고, 직선 드리프트도 어려워집니다.",
+                "너무 높아도 문제입니다. '핸들링 머신 + 핸들링 캐릭터'처럼 높게 맞추면 스틱을 안쪽이나 중립에 둬도 너무 많이 꺾입니다. 바깥으로 꺾는 일이 늘어 차지가 느려지고, 직선 드리프트도 어려워집니다. 이럴 때는 스틱을 안쪽 대각선에 두는 「소프트 드리프트」로 꺾이는 양을 줄이면 됩니다. (「테크닉」 탭 참고)",
                 "보통은 40~60 정도가 다루기 쉽습니다. 코스와 자신의 감각에 맞게 조절하는 것이 좋습니다.",
                 "핸들링 수치 자체는 차지 속도에 영향이 없습니다. 차지는 드리프트 방향으로 깊게 꺾을수록 빨라지는데, 핸들링은 꺾는 양만 바꿀 뿐입니다.",
                 "핸들링이 높다고 코너를 빨리 도는 것은 아닙니다. 핸들링 타입 머신이 코너에서 빠른 것은 머신 타입 보정 덕분입니다. (드리프트 중 +2km/h, 부스트 중 +4km/h)",
