@@ -3881,9 +3881,9 @@
                 },
                 "shortcut_003":{
                     "title":{
-                        "en" : "Final Lap Triple Shortcuts (Hidden Ramp Behind 'G.U.N.' Crates)",
-                        "jp" : "ファイナルラップの3連続ショートカット（「G.U.N.」木箱に隠れたジャンプ台）",
-                        "kr" : "파이널 랩 3연속 숏컷 (「G.U.N.」 나무 상자 속 숨은 점프대)"
+                        "en" : "Final Lap Triple Shortcuts",
+                        "jp" : "ファイナルラップの3連続ショートカット",
+                        "kr" : "파이널 랩 3연속 숏컷"
                     },
                     "description":{
                         "en" : [
