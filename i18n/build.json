@@ -145,6 +145,11 @@
       "jp": "代替ビルド",
       "kr": "대체 빌드"
     },
+    "alternativeBuildsRound": {
+      "en": "LC{n} alternative builds",
+      "jp": "LC{n} 代替ビルド",
+      "kr": "LC{n} 대체 빌드"
+    },
     "alternativeBuildN": {
       "en": "Alt. {n}",
       "jp": "代替 {n}",
