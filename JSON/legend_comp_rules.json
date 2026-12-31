@@ -258,5 +258,36 @@
     "ex_gadget": "gadget_097",
     "banned_gadget_ids": [],
     "version": "1.4.3"
+  },
+  {
+    "round": 9,
+    "rule_type": "normal",
+    "title": {
+      "en": "Standard",
+      "jp": "通常",
+      "kr": "일반"
+    },
+    "description": {
+      "en": "No special rules. Equip gadgets on your plate as usual.",
+      "jp": "特殊ルールはありません。通常どおりガジェットプレートを編成できます。",
+      "kr": "특수 룰이 없습니다. 평소와 같이 가젯 플레이트를 구성할 수 있습니다."
+    },
+    "description_short": {
+      "en": "There are no special rules.",
+      "jp": "特殊なルールはありません。",
+      "kr": "특수한 룰이 없습니다."
+    },
+    "schedule": {
+      "start": "2026-12-11",
+      "end": "2026-12-22"
+    },
+    "schedule_us": {
+      "start": "2026-12-10",
+      "end": "2026-12-21"
+    },
+    "allowed_slots": [],
+    "ex_gadget": null,
+    "banned_gadget_ids": [],
+    "version": "2.0.1"
   }
 ]

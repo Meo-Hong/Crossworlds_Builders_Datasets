@@ -337,6 +337,26 @@
       "jp": "{count}件",
       "kr": "{count}개 가젯"
     },
+    "metaAnalysisSuperGadgetsTitle": {
+      "en": "Super Slot usage",
+      "jp": "スーパースロット使用率",
+      "kr": "슈퍼 슬롯 사용률"
+    },
+    "metaAnalysisGadgetSlotAll": {
+      "en": "All slots",
+      "jp": "全スロット",
+      "kr": "전체 슬롯"
+    },
+    "metaAnalysisGadgetSlotSuper": {
+      "en": "Super Slot",
+      "jp": "スーパースロット",
+      "kr": "슈퍼 슬롯"
+    },
+    "metaAnalysisGadgetSlotFilter": {
+      "en": "Filter by slot",
+      "jp": "スロットで絞り込み",
+      "kr": "슬롯별 보기"
+    },
     "metaAnalysisRulesTitle": {
       "en": "Main-build rules",
       "jp": "主要ビルド基準",
