@@ -219,8 +219,8 @@
                     "There are a total of 4 levels of Air Trick Boost: Lv1, Lv2, Lv3, and Lv4. The speed and duration of the Air Trick Boost vary slightly depending on the level. Lv4 requires an additional gadget to activate.",
                     "The Lv1 Air Trick Boost provides a +20km/h speed increase effect, while Lv2 to Lv4 Air Trick Boosts provide a +25km/h speed increase effect.",
                     "The Air Trick Boost lasts 0.6 seconds at Lv1, 1.4 seconds at Lv2, 2.4 seconds at Lv3, and 4.4 seconds at Lv4. (theta kappa on YouTube) The Speed Document counts only the time spent at top speed: 0.12, 0.5, 2, and 4 seconds. (Speed Document by Yoshister)",
-                    "The level does not go up past 3 tricks, but each extra Air Trick makes the Lv3 boost last 0.1 seconds longer, up to 4.2 seconds. (theta kappa on YouTube)",
-                    "Equipping 'Ultimate Air Trick' replaces Lv3 Air Tricks with Lv4 Air Tricks. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing.",
+                    "The level does not go up past 3 tricks, but each extra Air Trick makes the boost last 0.1 seconds longer, up to 4.2 seconds at Lv3 and 6.2 seconds at Lv4. (theta kappa on YouTube)",
+                    "Equipping 'Ultimate Air Trick' replaces Lv3 Air Tricks with Lv4 Air Tricks. It does not add another level above Lv3, so you still need only 3 tricks. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. The flame turns rainbow, and the boost lasts about 2 seconds longer than Lv3. (theta kappa on YouTube)",
                     "You cannot trick during Flight Form, but you can when passing through a Transform Gate, within a short window. (atwiki · Fandom)"
                 ],
                 "jp": [
@@ -230,8 +230,8 @@
                     "エアトリックブーストのレベルは全4段階（Lv1、Lv2、Lv3、Lv4）あります。レベルに応じて、エアトリックブーストの速度と持続時間がわずかに変化します。Lv4は追加のガジェットが必要です。",
                     "Lv1のエアトリックブーストは+20km/h、Lv2～Lv4のエアトリックブーストは+25km/hの速度増加効果があります。",
                     "エアトリックブーストの持続時間は、Lv1で0.6秒、Lv2で1.4秒、Lv3で2.4秒、Lv4で4.4秒です。(YouTube · theta kappa) Speed Documentでは、最高速度を維持する時間を基準に0.12秒、0.5秒、2秒、4秒としています。(Speed Document by Yoshister)",
-                    "3回を超えてもレベルは上がりませんが、1回増えるごとにLv3ブーストの持続時間が0.1秒ずつ伸び、最大4.2秒になります。(YouTube · theta kappa)",
-                    "「アルティメットエアトリック」を装着すると、Lv3エアトリックがLv4エアトリックに置き換わります。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。",
+                    "3回を超えてもレベルは上がりませんが、1回ごとにブーストの持続時間が0.1秒ずつ伸びます。Lv3は最大4.2秒、Lv4は最大6.2秒まで続きます。(YouTube · theta kappa)",
+                    "「アルティメットエアトリック」を装着すると、Lv3エアトリックがLv4エアトリックに置き換わります。Lv3の上にもう1段階増えるわけではないため、必要な回数は同じ3回です。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。炎は虹色になり、加速もLv3より約2秒長く続きます。(YouTube · theta kappa)",
                     "飛行フォーム中は使えませんが、変形ゲートを通過する時は短いタイミング内で行えます。(atwiki · Fandom)"
                 ],
                 "kr": [
@@ -241,8 +241,8 @@
                     "에어 트릭 부스트의 레벨은 총 4가지(Lv1, Lv2, Lv3, Lv4)가 있습니다. 레벨에 따라 속도와 지속 시간이 조금씩 달라지며, Lv4는 추가 가젯을 장착해야 발동할 수 있습니다.",
                     "Lv1 에어 트릭 부스트는 +20km/h, Lv2~Lv4 에어 트릭 부스트는 +25km/h 속도 증가 효과가 있습니다.",
                     "에어 트릭 부스트의 지속 시간은 Lv1 0.6초, Lv2 1.4초, Lv3 2.4초, Lv4 4.4초입니다. (YouTube · theta kappa) 스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 0.12초, 0.5초, 2초, 4초로 봅니다. (Speed Document by Yoshister)",
-                    "3회를 넘겨도 레벨은 더 오르지 않지만, 1회 늘 때마다 Lv3 부스트의 지속 시간이 0.1초씩 늘어나 최대 4.2초가 됩니다. (YouTube · theta kappa)",
-                    "「얼티밋 에어 트릭」을 장착하면 Lv3 에어 트릭이 Lv4 에어 트릭으로 대체됩니다. 3번 이상 에어 트릭에 성공하면 2초 동안 무적 상태가 되며, 착지 시 Lv4 에어 트릭 부스트가 발동합니다.",
+                    "3회를 넘겨도 레벨은 더 오르지 않지만, 1회 늘 때마다 부스트의 지속 시간이 0.1초씩 늘어납니다. Lv3는 최대 4.2초, Lv4는 최대 6.2초까지 이어집니다. (YouTube · theta kappa)",
+                    "「얼티밋 에어 트릭」을 장착하면 Lv3 에어 트릭이 Lv4 에어 트릭으로 교체됩니다. Lv3 위에 한 단계가 더 생기는 것이 아니므로, 똑같이 3번만 성공하면 됩니다. 3번 이상 성공하면 2초 동안 무적 상태가 되고, 착지 시 Lv4 에어 트릭 부스트가 발동합니다. 불꽃은 무지개색으로 바뀌고 부스트도 Lv3보다 약 2초 더 이어집니다. (YouTube · theta kappa)",
                     "비행 모드 중에는 쓸 수 없지만, 변신 게이트를 지날 때는 짧은 타이밍 안에 할 수 있습니다. (atwiki · Fandom)"
                 ]
             },

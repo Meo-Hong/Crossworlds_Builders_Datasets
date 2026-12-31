@@ -1,30 +1,32 @@
 {
   "speedTypes": {
+    "rowImages": [["guide/speed/boost_sparkflame.webp"], ["gadget_019.png"], ["types/Speed_icon_small.png"]],
+    "gauge": {"base": 186, "cap": 224, "boostCap": 254, "caption": {"en": "At Speed 100", "jp": "スピード100の場合", "kr": "스피드 100 기준"}, "segments": {"en": ["Base Speed", "Additional Speed", "Boost"], "jp": ["基本速度", "追加速度", "ブースト"], "kr": ["기본 속도", "추가 속도", "부스트"]}, "marks": {"en": ["Normal cap", "Cap during a boost"], "jp": ["通常の上限", "ブースト中の上限"], "kr": ["평소 상한", "부스트 중 상한"]}},
     "title": {
       "en": "Speed types and caps",
       "jp": "速度の種類と上限",
       "kr": "속도 종류와 상한"
     },
     "columns": {
-      "en": ["Type", "Examples", "Cap / Stacking"],
-      "jp": ["種類", "主な例", "上限 / 重複"],
-      "kr": ["종류", "대표 예시", "상한 / 중첩"]
+      "en": ["Type", "Cap", "Examples", "Stacking"],
+      "jp": ["種類", "上限", "主な例", "重複"],
+      "kr": ["종류", "상한", "대표 예시", "중첩"]
     },
     "rows": {
       "en": [
-        ["Boost (Active)", "Drift Charge Boost, Air Trick Boost, Dash Panels, Boost items, Collision Boost, Hit and Run, Duel Boost", "+40km/h in total (5 stages). +20 is 1 stage, +25 is 2, +30 is 3, and each extra stage adds +5km/h"],
-        ["Additional Speed (Passive)", "Ring count, Slipstream, Ring Gain Boost, Shield, Ring Engine gadgets, drift speed correction", "+38km/h, added as is"],
-        ["Base Speed", "Speed stat", "No cap (Speed stat up to 100), added as is"]
+        ["Boost (Active)", "+40km/h (5 stages)", "Drift Charge Boost, Air Trick Boost, Dash Panels, Boost items, Collision Boost, Hit and Run, Duel Boost", "+20 is 1 stage, +25 is 2, +30 is 3, and each extra stage adds +5km/h"],
+        ["Additional Speed (Passive)", "+38km/h", "Ring count, Slipstream, Ring Gain Boost, Shield, Ring Engine gadgets, drift speed correction", "Added as is"],
+        ["Base Speed", "None (Speed up to 100)", "Speed stat", "Added as is"]
       ],
       "jp": [
-        ["ブースト（アクティブ）", "ドリフトチャージダッシュ、エアトリックブースト、ダッシュパネル、加速アイテム、ぶつかりダッシュ、アタックダッシュ、デュエルブースト", "合計+40km/h（5段）。+20は1段、+25は2段、+30は3段で、1段増えるごとに+5km/h"],
-        ["追加速度（パッシブ）", "リング数、スリップストリーム、リングゲットダッシュ、シールド、リングエンジン系ガジェット、ドリフト中の速度補正", "+38km/h、そのまま加算"],
-        ["基本速度", "スピードのパラメータ", "上限なし（スピードは100まで）、そのまま加算"]
+        ["ブースト（アクティブ）", "+40km/h（5段）", "ドリフトチャージダッシュ、エアトリックブースト、ダッシュパネル、加速アイテム、ぶつかりダッシュ、アタックダッシュ、デュエルブースト", "+20は1段、+25は2段、+30は3段で、1段増えるごとに+5km/h"],
+        ["追加速度（パッシブ）", "+38km/h", "リング数、スリップストリーム、リングゲットダッシュ、シールド、リングエンジン系ガジェット、ドリフト中の速度補正", "そのまま加算"],
+        ["基本速度", "なし（スピード100まで）", "スピードのパラメータ", "そのまま加算"]
       ],
       "kr": [
-        ["부스트 (액티브)", "드리프트 차지 대시, 에어 트릭 부스트, 대시 패널, 가속 아이템, 범프 대시, 어택 대시, 듀얼 부스트", "합계 +40km/h (5단). +20은 1단, +25는 2단, +30은 3단이며 1단 늘 때마다 +5km/h"],
-        ["추가 속도 (패시브)", "링 개수, 슬립스트림, 링 획득 대시, 방패, 링 엔진 계열 가젯, 드리프트 중 속도 보정", "+38km/h, 그대로 합산"],
-        ["기본 속도", "스피드 파라미터", "상한 없음 (스피드 파라미터는 100까지), 그대로 합산"]
+        ["부스트 (액티브)", "+40km/h (5단)", "드리프트 차지 대시, 에어 트릭 부스트, 대시 패널, 가속 아이템, 범프 대시, 어택 대시, 듀얼 부스트", "+20은 1단, +25는 2단, +30은 3단이며 1단 늘 때마다 +5km/h"],
+        ["추가 속도 (패시브)", "+38km/h", "링 개수, 슬립스트림, 링 획득 대시, 방패, 링 엔진 계열 가젯, 드리프트 중 속도 보정", "그대로 합산"],
+        ["기본 속도", "없음 (스피드 100까지)", "스피드 파라미터", "그대로 합산"]
       ]
     },
     "notes": {
@@ -85,6 +87,7 @@
     }
   },
   "speedModeCompare": {
+    "rowImages": [["guide/speed/mode_group.svg"], ["guide/speed/mode_sonic.svg"], ["guide/speed/mode_super_sonic.svg"]],
     "title": {
       "en": "Top speed and caps (Speed 100, 100 rings)",
       "jp": "最高速度と上限（スピード100・リング100枚）",
@@ -150,12 +153,12 @@
   },
   "groupSpeedDistance": {
     "title": {
-      "en": "Group Speed: distance from the leading teammate",
-      "jp": "グループスピード：味方の先頭からの距離補正",
-      "kr": "그룹 스피드: 팀 선두와의 거리 보정"
+      "en": "Group Speed: Speed Correction by Distance",
+      "jp": "グループスピード：距離に応じた速度補正",
+      "kr": "그룹 스피드: 속도 견인 보정"
     },
     "columns": {
-      "en": ["Distance", "Additional Speed"],
+      "en": ["Distance from the leading teammate", "Additional Speed"],
       "jp": ["味方の先頭からの距離", "追加速度"],
       "kr": ["팀 선두와의 거리", "추가 속도"]
     },
@@ -178,15 +181,19 @@
     },
     "notes": {
       "en": [
-        "Rises by about +4km/h for every 30m. (3-team match, driving straight)",
+        "Your speed is corrected based on your distance from the leading teammate. In team races, the farther ahead a team's top player is, the faster their teammates get. (Official manual)",
+        "It rises by about +4km/h for every 30m from the leader and stops at +40km/h from 300m. (3-team match, driving straight)",
         "When the Team Gauge fills up, 'Super Team Boost' triggers: +25km/h for 4 to 10 seconds, ignoring runoff slowdown."
       ],
       "jp": [
-        "30mごとに約+4km/hずつ上がります。（3チーム戦・直進時）",
+        "味方の先頭との距離に応じて速度が補正されます。グループ戦では、チーム内のトップが先行するほど味方が速度アップします。（公式マニュアル）",
+        "味方の先頭からの距離30mごとに約+4km/hずつ上がり、300m以上では+40km/hで頭打ちになります。（3チーム戦・直進時）",
         "チームゲージが溜まると「スーパーチームダッシュ」が発動し、+25km/hが4〜10秒続きます。ランオフ減速も無視します。"
       ],
       "kr": [
-        "30m마다 약 +4km/h씩 오릅니다. (3팀전 · 직진 기준)",
+        "그룹전에서는 팀의 선두가 앞서나갈수록 팀 멤버의 속도도 빨라집니다. (공식 매뉴얼)",
+        "이 효과의 공식 명칭은 따로 없습니다. 「속도 견인 보정」은 카트라이더에서 쓰이는 「견인」이라는 용어를 가져온 표현이며, 여기서는 1등이 아니라 팀의 선두와의 거리가 기준입니다.",
+        "팀 선두와의 거리 30m마다 약 +4km/h씩 오르고, 300m부터는 +40km/h에서 더 오르지 않습니다. (3팀전 · 직진 기준)",
         "팀 게이지가 차면 「슈퍼 팀 대시」가 발동해 4~10초 동안 +25km/h를 받고, 런 오프 감속도 무시합니다."
       ]
     },
@@ -203,6 +210,9 @@
     ]
   },
   "boostStages": {
+    "intro": {"en": "Each boost takes up 1 to 3 stages, and overlapping boosts add their stages together. They stack up to 5 stages, and anything beyond that adds no speed.", "jp": "ブーストごとに1〜3段を使い、重ねると段数が合計されます。積めるのは最大5段までで、あふれた分は速度に反映されません。", "kr": "부스트마다 1~3단을 차지하고, 겹쳐 쓰면 단수가 합쳐집니다. 최대 5단까지 쌓이고, 넘친 단수는 속도에 반영되지 않습니다."},
+    "exampleTitle": {"en": "Stacking examples", "jp": "重ねて使う例", "kr": "겹쳐 쓰는 예"},
+    "examples": [{"parts": [{"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}, {"image": "guide/speed/dash_panel.webp", "stages": 2, "label": {"en": "Dash Panel", "jp": "ダッシュパネル", "kr": "대시 패널"}}], "caption": {"en": "1 stage is left before the cap.", "jp": "上限まであと1段残っています。", "kr": "상한까지 1단이 남습니다."}}, {"parts": [{"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}, {"image": "guide/speed/dash_panel.webp", "stages": 2, "label": {"en": "Dash Panel", "jp": "ダッシュパネル", "kr": "대시 패널"}}, {"image": "item/Boost.webp", "stages": 2, "label": {"en": "Boost", "jp": "ブースト", "kr": "부스트"}}], "caption": {"en": "1 stage overflows, so the Boost item only adds +5km/h.", "jp": "1段あふれるため、「ブースト」を使っても+5km/hしか伸びません。", "kr": "1단이 넘쳐서, 「부스트」를 써도 +5km/h만 오릅니다."}}, {"parts": [{"image": "item/TripleBoost.webp", "stages": 3, "label": {"en": "King Boost", "jp": "キングブースト", "kr": "킹 부스트"}}, {"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}], "caption": {"en": "Reaches the cap with nothing wasted.", "jp": "あふれることなく上限に届きます。", "kr": "넘치는 단수 없이 상한에 도달합니다."}}],
     "sectionTitle": {
       "en": "Boost stages (stacking)",
       "jp": "ブーストの段数（重複）",
@@ -210,6 +220,7 @@
     }
   },
   "boostStageTypes": {
+    "boostImages": [[["guide/speed/level_sparkflame_1.webp"], ["guide/speed/level_sparkflame_1.webp"]], [["guide/speed/level_sparkflame_2.webp", "guide/speed/level_sparkflame_3.webp", "guide/speed/level_sparkflame_4.webp"], ["guide/speed/dash_panel.webp"], ["item/Boost.webp"], ["gadget_024.png"], ["gadget_119.png"], ["guide/speed/super_team_dash.webp"]], [["item/TripleBoost.webp"], ["guide/speed/duel_boost.webp"]]],
     "title": {
       "en": "Stages per boost",
       "jp": "ブーストごとの段数",
@@ -279,18 +290,15 @@
     },
     "notes": {
       "en": [
-        "Example: Lv3 Charge Boost (2 stages) + Dash Panel (2 stages) = 4 stages, +35km/h. Adding a Boost item on top only gives the last stage, +5km/h.",
-        "This is why a Boost item late in a race may not add much speed. Keep boosts from running out first, then stack them when you can.",
+        "A Boost item late in a race may not add much speed because your stages are already nearly full. Keep boosts from running out first, then stack them when you can.",
         "Based on Sonic Speed. In Super Sonic Speed each stage adds only +3km/h."
       ],
       "jp": [
-        "例：Lv3チャージダッシュ（2段）＋ダッシュパネル（2段）＝4段で+35km/h。さらにブーストを使っても、残り1段分の+5km/hしか伸びません。",
-        "レース終盤にブーストが伸びきらないのはこのためです。まずブーストを切らさないことを優先し、余裕があれば重ねましょう。",
+        "レース終盤にブーストが伸びきらないのは、すでに段数がほぼ埋まっているためです。まずブーストを切らさないことを優先し、余裕があれば重ねましょう。",
         "「ソニックスピード」基準です。スーパーソニックスピードでは1段につき+3km/hしか伸びません。"
       ],
       "kr": [
-        "예: Lv3 차지 대시(2단) + 대시 패널(2단) = 4단으로 +35km/h입니다. 여기에 「부스트」를 써도 남은 1단만큼 +5km/h만 오릅니다.",
-        "레이스 후반에 「부스트」를 써도 속도가 잘 안 오르는 이유입니다. 부스트가 끊기지 않게 하는 것을 먼저 챙기고, 여유가 있으면 겹치는 것이 좋습니다.",
+        "레이스 후반에 「부스트」를 써도 속도가 잘 안 오르는 것은 이미 단수가 거의 차 있기 때문입니다. 부스트가 끊기지 않게 하는 것을 먼저 챙기고, 여유가 있으면 겹치는 것이 좋습니다.",
         "소닉 스피드 기준입니다. 슈퍼 소닉 스피드에서는 1단에 +3km/h만 오릅니다."
       ]
     },
@@ -316,6 +324,7 @@
     ]
   },
   "slipstreamRingDashCap": {
+    "rowImages": [["gadget_019.png"], ["gadget_017.png"], ["gadget_085.png"], ["gadget_016.png"], ["gadget_016.png"], ["gadget_079.png"]],
     "sectionTitle": {
       "en": "Additional speed increase tables",
       "jp": "追加速度上昇の表",
@@ -376,6 +385,8 @@
     }
   },
   "ringGainDash": {
+    "rowImages": [["guide/speed/ring.webp"], ["item/BonusRing.webp"], ["guide/speed/ring_empty.webp"], ["guide/speed/ring_get.webp"]],
+    "chart": {"xLabel": {"en": "Rings", "jp": "リング数", "kr": "링 개수"}, "yLabel": {"en": "Speed increase (km/h)", "jp": "速度増加 (km/h)", "kr": "속도 증가 (km/h)"}, "xTooltip": {"en": "{x} rings", "jp": "{x}リング", "kr": "링 {x}개"}, "x": {"min": 0, "max": 120, "step": 20}, "y": {"min": 0, "max": 16, "step": 4, "decimals": 1}, "series": [{"key": "speed", "kind": "line", "tone": "accent", "label": {"en": "Speed increase", "jp": "速度増加", "kr": "속도 증가"}}], "points": [{"x": 0, "speed": 0}, {"x": 20, "speed": 1.4}, {"x": 40, "speed": 2.8}, {"x": 60, "speed": 4.2}, {"x": 80, "speed": 5.6}, {"x": 99, "speed": 7}, {"x": 100, "speed": 14}, {"x": 120, "speed": 14}]},
     "title": {
       "en": "Ring Gain Speed Increase",
       "jp": "リング数に応じた速度増加効果",
@@ -438,6 +449,7 @@
     }
   },
   "hyperRingEngineEffect": {
+    "titleImage": "gadget_100.png",
     "title": {
       "en": "Effect summary",
       "jp": "効果まとめ",
@@ -707,6 +719,7 @@
     ]
   },
   "typeSpeedCap": {
+    "rowImages": [["types/Speed_icon_small.png"], ["types/accel_icon_small.png"], ["types/handling_icon_small.png"], ["types/power_icon_small.png"], ["types/boost_icon_small.png"]],
     "title": {
       "en": "Type-specific additional speed cap",
       "jp": "タイプ別追加速度上限",
@@ -792,6 +805,7 @@
     }
   },
   "driftSpeedCorrectionSonic": {
+    "rowImages": [["types/handling_icon_small.png"], ["types/accel_icon_small.png", "types/boost_icon_small.png"], ["types/Speed_icon_small.png"], ["types/power_icon_small.png"]],
     "title": {
       "en": "Sonic Speed",
       "jp": "ソニックスピード",
@@ -844,6 +858,7 @@
     }
   },
   "driftSpeedCap": {
+    "rowImages": [["types/handling_icon_small.png"], ["types/boost_icon_small.png"], ["types/Speed_icon_small.png", "types/accel_icon_small.png", "types/power_icon_small.png"]],
     "title": {
       "en": "Speed cap while drifting (Sonic Speed)",
       "jp": "ドリフト中の速度上限（ソニックスピード）",
@@ -887,6 +902,7 @@
     }
   },
   "driftSpeedCorrectionGroup": {
+    "rowImages": [["types/handling_icon_small.png"], ["types/boost_icon_small.png"], ["types/Speed_icon_small.png", "types/accel_icon_small.png"], ["types/power_icon_small.png"]],
     "title": {
       "en": "Group Speed",
       "jp": "グループスピード",
@@ -930,6 +946,7 @@
     }
   },
   "driftSpeedCorrectionSuperSonic": {
+    "rowImages": [["types/handling_icon_small.png"], ["types/boost_icon_small.png"], ["types/accel_icon_small.png"], ["types/Speed_icon_small.png"], ["types/power_icon_small.png"]],
     "title": {
       "en": "Super Sonic Speed",
       "jp": "スーパーソニックスピード",
@@ -1012,6 +1029,7 @@
     }
   },
   "driftBoostSpeed": {
+    "rowImages": [["guide/speed/level_sparkflame_1.webp"], ["guide/speed/level_sparkflame_2.webp"], ["guide/speed/level_sparkflame_3.webp"], ["guide/speed/level_sparkflame_4.webp"]],
     "title": {
       "en": "Drift Boost Speed Table",
       "jp": "ドリフトチャージダッシュ速度表",
@@ -1067,6 +1085,7 @@
     }
   },
   "AirTrickBoostSpeed": {
+    "rowImages": [["guide/speed/level_sparkflame_1.webp"], ["guide/speed/level_sparkflame_2.webp"], ["guide/speed/level_sparkflame_3.webp"], ["guide/speed/level_sparkflame_4.webp"]],
     "title": {
       "en": "Air Trick Boost Speed Table",
       "jp": "エアトリックブースト速度表",
@@ -1082,46 +1101,48 @@
         ["Lv1", "+20km/h (0.6 sec)"],
         ["Lv2", "+25km/h (1.4 sec)"],
         ["Lv3", "+25km/h (2.4 sec, up to 4.2 sec)"],
-        ["Lv4", "+25km/h (4.4 sec)"]
+        ["Lv4 (Ultimate Air Trick)", "+25km/h (4.4 sec, up to 6.2 sec)"]
       ],
       "jp": [
         ["Lv1", "+20km/h (0.6 秒)"],
         ["Lv2", "+25km/h (1.4 秒)"],
         ["Lv3", "+25km/h (2.4 秒、最大4.2 秒)"],
-        ["Lv4", "+25km/h (4.4 秒)"]
+        ["Lv4 (アルティメットエアトリック)", "+25km/h (4.4 秒、最大6.2 秒)"]
       ],
       "kr": [
         ["Lv1", "+20km/h (0.6초)"],
         ["Lv2", "+25km/h (1.4초)"],
         ["Lv3", "+25km/h (2.4초, 최대 4.2초)"],
-        ["Lv4", "+25km/h (4.4초)"]
+        ["Lv4 (얼티밋 에어 트릭)", "+25km/h (4.4초, 최대 6.2초)"]
       ]
     },
     "notes": {
       "en": [
         "Indicates the speed increase and duration of the Air Trick Boost.",
         "The Air Trick Boost has a total of 4 stages, and the speed increase and duration increase depending on the level.",
-        "The Lv4 Air Trick Boost can be used by equipping the 'Ultimate Air Trick' gadget.",
+        "Equipping the 'Ultimate Air Trick' gadget replaces Lv3 with Lv4. With 3 or more Air Tricks, Lv4 activates instead of Lv3, the boost lasts about 2 seconds longer, and you also become invincible for 2 seconds. 1 and 2 tricks still give Lv1 and Lv2. (theta kappa on YouTube)",
         "In the Speed Document, duration means the time spent at the top speed gained: 0.12 / 0.5 / 2 / 4 seconds for Lv1 to Lv4.",
-        "From the 3rd Air Trick on, each extra trick makes the Lv3 boost last 0.1 seconds longer, up to 4.2 seconds."
+        "After the 3rd Air Trick, each extra trick makes the boost last 0.1 seconds longer, up to 4.2 seconds at Lv3 and 6.2 seconds at Lv4. (theta kappa on YouTube)"
       ],
       "jp": [
         "エアトリックブーストの速度増加と持続時間を表します。",
         "エアトリックブーストは全4段階があり、レベルに応じて速度増加と持続時間が増加します。",
-        "Lv4のエアトリックブーストは、ガジェット「アルティメットエアトリック」を装着すると使用可能です。",
+        "ガジェット「アルティメットエアトリック」を装着すると、Lv3がLv4に置き換わります。エアトリックを3回以上成功させるとLv3の代わりにLv4が発動し、加速が約2秒長く続くうえ、2秒間無敵にもなります。1回と2回では、そのままLv1、Lv2が発動します。(YouTube · theta kappa)",
         "Speed Documentでは、最高速度を維持する時間を基準にLv1〜Lv4を0.12 / 0.5 / 2 / 4秒としています。",
-        "エアトリック3回以降は、1回増えるごとにLv3の持続時間が0.1秒ずつ伸び、最大4.2秒になります。"
+        "エアトリック3回以降は、1回ごとに持続時間が0.1秒ずつ伸びます。Lv3は最大4.2秒、Lv4は最大6.2秒まで続きます。(YouTube · theta kappa)"
       ],
       "kr": [
         "에어 트릭 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "에어 트릭 부스트는 총 4단계로 나뉘며, 레벨에 따라 속도 증가량과 지속 시간이 커집니다.",
-        "Lv4 에어 트릭 부스트는 가젯 「얼티밋 에어 트릭」을 장착하면 사용할 수 있습니다.",
+        "가젯 「얼티밋 에어 트릭」을 장착하면 Lv3가 Lv4로 교체됩니다. 에어 트릭을 3회 이상 성공했을 때 Lv3 대신 Lv4가 발동하고, 부스트가 약 2초 더 이어지며 2초 동안 무적 상태도 됩니다. 1회와 2회에서는 그대로 Lv1, Lv2가 발동합니다. (YouTube · theta kappa)",
         "스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 Lv1~Lv4를 0.12 / 0.5 / 2 / 4초로 봅니다.",
-        "에어 트릭 3회 이후에는 1회 늘 때마다 Lv3의 지속 시간이 0.1초씩 늘어나 최대 4.2초가 됩니다."
+        "에어 트릭 3회 이후에는 1회 늘 때마다 지속 시간이 0.1초씩 늘어납니다. Lv3는 최대 4.2초, Lv4는 최대 6.2초까지 이어집니다. (YouTube · theta kappa)"
       ]
     }
   },
   "spinDashBoost": {
+    "rowImages": [["guide/speed/level_sparkflame_1.webp"], ["guide/speed/level_sparkflame_2.webp"], ["guide/speed/level_sparkflame_3.webp"], ["guide/speed/level_sparkflame_4.webp"]],
+    "titleImage": "gadget_113.png",
     "title": {
       "en": "Spin Dash Kit Charge Boost duration",
       "jp": "スピンダッシュキットのチャージダッシュ持続時間",
@@ -1369,6 +1390,7 @@
     }
   },
   "chargeGadgetEffect": {
+    "rowImages": [["gadget_121.png"], ["gadget_027.png"], ["gadget_028.png"], ["gadget_031.png"], ["gadget_032.png"], ["gadget_124.png"], ["gadget_020.png"], ["gadget_021.png"]],
     "title": {
       "en": "Charge gadget effects",
       "jp": "チャージ短縮ガジェットの効果",
@@ -1424,6 +1446,8 @@
     }
   },
   "chargeTimeByStick": {
+    "rowImages": [["types/handling_icon_small.png"], ["types/boost_icon_small.png"], ["types/Speed_icon_small.png"], ["types/accel_icon_small.png"], ["types/power_icon_small.png"]],
+    "image": "/images/guide/drift/skilled/soft_drift_stick.png",
     "title": {
       "en": "Charge time by stick direction",
       "jp": "スティックの向き別の溜め時間",
@@ -1487,6 +1511,7 @@
     ]
   },
   "ItemBoostSpeed": {
+    "rowImages": [["item/Shield.webp"], ["item/Boost.webp"], ["item/TripleBoost.webp"], ["guide/speed/duel_boost.webp"], ["guide/speed/super_team_dash.webp"], ["gadget_119.png"], ["item/MonsterTruck.webp"], ["item/Drill.webp"], ["item/Laser.webp"], ["guide/speed/dash_panel.webp"], ["guide/speed/dash_panel_special.webp"]],
     "title": {
       "en": "Item / Dash Panel Boost Speed Table",
       "jp": "アイテム / ダッシュパネル ブースト速度表",
@@ -1598,6 +1623,7 @@
     ]
   },
   "speedLoss": {
+    "rowImages": [["guide/speed/hit.svg"], ["guide/speed/obstacle.svg"], ["gadget_032.png"], ["gadget_113.png"]],
     "title": {
       "en": "Speed Loss Table",
       "jp": "速度減少の表",
@@ -1647,6 +1673,7 @@
     }
   },
   "hitStun": {
+    "rowImages": [[], ["gadget_132.png"], ["gadget_132.png"], ["gadget_080.png"], ["gadget_057.png"]],
     "title": {
       "en": "Hit Stun Time",
       "jp": "被弾硬直時間",

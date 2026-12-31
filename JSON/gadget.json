@@ -1124,9 +1124,9 @@
                 "kr": "얼티밋 에어 트릭"
             },
             "description": {
-                "en": "Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. (Lasts 4.4 seconds) (Note: theta kappa on YouTube)",
-                "jp": "3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。（持続時間4.4秒）（参考：YouTube · theta kappa）",
-                "kr": "3번 이상 에어 트릭을 성공하면 2초 동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (지속 시간 4.4초) (참고: YouTube · theta kappa)"
+                "en": "Replaces the Lv3 Air Trick Boost with Lv4. Successfully performing 3 or more air tricks grants invincibility for 2 seconds and activates a Lv4 Air Trick Boost upon landing. (Lasts 4.4 seconds, +0.1 seconds per trick after the 3rd, up to 6.2 seconds) (Note: theta kappa on YouTube)",
+                "jp": "Lv3エアトリックブーストをLv4に置き換えます。3回以上エアトリックを成功させると2秒間無敵状態になり、着地時にLv4エアトリックブーストが発動します。（持続時間4.4秒、3回以降は1回ごとに+0.1秒、最大6.2秒）（参考：YouTube · theta kappa）",
+                "kr": "Lv3 에어 트릭 부스트를 Lv4로 교체합니다. 3번 이상 에어 트릭을 성공하면 2초 동안 무적 상태가 되며, Lv4 에어 트릭 부스트가 착지 시 발동됩니다. (지속 시간 4.4초, 3회 이후 1회마다 +0.1초, 최대 6.2초) (참고: YouTube · theta kappa)"
             },
             "gadget_type": "Technique Upgrade",
             "slots": 2,
