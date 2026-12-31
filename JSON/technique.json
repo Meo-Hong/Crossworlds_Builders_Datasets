@@ -1386,7 +1386,7 @@
             },
             "description": {
                 "en": [
-                    "'Counter Snake' (CS) is a technique named by Tsukky: you use 'Counter Quick Charge' and 'Lv2 Quick Charge' to chain Lv2 Drift Boosts. (X · @Tsukky_bbbb)",
+                    "'Counter Snake' (CS) is a technique that uses 'Counter Quick Charge' and 'Lv2 Quick Charge' to chain Lv2 Drift Boosts. (X · @Tsukky_bbbb)",
                     "The execution is to Counter Drift right after your Lv1 charge fills, so that 'Counter Quick Charge' fills Lv2 quickly, then release the drift the moment Lv2 fills to fire a Lv2 Drift Boost. Repeating this left and right makes the machine weave in short zigzags like a snake.",
                     "It is about as fast as chaining Lv3 Drift Boosts, or even faster. On straights you do not need big zigzags, so it is easy to hold your line and catch a 'Slipstream'.",
                     "You fire Drift Boosts more often, so you also get more rings with 'Perfect Charge Bounty'.",
@@ -1394,7 +1394,7 @@
                     "Tsukky's build is 'Perfect Charge Kit' + 'Counter Quick Charge', with 'Lv2 Quick Charge' in the Super Slot."
                 ],
                 "jp": [
-                    "「カウンタースネーク」(CS)は、Tsukkyさんが名付けたテクニックで、「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発する方法です。(X · @Tsukky_bbbb)",
+                    "「カウンタースネーク」(CS)は、「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発するテクニックです。(X · @Tsukky_bbbb)",
                     "やり方は、ドリフトでチャージ1段階目が溜まった直後に切りかえしドリフトを行い、「切りかえしクイックチャージ」で2段階目を素早く溜め、2段階目が溜まった瞬間にドリフトを離してLv2ドリフトチャージダッシュを出すというものです。これを左右交互に繰り返すと、マシンが蛇のように小さくクネクネと動きます。",
                     "Lv3ドリフトチャージダッシュを連発するのと速度はほぼ同じか、むしろ速いです。直線では大きくクネクネする必要がないため、ラインを維持しやすく「スリップストリーム」も取りやすいです。",
                     "ドリフトチャージダッシュを出す回数が増えるため、「ジャストチャージボーナス」でのリングの獲得も多くなります。",
@@ -1402,7 +1402,7 @@
                     "Tsukkyさんのビルドは「ジャストチャージキット」+「切りかえしクイックチャージ」で、スーパースロットに「セカンドファストチャージ」を装備しています。"
                 ],
                 "kr": [
-                    "「카운터 스네이킹」(Counter Snake, CS)은 Tsukky가 이름 붙인 테크닉으로, 「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 방법입니다. (X · @Tsukky_bbbb)",
+                    "「카운터 스네이킹」(Counter Snake, CS)은 「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 테크닉입니다. (X · @Tsukky_bbbb)",
                     "방법은 드리프트로 1단계 차지가 다 찬 직후 방향 전환 드리프트를 해서 「방향 전환 퀵 차지」로 2단계를 빠르게 채우고, 2단계가 차는 순간 드리프트를 풀어 Lv2 드리프트 차지 대시를 쓰는 것입니다. 이를 좌우로 번갈아 반복하면 머신이 뱀처럼 짧게 좌우로 꿈틀거립니다.",
                     "Lv3 드리프트 차지 대시를 연달아 쓰는 것과 속도가 거의 같거나 더 빠릅니다. 직선에서 좌우로 크게 꺾을 필요가 없어 주행 라인을 유지하기 쉽고, 「슬립스트림」도 타기 쉽습니다.",
                     "드리프트 차지 대시를 더 자주 쓰므로 「저스트 차지 보너스」로 얻는 링도 많아집니다.",
