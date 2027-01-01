@@ -141,6 +141,28 @@
           "kr": "아이템·전략"
         }
       },
+      "groupsMobile": {
+        "boost": {
+          "en": "Boosts",
+          "jp": "ブースト",
+          "kr": "가속·부스트"
+        },
+        "drift": {
+          "en": "Drifting",
+          "jp": "ドリフト",
+          "kr": "드리프트·코너링"
+        },
+        "air": {
+          "en": "Jumps",
+          "jp": "ジャンプ",
+          "kr": "점프·착지"
+        },
+        "strategy": {
+          "en": "Strategy",
+          "jp": "戦略",
+          "kr": "아이템·전략"
+        }
+      },
       "exampleTitle": {
         "en": "Examples by level",
         "jp": "レベル別の例示",
