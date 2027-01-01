@@ -78,9 +78,9 @@
       "kr": "레전드 대회 · 라운드 {round}"
     },
     "metaAnalysisRoundShort": {
-      "en": "Legend Comp. · Round {round}",
-      "jp": "レジェコン · ラウンド{round}",
-      "kr": "레전드 대회 · 라운드 {round}"
+      "en": "Round {round}",
+      "jp": "ラウンド{round}",
+      "kr": "라운드 {round}"
     },
     "metaAnalysisRoundListLabel": {
       "en": "Meta",
