@@ -1274,9 +1274,9 @@
                     "수상 모드의 「숏 홉 점프」도 같은 원리입니다."
                 ]
             },
-            "sample": [
-                "charge_round_up_v2.mp4"
-            ],
+            "line_images": {
+                "0": "charge_round_up_v2.mp4"
+            },
             "note_links": [
                 "https://youtu.be/pXVsFcYPAws?t=360"
             ]
@@ -1314,8 +1314,10 @@
                     "「워터 팰리스」, 「아쿠아 포레스트」 등 모든 수상 구간에서 쓸 수 있습니다. (예시 영상은 「저스트 차지 보너스」 / 「저스트 차지 대시」를 장착하고 찍었습니다.)"
                 ]
             },
+            "line_images": {
+                "0": "short_hop_jump_gauge_v2.mp4"
+            },
             "sample":[
-                "short_hop_jump_gauge_v2.mp4",
                 "short_hop_jump_no.jpg",
                 "short_hop_jump_yes.jpg",
                 "short_hop_jump_no.mp4",
