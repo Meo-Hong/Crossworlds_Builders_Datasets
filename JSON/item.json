@@ -221,9 +221,9 @@
             "kr" : "몬스터 트럭으로 변신해 부딪히는 머신을 뭉개 버립니다."
         },
         "detail" : {
-            "en" : "The usage time varies depending on the distance from 1st place.\nTravels at a faster speed than normal.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.\nRuns at a base of 230km/h, up to 245km/h with stacked boosts. With a Slipstream and gadgets it can go past 270km/h. (theta kappa on YouTube)",
-            "jp" : "1位との距離によって使用時間が異なります。\n通常よりも速い速度で走行します。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。\n基本230km/hで、ブーストを重ねると最大245km/h。スリップストリームやガジェットが重なると270km/hを超えることもあります。(YouTube · theta kappa)",
-            "kr" : "1위와의 거리에 따라 사용 시간이 달라집니다.\n평소보다 더 빠른 속도로 주행합니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다.\n기본 230km/h로 달리고, 부스트를 겹치면 최대 245km/h입니다. 슬립스트림과 가젯이 겹치면 270km/h를 넘기도 합니다. (YouTube · theta kappa)"
+            "en" : "The usage time varies depending on the distance from 1st place.\nTravels at a faster speed than normal.\nDoes not appear during the first 30 seconds of a race.\nMainly appears at 6th place or lower when you are 100m or more behind 1st place.\nRuns at a base of 230km/h, and the speed cap rises to about 285km/h. Stacking boosts, a Slipstream, and gadgets can take it to 270-280km/h. (theta kappa on YouTube)",
+            "jp" : "1位との距離によって使用時間が異なります。\n通常よりも速い速度で走行します。\nレース開始から30秒間は出現しません。\n主に6位以下で、1位から100m以上離れていると出現します。\n基本230km/hで走行し、速度上限が約285km/hまで上がります。ブースト、スリップストリーム、ガジェットを重ねると270〜280km/hが出ることもあります。(YouTube · theta kappa)",
+            "kr" : "1위와의 거리에 따라 사용 시간이 달라집니다.\n평소보다 더 빠른 속도로 주행합니다.\n레이스 시작 후 30초 동안은 등장하지 않습니다.\n주로 6위 이하에서 1위와 100m 이상 떨어졌을 때 등장합니다.\n기본 230km/h로 달리고, 속도 상한이 약 285km/h까지 올라갑니다. 부스트, 슬립스트림, 가젯을 겹치면 270~280km/h가 나오기도 합니다. (YouTube · theta kappa)"
         },
         "image" : "MonsterTruck.webp",
         "gadget" : [

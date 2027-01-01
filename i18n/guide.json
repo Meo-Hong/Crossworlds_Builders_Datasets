@@ -119,6 +119,28 @@
           "kr": "심화"
         }
       },
+      "groups": {
+        "boost": {
+          "en": "Speed & Boosts",
+          "jp": "加速・ブースト",
+          "kr": "가속·부스트"
+        },
+        "drift": {
+          "en": "Drifting & Cornering",
+          "jp": "ドリフト・コーナリング",
+          "kr": "드리프트·코너링"
+        },
+        "air": {
+          "en": "Jumps & Landings",
+          "jp": "ジャンプ・着地",
+          "kr": "점프·착지"
+        },
+        "strategy": {
+          "en": "Items & Strategy",
+          "jp": "アイテム・戦略",
+          "kr": "아이템·전략"
+        }
+      },
       "exampleTitle": {
         "en": "Examples by level",
         "jp": "レベル別の例示",

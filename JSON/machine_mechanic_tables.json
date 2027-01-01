@@ -213,6 +213,7 @@
     "intro": {"en": "Each boost takes up 1 to 3 stages, and overlapping boosts add their stages together. They stack up to 5 stages, and anything beyond that adds no speed.", "jp": "ブーストごとに1〜3段を使い、重ねると段数が合計されます。積めるのは最大5段までで、あふれた分は速度に反映されません。", "kr": "부스트마다 1~3단을 차지하고, 겹쳐 쓰면 단수가 합쳐집니다. 최대 5단까지 쌓이고, 넘친 단수는 속도에 반영되지 않습니다."},
     "exampleTitle": {"en": "Stacking examples", "jp": "重ねて使う例", "kr": "겹쳐 쓰는 예"},
     "examples": [{"parts": [{"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}, {"image": "guide/speed/dash_panel.webp", "stages": 2, "label": {"en": "Dash Panel", "jp": "ダッシュパネル", "kr": "대시 패널"}}], "caption": {"en": "1 stage is left before the cap.", "jp": "上限まであと1段残っています。", "kr": "상한까지 1단이 남습니다."}}, {"parts": [{"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}, {"image": "guide/speed/dash_panel.webp", "stages": 2, "label": {"en": "Dash Panel", "jp": "ダッシュパネル", "kr": "대시 패널"}}, {"image": "item/Boost.webp", "stages": 2, "label": {"en": "Boost", "jp": "ブースト", "kr": "부스트"}}], "caption": {"en": "1 stage overflows, so the Boost item only adds +5km/h.", "jp": "1段あふれるため、「ブースト」を使っても+5km/hしか伸びません。", "kr": "1단이 넘쳐서, 「부스트」를 써도 +5km/h만 오릅니다."}}, {"parts": [{"image": "item/TripleBoost.webp", "stages": 3, "label": {"en": "King Boost", "jp": "キングブースト", "kr": "킹 부스트"}}, {"image": "guide/speed/level_sparkflame_3.webp", "stages": 2, "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}}], "caption": {"en": "Reaches the cap with nothing wasted.", "jp": "あふれることなく上限に届きます。", "kr": "넘치는 단수 없이 상한에 도달합니다."}}],
+    "timeline": {"title": {"en": "Keeping boosts going", "jp": "切らさずにつなぐ例", "kr": "끊기지 않게 이어 쓰는 예"}, "seconds": 16, "gapLabel": {"en": "Gap", "jp": "途切れ", "kr": "끊김"}, "levels": [{"stages": 2, "label": {"en": "2 stages", "jp": "2段", "kr": "2단"}}, {"stages": 4, "label": {"en": "4 stages", "jp": "4段", "kr": "4단"}}, {"stages": 5, "label": {"en": "5 stages", "jp": "5段", "kr": "5단"}}], "lanes": [{"image": "guide/speed/level_sparkflame_3.webp", "label": {"en": "Lv3 Charge Boost", "jp": "Lv3チャージダッシュ", "kr": "Lv3 차지 대시"}, "seconds": 3.6, "stages": 2, "filler": false}, {"image": "guide/speed/dash_panel.webp", "label": {"en": "Dash Panel", "jp": "ダッシュパネル", "kr": "대시 패널"}, "seconds": 1.3, "stages": 2, "filler": true}, {"image": "item/Boost.webp", "label": {"en": "Boost", "jp": "ブースト", "kr": "부스트"}, "seconds": 3.3, "stages": 2, "filler": true}, {"image": "guide/speed/level_sparkflame_3.webp", "label": {"en": "Lv3 Air Trick", "jp": "Lv3エアトリック", "kr": "Lv3 에어 트릭"}, "seconds": 2.4, "stages": 2, "filler": true}], "cases": [{"title": {"en": "Chaining Charge Boosts", "jp": "チャージダッシュをつなぐ時", "kr": "차지 대시를 이어 쓸 때"}, "caption": {"en": "Keep charging with Counter Drifts and your Charge Boosts chain with a short overlap, which gives you 4 stages. (Boost 60: 3.1 sec to charge, about 0.5 sec of overlap)", "jp": "「切りかえしドリフト」でチャージを溜め続けると、チャージダッシュ同士が短く重なりながらつながります。重なっている間は4段です。（ダッシュ60：チャージ3.1秒、重なり約0.5秒）", "kr": "「방향 전환 드리프트」로 차지를 계속 모으면 차지 대시끼리 짧게 겹치며 이어집니다. 겹치는 동안은 4단입니다. (대시 60: 차지 3.1초, 겹침 약 0.5초)"}, "starts": [[0, 3.1, 6.2, 9.3, 12.4], [], [], []]}, {"title": {"en": "Stacking other boosts", "jp": "ほかのブーストも重ねる時", "kr": "다른 부스트도 겹칠 때"}, "caption": {"en": "Chain Charge Boosts and hit a Dash Panel while a 'Boost' is active, and you stay at the 5-stage cap for the panel's full 1.3 seconds. Air Trick Boosts trigger when you land, so they stack separately.", "jp": "チャージダッシュをつなぎながら「ブースト」中にダッシュパネルを踏むと、ダッシュパネルが続く1.3秒間ずっと上限の5段になります。エアトリックブーストは着地時に発動するため、別のタイミングで重なります。", "kr": "차지 대시를 이어 쓰면서 「부스트」 중에 대시 패널을 밟으면, 대시 패널이 이어지는 1.3초 내내 상한인 5단이 됩니다. 에어 트릭 부스트는 착지할 때 발동하므로 따로 겹칩니다."}, "starts": [[0, 3.1, 6.2, 9.3, 12.4], [4.9], [4.2], [10.5]]}, {"title": {"en": "When a charge is late", "jp": "チャージが間に合わない時", "kr": "차지가 늦을 때"}, "caption": {"en": "If you miss one charge, the boost runs out until your next Charge Boost, dropping you to 0 stages. Bridge the gap with a Dash Panel, an Air Trick, or a 'Boost'.", "jp": "チャージを一度逃すと、次のチャージダッシュまでブーストが途切れ、0段になります。そんな時は、ダッシュパネル、エアトリック、「ブースト」で間をつなぎましょう。", "kr": "차지를 한 번 놓치면 다음 차지 대시까지 부스트가 끊겨 0단이 됩니다. 이럴 때는 대시 패널, 에어 트릭, 「부스트」로 사이를 이으면 됩니다."}, "starts": [[0, 3.1, 9.3, 12.4], [], [], []]}]},
     "sectionTitle": {
       "en": "Boost stages (stacking)",
       "jp": "ブーストの段数（重複）",
@@ -234,17 +235,17 @@
     "rows": {
       "en": [
         ["1 stage", "+20km/h", "Lv1 Drift Charge Boost, Lv1 Air Trick Boost"],
-        ["2 stages", "+25km/h", "Lv2 to Lv4 Drift Charge Boost and Air Trick Boost, Dash Panels, Boost, Collision Boost, Hit and Run, Super Team Boost"],
+        ["2 stages", "+25km/h", "Lv2 to Lv4 Drift Charge Boost and Air Trick Boost, Dash Panels and Dash Gates, Boost, Collision Boost, Hit and Run, Super Team Boost"],
         ["3 stages", "+30km/h", "3rd Triple Boost (King Boost), Duel Boost"]
       ],
       "jp": [
         ["1段", "+20km/h", "Lv1ドリフトチャージダッシュ、Lv1エアトリックブースト"],
-        ["2段", "+25km/h", "Lv2〜Lv4のドリフトチャージダッシュ・エアトリックブースト、ダッシュパネル、ブースト、ぶつかりダッシュ、アタックダッシュ、スーパーチームダッシュ"],
+        ["2段", "+25km/h", "Lv2〜Lv4のドリフトチャージダッシュ・エアトリックブースト、ダッシュパネル・ダッシュゲート、ブースト、ぶつかりダッシュ、アタックダッシュ、スーパーチームダッシュ"],
         ["3段", "+30km/h", "トリプルブースト3回目（キングブースト）、デュエルブースト"]
       ],
       "kr": [
         ["1단", "+20km/h", "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트"],
-        ["2단", "+25km/h", "Lv2~Lv4 드리프트 차지 대시·에어 트릭 부스트, 대시 패널, 부스트, 범프 대시, 어택 대시, 슈퍼 팀 대시"],
+        ["2단", "+25km/h", "Lv2~Lv4 드리프트 차지 대시·에어 트릭 부스트, 대시 패널·대시 게이트, 부스트, 범프 대시, 어택 대시, 슈퍼 팀 대시"],
         ["3단", "+30km/h", "트리플 부스트 3번째 (킹 부스트), 듀얼 부스트"]
       ]
     },
@@ -1530,7 +1531,7 @@
         ["Duel Boost", "+30km/h (3.0 sec)", "O"],
         ["Super Team Boost", "+25km/h (4 to 10 sec)", "O"],
         ["Hit and Run", "+25km/h (3.3 sec)", "O"],
-        ["Monster Truck", "Base 230km/h, up to 245km/h with stacked boosts (until disappears)", "O"],
+        ["Monster Truck", "Base 230km/h, speed cap about 285km/h (until disappears)", "O"],
         ["Drill", "Set 360km/h, after 250km/h", "-"],
         ["Laser", "Set 500km/h, after 250km/h", "-"],
         ["Dash Panel", "+25km/h (1.3 sec)", "O"],
@@ -1543,7 +1544,7 @@
         ["デュエルブースト", "+30km/h (3.0 秒)", "O"],
         ["スーパーチームダッシュ", "+25km/h (4〜10 秒)", "O"],
         ["アタックダッシュ", "+25km/h (3.3 秒)", "O"],
-        ["モンスタートラック", "基本230km/h、ブーストを重ねて最大245km/h (消えるまで)", "O"],
+        ["モンスタートラック", "基本230km/h、速度上限 約285km/h (消えるまで)", "O"],
         ["ドリル", "360km/hに設定, その後250km/h", "-"],
         ["レーザー", "500km/hに設定, その後250km/h", "-"],
         ["ダッシュパネル", "+25km/h (1.3 秒)", "O"],
@@ -1556,7 +1557,7 @@
         ["듀얼 부스트", "+30km/h (3.0초)", "O"],
         ["슈퍼 팀 대시", "+25km/h (4~10초)", "O"],
         ["어택 대시", "+25km/h (3.3초)", "O"],
-        ["몬스터 트럭", "기본 230km/h, 부스트 중첩 시 최대 245km/h (사라질 때까지)", "O"],
+        ["몬스터 트럭", "기본 230km/h, 속도 상한 약 285km/h (사라질 때까지)", "O"],
         ["드릴", "360km/h로 주행, 이후 250km/h", "-"],
         ["레이저", "500km/h로 주행, 이후 250km/h", "-"],
         ["대시 패널", "+25km/h (1.3초)", "O"],
@@ -1567,7 +1568,7 @@
       "en": [
         "Indicates the speed increase and duration of item and Dash Panel boosts.",
         "In the Speed Document, duration means the time spent at the top speed gained: Boost 2.67, King Boost 4, Hit and Run 4, Dash Panel 1, Special Dash Panel 1.67 seconds.",
-        "The 'Monster Truck' has a much higher speed cap (about 285km/h), so a Slipstream and gadgets can take it past 270km/h.",
+        "The 'Monster Truck' raises the speed cap to about 285km/h. Stacking boosts (+5 to 15km/h), a Slipstream (+20km/h), and gadgets can take it to 270-280km/h.",
         "'Drill' and 'Laser' run at a constant speed, then adjust their speed to 250km/h before the item effect ends.",
         "The 'Drill' changes to 250km/h once you reach 1st-4th place or pass 2 racers.",
         "The 'Shield' +10km/h is Additional Speed, not a boost, so it counts toward the Additional Speed cap (+38km/h).",
@@ -1579,7 +1580,7 @@
       "jp": [
         "アイテム・ダッシュパネルのブーストの速度増加と持続時間を表します。",
         "Speed Documentでは、最高速度を維持する時間を基準にブースト2.67秒、キングブースト4秒、アタックダッシュ4秒、ダッシュパネル1秒、スペシャルダッシュパネル1.67秒としています。",
-        "「モンスタートラック」中は速度上限が約285km/hまで上がるため、スリップストリームやガジェットが重なると270km/hを超えることもあります。",
+        "「モンスタートラック」中は速度上限が約285km/hまで上がります。ブースト（+5〜15km/h）、スリップストリーム（+20km/h）、ガジェットを重ねると270〜280km/hが出ることもあります。",
         "「ドリル」や「レーザー」は一定の速度で走行した後、速度を250km/hに調整してからアイテムの使用が終了します。",
         "「ドリル」は1〜4位に入るか、レーサーを2人追い抜くと250km/hに変わります。",
         "「シールド」の+10km/hはブーストではなく「追加速度」のため、追加速度の上限（+38km/h）に含まれます。",
@@ -1591,7 +1592,7 @@
       "kr": [
         "아이템·대시 패널 부스트의 속도 증가량과 지속 시간을 나타냅니다.",
         "스피드 문서에서는 최고 속도를 유지하는 시간을 기준으로 부스트 2.67초, 킹 부스트 4초, 어택 대시 4초, 대시 패널 1초, 스페셜 대시 패널 1.67초로 봅니다.",
-        "「몬스터 트럭」 중에는 속도 상한이 약 285km/h로 크게 올라, 슬립스트림과 가젯이 겹치면 270km/h를 넘기도 합니다.",
+        "「몬스터 트럭」 중에는 속도 상한이 약 285km/h까지 올라갑니다. 부스트(+5~15km/h), 슬립스트림(+20km/h), 가젯을 겹치면 270~280km/h가 나오기도 합니다.",
         "「드릴」과 「레이저」는 일정한 속도로 달린 뒤, 250km/h로 속도를 줄이다가 효과가 종료됩니다.",
         "「드릴」은 1~4위에 들어서거나 레이서 2명을 추월하면 250km/h로 바뀝니다.",
         "「방패」의 +10km/h는 부스트가 아닌 '추가 속도'이므로, 추가 속도 상한(+38km/h)에 포함됩니다.",

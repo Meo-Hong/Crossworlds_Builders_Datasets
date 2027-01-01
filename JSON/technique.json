@@ -1,6 +1,7 @@
 {
     "basic":{
         "start_boost":{
+            "group": "boost",
             "title": {
                 "en": "Start Boost",
                 "jp": "スタートダッシュ",
@@ -56,6 +57,7 @@
             ]
         },
         "out_in_out":{
+            "group": "drift",
             "title": {
                 "en": "Out-In-Out",
                 "jp": "アウト・イン・アウト",
@@ -135,6 +137,7 @@
             ]
         },
         "drift_level":{
+            "group": "drift",
             "title": {
                 "en": "Drift Charge Boost",
                 "jp": "ドリフト チャージ ダッシュ",
@@ -206,6 +209,7 @@
             ]
         },
         "air_trick_boost":{
+            "group": "air",
             "title": {
                 "en": "Air Trick Boost",
                 "jp": "エアトリックブースト",
@@ -267,6 +271,7 @@
             ]
         },
         "charge_jump":{
+            "group": "air",
             "title": {
                 "en": "Charge Jump",
                 "jp": "チャージジャンプ",
@@ -327,6 +332,7 @@
             ]
         },
         "slipstream":{
+            "group": "boost",
             "title": {
                 "en": "Slipstream",
                 "jp": "スリップストリーム",
@@ -334,10 +340,9 @@
             },
             "description": {
                 "en": [
-                    "'Slipstream' is a technique that grants extra speed when you follow closely behind an opponent's machine." ,
-                    "Unlike the 'Mario Kart' series' instant acceleration system—where you 'charge power behind an opponent for a set time to get a sudden burst of speed'—this is a sustained acceleration system where you 'continuously gain extra speed as long as you stay within a certain range behind the opponent.'",
+                    "'Slipstream' is a technique that grants extra speed when you follow closely behind an opponent's machine.",
+                    "The 'Mario Kart' series uses a charge type: you have to stay right behind an opponent for a few seconds to get a single short boost. CrossWorlds uses a sustained type: you keep an extra +20km/h from the moment you enter the area behind an opponent until you leave it. It works even from far behind, and if you leave and come back, it applies again right away.",
                     "This effect can be seen as a reinterpretation of real-world slipstreaming (a phenomenon where following behind an opponent lowers the aerodynamic pressure on the trailing driver. By utilizing this, the trailing car experiences less air resistance and can accelerate more easily).",
-                    "In the game, following behind a machine gives you an 'Extra Speed +20km/h' effect.",
                     "If you hit the machine ahead with an attack, you lose its slipstream too. The machine ahead is what gives you +20km/h, so staying on its tail is often better than attacking it. (オーステン on note)",
                     "This can stack with the extra speed from collecting rings and the acceleration from ring-collection dashes, but there is a cap. For more details, please refer to 'Additional Speed Increase' and 'Type Speed Cap' in the 'Speed' tab.",
                     "At 100 Speed, 100 Rings and a slipstream give 220km/h, leaving only 4km/h to the normal speed cap (224km/h). During a boost the cap rises to 254km/h, so about +35km/h of boost fits on top. (theta kappa on YouTube)",
@@ -347,9 +352,8 @@
                 ],
                 "jp": [
                     "「スリップストリーム」とは、相手マシンの後ろを追従することで追加速度を得られるテクニックです。",
-                    "「マリオカート」シリーズのような「一定時間相手の後ろでパワーをチャージし、一度に爆発的な加速をする」瞬間加速システムとは異なり、「相手マシンの後方の一定範囲内に入ると、その間持続的に追加速度を得る」維持型の加速システムです。",
+                    "「マリオカート」シリーズは、相手のすぐ後ろに数秒間ついていると短いブーストが一度だけ出る「チャージ型」です。クロスワールドは、相手の後ろに入った瞬間から離れるまで追加速度+20km/hが続く「維持型」です。離れた位置からでも発動し、一度外れても入り直せばすぐにまた付きます。",
                     "この効果は、現実のスリップストリーム（相手の後ろにつくと、空気力学により後続車の受ける空気圧が下がる現象。これを利用することで、後続車は空気抵抗を減らし、加速しやすくなる）を再解釈したものと言えます。",
-                    "ゲーム内では、マシンの後ろを走ると「追加速度+20km/h」の効果を得られます。",
                     "前のマシンに攻撃を当てると、そのスリップストリームも失います。前のマシンは自分の速度を+20km/hしてくれる存在なので、攻撃するより後ろにつく方が有利なことが多いです。(note · オーステン)",
                     "リング獲得時の追加速度や、リングゲットダッシュによる加速と重複可能ですが、上限が存在します。詳細は「速度」タブの「追加速度上昇の表」および「タイプ別追加速度上限」をご参照ください。",
                     "スピード100なら、リング100枚とスリップストリームで220km/hになり、通常の速度上限（224km/h）まで残り4km/hです。ブースト中は上限が254km/hに上がり、ブーストを約+35km/h重ねられます。(YouTube · theta kappa)",
@@ -359,9 +363,8 @@
                 ],
                 "kr": [
                     "「슬립스트림」은 상대 머신 뒤를 따라가면 추가 속도를 얻는 테크닉입니다.",
-                    "「마리오 카트」 시리즈의 '일정 시간 동안 상대 뒤에서 파워를 충전해 한 번에 폭발적으로 가속하는' 순간 가속 시스템과 달리, '상대 머신 뒤 일정 범위 안에 머무는 동안 지속적으로 추가 속도를 얻는' 유지형 가속 시스템입니다.",
+                    "「마리오 카트」 시리즈는 상대 바로 뒤에 몇 초 동안 붙어 있어야 짧은 부스트가 한 번 나오는 '충전형'입니다. 크로스월드는 상대 뒤에 들어가는 순간부터 벗어날 때까지 추가 속도 +20km/h가 계속 붙는 '유지형'입니다. 멀리 떨어져 있어도 발동하고, 벗어났다가 다시 들어가면 바로 다시 붙습니다.",
                     "이러한 효과는 현실의 슬립스트림(상대 뒤에 붙으면 공기역학으로 뒷차의 공기압이 낮아져 공기 저항을 덜 받고 가속하기 쉬워지는 현상)을 재해석한 것으로 볼 수 있습니다.",
-                    "게임 내에서는 머신 뒤를 따라가면 '추가 속도 +20km/h'의 효과를 얻습니다.",
                     "앞 머신을 공격해 맞히면 그 슬립스트림도 같이 잃습니다. 앞 머신은 내 속도를 +20km/h 올려 주는 존재라서, 공격보다 따라붙는 편이 유리할 때가 많습니다. (note · オーステン)",
                     "링 획득 시 추가 속도, 링 획득 대시로 얻는 가속과 중첩할 수 있지만 상한이 있습니다. 자세한 내용은 「속도」 탭의 「추가 속도 증가 표」와 「타입별 추가 속도 상한」을 참고하면 됩니다.",
                     "스피드 100이면 링 100개와 슬립스트림으로 220km/h가 되어, 평소 속도 상한(224km/h)까지 4km/h만 남습니다. 부스트 중에는 상한이 254km/h로 올라 부스트를 약 +35km/h 더 겹칠 수 있습니다. (YouTube · theta kappa)",
@@ -372,6 +375,9 @@
                     "한국 전용 설명) 카트라이더의 「드래프트」 시스템과는 완전히 다르고(이쪽은 「마리오 카트」의 슬립스트림과 닮음), 오히려 「견인 속도」 시스템(1등과 비교해 뒷순위에 있으면 추가 속도 보정을 받는 시스템)과 유사합니다."
                 ]
             },
+            "line_images": {
+                "1": "slipstream_compare.mp4"
+            },
             "sample":[
                 "normal_slipstream.mp4",
                 "extended_slipstream.mp4",
@@ -379,10 +385,12 @@
             ],
             "note_links": [
                 "https://youtu.be/pXVsFcYPAws",
-                "https://note.com/austen_knight/n/n778211cb4b49"
+                "https://note.com/austen_knight/n/n778211cb4b49",
+                "https://mariowiki.com/Slipstreaming"
             ]
         },
         "item_defense": {
+            "group": "strategy",
             "title": {
                 "en": "Item Defense",
                 "jp": "アイテム防御",
@@ -440,6 +448,7 @@
             ]
         },
         "stat upgrade": {
+            "group": "strategy",
             "title": {
                 "en": "Stat Upgrade",
                 "jp": "パラメータ強化",
@@ -502,6 +511,7 @@
     },
     "skilled":{
         "counter_drift" : {
+            "group": "drift",
             "title": {
                 "en": "Counter Drift",
                 "jp": "切りかえしドリフト",
@@ -509,48 +519,54 @@
             },
             "description": {
                 "en": [
-                    "'Counter Drift' is a technique where you release the drift key mid-drift, immediately steer in the opposite direction, and start drifting again.",
-                    "By utilizing this, you can drift on straight courses and easily activate a Drift Charge Boost.",
-                    "A 'Counter Drift' while charging costs about half of the current level's gauge. It never drops you to a lower level, so countering the moment a level is full loses nothing. (theta kappa on YouTube) No charge is consumed at the max level. (Fandom)",
-                    "Countering at about 90% of the gauge counts as a full level and moves you to the next one. See 'Charge Round-Up' in the Advanced tab. (theta kappa on YouTube)",
+                    "'Counter Drift' is a technique where you release the drift key and immediately drift the other way, changing direction while keeping your charge.",
+                    "As you release the drift key, push the stick all the way to the opposite side, then press the drift key again right away. In the video below, it is pressed again after about 0.1 seconds. If you leave the key released for too long, it counts as a release instead of a Counter Drift and triggers your Drift Charge Boost.",
+                    "Repeating this left and right on a straight lets you build charge and use Drift Charge Boosts without a corner. This is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
+                    "A Counter Drift while charging costs about half of the current level's gauge. Countering the moment a level is full, or after passing around 90%, loses nothing. See 'Charge Round-Up' in the Advanced tab. (theta kappa on YouTube) No charge is consumed at the max level. (Fandom)",
                     "Some gadgets reduce the charge consumed by Counter Drift. 「Refined Counter Drift」, added in v2.0.0, reduces the charge consumption by 30% (50% in the Super Slot), and 「Flawless Counter Drift」 removes it entirely. 「Counter Quick Charge」 does not reduce the loss, but your first Counter Drift fills a little over one charge level (only once). (theta kappa on YouTube)",
                     "Using 「Counter Quick Charge」 with 「Lv2 Quick Charge」 to chain Lv2 Drift Boosts is called 'Counter Snake'. See the Advanced tab for details. (X · @Tsukky_bbbb)",
-                    "Repeating Counter Drifts on a straight to build charge is officially called 'Chain Drifting'. In Korea, it is also commonly called 'Cutting Drift' for convenience (a term borrowed from another racing game).",
                     "If you swing left and right too much on straights, combine it with 'Soft Drift', holding the stick diagonally inward, to keep your line more easily.",
-                    "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management."
+                    "As a technique that allows you to trigger boosts at will, it is one of the most crucial techniques for shaving off time and overall race management.",
+                    "The input guide videos pair real gameplay footage with AI-made input displays synced to it, based on a PS5 controller. The 'L2 / R2' tab uses 'L2 Drift / R2 Accelerate', and the 'R2 / ✕' tab uses 'R2 Drift / ✕ Accelerate'. Accelerate is held down the whole time."
                 ],
                 "jp": [
-                    "「切りかえしドリフト」は、ドリフト中にドリフトキーを離して解除した直後、反対方向にハンドルを切ってすぐに再びドリフトを行うテクニックです。",
-                    "これを活用することで、直線コースでもドリフトを行い、ドリフトチャージダッシュを簡単に発動することができます。",
-                    "チャージ途中で切りかえすと、今の段階のチャージゲージを約半分失います。下のレベルに落ちることはないため、1段階が溜まりきった瞬間に切りかえせばロスはありません。(YouTube · theta kappa) 最大段階では消費されません。(Fandom)",
-                    "ゲージ約90%で切りかえすと、切り上げ補正で溜まりきった扱いになり、次の段階に進みます。詳しくは応用タブの「チャージ切り上げ」をご参照ください。(YouTube · theta kappa)",
+                    "「切りかえしドリフト」は、ドリフトキーを離してすぐに逆方向へ再びドリフトし、チャージを保ったまま向きを変えるテクニックです。",
+                    "ドリフトキーを離しながらスティックを反対側いっぱいに倒し、すぐにドリフトキーを押し直します。下の映像では約0.1秒で押し直しています。キーを離している時間が長いと、切りかえしではなく解除と判定され、ドリフトチャージダッシュが発動します。",
+                    "直線で左右に繰り返すと、コーナーがなくてもチャージを溜めてドリフトチャージダッシュを使えます。公式ではこれを「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
+                    "チャージ途中で切りかえすと、今の段階のチャージゲージを約半分失います。段階が溜まりきった瞬間や、約90%を超えたところで切りかえせばロスはありません。詳しくは応用タブの「チャージ切り上げ」をご参照ください。(YouTube · theta kappa) 最大段階では消費されません。(Fandom)",
                     "切りかえし時のチャージ消費を減らすガジェットもあります。v2.0.0で追加された「切りかえしキーパー」はチャージ消費量を30%（スーパースロットでは50%）減らし、「切りかえしパーフェクト」はチャージ消費をなくします。「切りかえしクイックチャージ」は消費を減らさない代わりに、最初の切りかえしで約1段階強を溜めます。（1回のみ発動）(YouTube · theta kappa)",
                     "「切りかえしクイックチャージ」と「セカンドファストチャージ」でLv2ドリフトチャージダッシュを連発するテクニックを「カウンタースネーク」と呼びます。詳しくは応用タブを参照してください。（X · @Tsukky_bbbb）",
-                    "直線で切りかえしドリフトを繰り返してチャージを溜めることを、公式では「直線ドリフト」と呼称しています。韓国では便宜上「カッティングドリフト」とも呼ばれています。（別のレースゲームから引用された用語です。）",
                     "直線で左右に大きく振れすぎる場合は、スティックを内側斜めに入れる「ソフトドリフト」を組み合わせると、ラインを保ちやすくなります。",
-                    "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。"
+                    "ブーストを自由自在に発動できるテクニックであるため、タイム短縮やレース運びにおいて非常に重要なテクニックの一つです。",
+                    "操作ガイド映像は、実際のプレイ映像にAIで作成した入力表示を合わせたもので、PS5コントローラー基準です。「L2 / R2」タブは「L2 ドリフト / R2 アクセル」、「R2 / ✕」タブは「R2 ドリフト / ✕ アクセル」の配置です。アクセルは最初から最後まで押し続けています。"
                 ], 
                 "kr": [
-                    "「방향 전환 드리프트」는 드리프트 중에 드리프트 키를 떼서 해제하자마자 반대 방향으로 핸들을 틀고 바로 다시 드리프트하는 테크닉입니다.",
-                    "이를 활용하면 직선 코스에서 드리프트를 하여 드리프트 차지 대시를 쉽게 발동할 수 있습니다.",
-                    "차지 도중에 방향 전환 드리프트를 하면 현재 단계의 차지 게이지를 약 절반 잃습니다. 아래 단계로 떨어지지는 않으므로, 한 단계가 완전히 차는 순간에 전환하면 손실이 없습니다. (YouTube · theta kappa) 최대 단계에서는 소모되지 않습니다. (Fandom)",
-                    "게이지가 약 90%일 때 전환하면 다 모은 것으로 인정되어 다음 단계로 넘어갑니다. 자세한 내용은 심화 탭의 「빨리 모으기」를 참고하면 됩니다. (YouTube · theta kappa)",
+                    "「방향 전환 드리프트」는 드리프트 키를 뗐다가 곧바로 반대 방향으로 다시 드리프트해, 차지를 유지한 채 방향을 바꾸는 테크닉입니다.",
+                    "드리프트 키를 떼면서 스틱을 반대쪽 끝까지 꺾고, 바로 드리프트 키를 다시 누르면 됩니다. 아래 영상에서는 약 0.1초 만에 다시 누릅니다. 키를 떼고 있는 시간이 길면 방향 전환이 아니라 해제로 처리되어 드리프트 차지 대시가 나갑니다.",
+                    "직선에서 좌우로 반복하면 코너가 없어도 차지를 모아 드리프트 차지 대시를 쓸 수 있습니다. 공식에서는 이를 「직선 드리프트」라고 부르고, 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
+                    "차지 도중에 전환하면 현재 단계의 차지 게이지를 약 절반 잃습니다. 단계가 완전히 차는 순간이나 약 90%를 넘겼을 때 전환하면 손실이 없습니다. 자세한 내용은 심화 탭의 「빨리 모으기」를 참고하면 됩니다. (YouTube · theta kappa) 최대 단계에서는 소모되지 않습니다. (Fandom)",
                     "방향 전환 시 차지 소모를 줄여 주는 가젯도 있습니다. v2.0.0에서 추가된 「방향 전환 키퍼」는 차지 소모량을 30%(슈퍼 슬롯 50%) 줄여 주고, 「방향 전환 퍼펙트」는 차지 소모를 없애 줍니다. 「방향 전환 퀵 차지」는 소모를 줄이지 않는 대신, 첫 방향 전환에서 차지를 1단계보다 조금 더 채워 줍니다. (1회만 발동) (YouTube · theta kappa)",
                     "「방향 전환 퀵 차지」와 「세컨드 패스트 차지」로 Lv2 드리프트 차지 대시를 연달아 쓰는 테크닉을 「카운터 스네이킹」이라고 부릅니다. 자세한 내용은 심화 탭을 참고하면 됩니다. (X · @Tsukky_bbbb)",
-                    "직선에서 방향 전환 드리프트를 반복해 차지를 모으는 것을 공식에서는 「직선 드리프트」라고 부릅니다. 한국에서는 편의상 「커팅 드리프트」라고 부르기도 합니다. (다른 레이싱 게임에서 쓰이던 용어를 가져온 것입니다.)",
                     "직선에서 좌우로 너무 크게 흔들린다면, 스틱을 안쪽 대각선에 두는 「소프트 드리프트」를 함께 쓰면 라인을 유지하기 쉽습니다.",
-                    "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다."
+                    "부스트를 자유자재로 발동하는 테크닉이므로 시간 단축과 게임 운영에 매우 중요한 테크닉 중 하나입니다.",
+                    "조작법 가이드 영상은 실제 플레이 영상에 AI로 만든 입력 표시를 맞춘 것이며, PS5 컨트롤러 기준입니다. 「L2 / R2」 탭은 'L2 드리프트 / R2 액셀', 「R2 / ✕」 탭은 'R2 드리프트 / ✕ 액셀' 배치입니다. 액셀은 처음부터 끝까지 계속 누르고 있습니다."
                 ]
+            },
+            "input_guide": {
+                "L2 / R2": "counter_drift_play_input_l2_r2.mp4",
+                "R2 / ✕": "counter_drift_play_input_r2_cross.mp4"
             },
             "sample":[
                 "counter_drift.mp4"
             ],
+            "hide_sample": true,
             "note_links": [
                 "https://youtu.be/pXVsFcYPAws",
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds"
             ]
         },
         "soft_drift":{
+            "group": "drift",
             "title": {
                 "en": "Soft Drift",
                 "jp": "ソフトドリフト",
@@ -606,6 +622,7 @@
             ]
         },
         "accel_control" :{
+            "group": "drift",
             "title": {
                 "en": "Acceleration Control",
                 "jp": "アクセルコントロール",
@@ -615,44 +632,50 @@
                 "en": [
                     "'Acceleration Control' is a technique where you release or press the accelerator key during a drift to adjust the cornering speed. (Sometimes the brake key is also used.)",
                     "The drift continues even if you release the accelerator, but it ends if your speed drops too much. (atwiki)",
-                    "This control is necessary to prevent drifting too wide toward the outside of the corner due to excessive speed.",
-                    "For example, you would use this control to avoid falling off the edge in the fenceless corner sections of 'Chao Park'.",
+                    "If you are too fast in a corner, you slide toward the outside, so release the accelerator to slow down. This matters most in sections where it is easy to fall, like the fenceless corners of 'Chao Park'.",
+                    "The video below shows two runs entering the same corner at the same moment. On the left, the accelerator is held the whole time, and the machine climbs to 243km/h and falls off the course. On the right, the accelerator is released for about 1.2 seconds while drifting, dropping the speed from 233km/h to 215km/h, and then pressed again to exit the corner.",
                     "On slippery courses, tapping the accelerator repeatedly during a drift makes the machine grip the road and turn sharply. The faster you tap, the sharper the turn, but the more speed you lose. (atwiki)",
-                    "There are many opportunities to utilize this during a race, so it is highly recommended to master this technique.",
                     "With 「Brake Charge」, a gadget added in v2.0.0, pressing the brake while charging makes every level of drift charge fill 4x faster, letting you control your cornering speed with the brake while building charge quickly.",
-                    "The example video below shows the difference between (Left: Accel Control X, Right: Accel Control O)."
+                    "There are many opportunities to utilize this during a race, so it is highly recommended to master this technique.",
+                    "The input guide videos pair real gameplay footage with AI-made input displays synced to it, based on a PS5 controller. The 'L2 / R2' tab uses 'L2 Drift / R2 Accelerate', and the 'R2 / ✕' tab uses 'R2 Drift / ✕ Accelerate'."
                 ],
                 "jp": [
                     "「アクセルコントロール」は、ドリフト中にアクセルキーを離したり押したりすることで、コーナリングの速度を調節するテクニックです。(偶々ブレーキキーを使うこともあります。)",
                     "ドリフト中にアクセルを離してもドリフトは続きますが、速度が落ちすぎると解除されます。(atwiki)",
-                    "このようなコントロールが必要な理由は、コーナーを曲がる際、スピードが出すぎて外側に膨らんでしまうのを防ぐためです。",
-                    "例として、「チャオパーク」の柵がないコーナー区間で落下しないように調整するといった使い方が挙げられます。",
+                    "コーナーで速度が高すぎると外側に膨らむため、アクセルを離して速度を落とす必要があります。「チャオパーク」の柵がないコーナーのように、落下しやすい区間で特に必要です。",
+                    "下の映像は、同じコーナーに同じタイミングで入った2つの走行です。左はアクセルを踏み続け、243km/hまで上がってコース外に落下します。右はドリフトを保ったままアクセルを約1.2秒離し、233km/hから215km/hまで落としてから、再び踏んでコーナーを抜けています。",
                     "滑りやすいコースでは、ドリフト中にアクセルを小刻みに連打するとマシンが路面に食いつき、急に曲がります。連打が速いほどよく曲がりますが、速度も落ちます。(atwiki)",
-                    "レース中で活用できる場面が非常に多いため、このテクニックをしっかり身につけておくことをお勧めします。",
                     "v2.0.0で追加されたガジェット「ブレーキチャージ」を装備すると、チャージ中にブレーキを踏んだ時、すべての段階のドリフトチャージ速度が4倍になります。ブレーキでコーナリング速度を調節しながら、チャージも素早く溜められます。",
-                    "以下のサンプル動画は（左：アクセル調整なし、右：アクセル調整あり）の違いを示しています。"
+                    "レース中で活用できる場面が非常に多いため、このテクニックをしっかり身につけておくことをお勧めします。",
+                    "操作ガイド映像は、実際のプレイ映像にAIで作成した入力表示を合わせたもので、PS5コントローラー基準です。「L2 / R2」タブは「L2 ドリフト / R2 アクセル」、「R2 / ✕」タブは「R2 ドリフト / ✕ アクセル」の配置です。"
                 ],
                 "kr": [
                     "「액셀 조절」은 드리프트 중 액셀 키를 떼었다가 누르면서 코너링 속도를 조절하는 테크닉입니다. (간혹 브레이크 키를 사용하기도 합니다.)",
                     "드리프트 중 액셀을 떼도 드리프트는 이어지지만, 속도가 너무 떨어지면 풀립니다. (atwiki)",
-                    "이러한 컨트롤이 필요한 이유는 코너를 돌 때 속도가 너무 높아 바깥으로 밀려나는 것을 막기 위해서입니다.",
-                    "예를 들어 「챠오 파크」의 난간이 없는 코너 구간에서 떨어지지 않도록 속도를 조절할 때 씁니다.",
+                    "코너에서 속도가 너무 높으면 바깥으로 밀려나므로, 액셀을 떼어 속도를 낮춰야 합니다. 「챠오 파크」의 난간이 없는 코너처럼 떨어지기 쉬운 구간에서 특히 필요합니다.",
+                    "아래 영상은 같은 코너에 같은 타이밍으로 들어간 두 주행입니다. 왼쪽은 액셀을 계속 밟아 243km/h까지 오르며 코스 밖으로 떨어집니다. 오른쪽은 드리프트를 유지한 채 액셀을 약 1.2초 동안 떼어 233km/h에서 215km/h로 낮추고, 다시 밟아 코너를 빠져나갑니다.",
                     "미끄러운 코스에서는 드리프트 중 액셀을 톡톡 연타하면 머신이 노면을 잡으면서 급하게 꺾입니다. 빠르게 연타할수록 더 꺾이지만 속도도 더 떨어집니다. (atwiki)",
-                    "레이스 중 활용할 상황이 매우 많으므로 잘 익혀 두는 것이 좋습니다.",
                     "v2.0.0에서 추가된 가젯 「브레이크 차지」를 장착하면, 차지 중 브레이크를 밟을 때 모든 단계의 드리프트 차지 속도가 4배가 됩니다. 브레이크로 코너링 속도를 조절하면서 차지도 빠르게 모을 수 있습니다.",
-                    "아래 예시 영상은 (왼쪽: 액셀 조절 X, 오른쪽: 액셀 조절 O)의 차이를 보여줍니다."
+                    "레이스 중 활용할 상황이 매우 많으므로 잘 익혀 두는 것이 좋습니다.",
+                    "조작법 가이드 영상은 실제 플레이 영상에 AI로 만든 입력 표시를 맞춘 것이며, PS5 컨트롤러 기준입니다. 「L2 / R2」 탭은 'L2 드리프트 / R2 액셀', 「R2 / ✕」 탭은 'R2 드리프트 / ✕ 액셀' 배치입니다."
                 ]
+            },
+            "input_guide": {
+                "L2 / R2": "accel_control_play_input_l2_r2.mp4",
+                "R2 / ✕": "accel_control_play_input_r2_cross.mp4"
             },
             "sample":[
                 "accel_control_failure.mp4",
                 "accel_control_success.mp4"
             ],
+            "hide_sample": true,
             "note_links": [
                 "https://w.atwiki.jp/sonicracingcw/pages/5.html",
                 "https://w.atwiki.jp/sonicracingcw/pages/35.html"
             ]
         },
         "jump_drift" : {
+            "group": "air",
             "title": {
                 "en": "Jump Drift",
                 "jp": "ジャンプドリフト",
@@ -661,47 +684,53 @@
             "description": {
                 "en": [
                     "'Jump Drift' is a technique where you jump while drifting and maintain the drift in mid-air to accumulate charge.",
-                    "The execution is very simple: you just need to be drifting before launching into the air.",
-                    "Because you retain your pre-jump speed and movement direction while drifting in mid-air, there is a risk of going off-course if you make a mistake.",
-                    "This risk is reduced when using 'Jump Panels' or 'Springs', which launch you along a fixed direction and trajectory.",
+                    "Start drifting before you leave the ground, and keep holding both the drift key and the stick in the air. In the video below, the charge builds from Lv1 to just before Lv3 during about 1.1 seconds in the air, and is released at Lv3 after landing.",
+                    "You keep your pre-jump speed and movement direction in mid-air, so you risk going off-course if you take off in the wrong direction. This risk is reduced when using 'Jump Panels' or 'Springs', which launch you along a fixed direction and trajectory.",
                     "Charge keeps building in the air, but with long air time the held charge disappears before you land. This happens more often on automatic launches like Jump Panels and Springs. (Fandom)",
-                    "You can also perform Air Tricks while holding the drift, and each builds its own boost. (Fandom)",
+                    "You can also perform Air Tricks while holding the drift, and each builds its own boost. (Fandom) If you enter tricks with the right stick or the directional buttons, you can keep the left stick in the drift direction.",
                     "If you release the charge before landing, the Charge Boost lets you steer the machine in the air. (atwiki)",
                     "This is especially strong in Water Form. If you leave a ledge while holding charge and release it in the air, you get only the acceleration from the Charge Boost without jumping high. It works well where jumping slows you down, such as the waterfall at the start of 'Dinosaur Jungle' and the water area of 'Golden Temple'. (atwiki)",
-                    "Tilt the stick toward the drift direction as you land and it turns into an 'Oversteer Drift'."
+                    "Tilt the stick toward the drift direction as you land and it turns into an 'Oversteer Drift'.",
+                    "The input guide videos pair real gameplay footage with AI-made input displays synced to it, based on a PS5 controller. The 'L2 / R2' tab uses 'L2 Drift / R2 Accelerate', and the 'R2 / ✕' tab uses 'R2 Drift / ✕ Accelerate'."
                 ],
                 "jp": [ 
                     "「ジャンプドリフト」は、ドリフト中に坂などでジャンプし、空中でドリフトを維持してチャージを溜めるテクニックです。",
-                    "方法は非常にシンプルで、宙に浮く前にドリフトをしておくだけです。",
-                    "空中でドリフトを維持している間は、ジャンプ前の速度とマシンの進行方向が保持されるため、ミスをするとコースアウトの危険があります。",
-                    "決められた方向と軌道でのみジャンプする「ジャンプパネル」や「スプリング」では、このような危険性が少なくなります。",
+                    "宙に浮く前にドリフトを始め、浮いた後もドリフトキーとスティックをそのまま維持します。下の映像では、空中にいる約1.1秒の間にLv1からLv3の直前までチャージが溜まり、着地後にLv3で解放しています。",
+                    "空中ではジャンプ前の速度と進行方向が保持されるため、向きを誤るとコースアウトの危険があります。決められた方向と軌道でのみジャンプする「ジャンプパネル」や「スプリング」では、このような危険性が少なくなります。",
                     "空中でもチャージは溜まりますが、滞空時間が長いと着地前に溜めたチャージが消えます。「ジャンプパネル」や「スプリング」のような自動で飛ばされる場所で起きやすいです。(Fandom)",
-                    "ドリフトを維持したままエアトリックもでき、それぞれ別にブーストが溜まります。(Fandom)",
+                    "ドリフトを維持したままエアトリックもでき、それぞれ別にブーストが溜まります。(Fandom) トリックを右スティックか方向キーで入力すれば、左スティックはドリフト方向に維持できます。",
                     "着地前にチャージを解放すると、チャージダッシュで空中のマシンの動きを調整できます。(atwiki)",
                     "特に水上フォームでは、チャージを溜めたまま段差から飛び出して空中で解放すると、高く跳ばずにチャージダッシュで加速だけを得られます。そのため、ジャンプすると速度が落ちる「ダイナソージャングル」序盤の滝や「ゴールドテンプル」の水上エリアで強力です。(atwiki)",
-                    "着地の瞬間にドリフト方向へスティックを倒すと「オーバーステアドリフト」になります。"
+                    "着地の瞬間にドリフト方向へスティックを倒すと「オーバーステアドリフト」になります。",
+                    "操作ガイド映像は、実際のプレイ映像にAIで作成した入力表示を合わせたもので、PS5コントローラー基準です。「L2 / R2」タブは「L2 ドリフト / R2 アクセル」、「R2 / ✕」タブは「R2 ドリフト / ✕ アクセル」の配置です。"
                 ],
                 "kr": [
                     "「점프 드리프트」는 드리프트 도중에 언덕에서 점프하고, 공중에서 드리프트를 유지하여 차지를 모으는 테크닉입니다.",
-                    "하는 방법은 매우 단순하게 공중으로 뜨기 전에 드리프트를 하고 있으면 됩니다.",
-                    "공중에서 드리프트를 유지하는 동안 점프 전의 속도와 차의 이동 방향이 그대로 유지되기 때문에 실수하면 코스 아웃의 위험이 있습니다.",
-                    "정해진 방향과 경로로만 점프하는 점프 패널 / 스프링에서는 이런 위험이 적어집니다.",
+                    "공중으로 뜨기 전에 드리프트를 시작하고, 뜬 뒤에도 드리프트 키와 스틱을 그대로 유지하면 됩니다. 아래 영상에서는 공중에 있는 약 1.1초 동안 Lv1에서 Lv3 직전까지 차지가 쌓이고, 착지한 뒤 Lv3에서 해제합니다.",
+                    "공중에서는 점프 전의 속도와 이동 방향이 그대로 유지되므로, 방향을 잘못 잡으면 코스 아웃의 위험이 있습니다. 정해진 방향과 경로로만 점프하는 점프 패널 / 스프링에서는 이런 위험이 적어집니다.",
                     "공중에서도 차지는 쌓이지만, 체공 시간이 길면 착지 전에 모아 둔 차지가 사라집니다. 점프 패널 / 스프링처럼 자동으로 날아가는 곳에서 잘 일어납니다. (Fandom)",
-                    "드리프트를 유지한 채 에어 트릭도 할 수 있고, 둘은 각각 따로 부스트가 쌓입니다. (Fandom)",
+                    "드리프트를 유지한 채 에어 트릭도 할 수 있고, 둘은 각각 따로 부스트가 쌓입니다. (Fandom) 트릭을 오른쪽 스틱이나 방향키로 넣으면 왼쪽 스틱은 드리프트 방향으로 유지할 수 있습니다.",
                     "착지 전에 공중에서 차지를 풀면, 차지 대시로 공중에서 머신 움직임을 조절할 수 있습니다. (atwiki)",
                     "특히 수상 모드에서는 차지를 모은 채 턱에서 튀어 나와 공중에서 풀면, 높이 뜨지 않고 차지 대시로 가속만 얻을 수 있습니다. 그래서 점프하면 속도가 떨어지는 「다이너소어 정글」 초반 폭포나 「골든 템플」 수상 구간에서 강력합니다. (atwiki)",
-                    "착지 순간 드리프트 방향으로 스틱을 꺾으면 「오버스티어 드리프트」가 됩니다."
+                    "착지 순간 드리프트 방향으로 스틱을 꺾으면 「오버스티어 드리프트」가 됩니다.",
+                    "조작법 가이드 영상은 실제 플레이 영상에 AI로 만든 입력 표시를 맞춘 것이며, PS5 컨트롤러 기준입니다. 「L2 / R2」 탭은 'L2 드리프트 / R2 액셀', 「R2 / ✕」 탭은 'R2 드리프트 / ✕ 액셀' 배치입니다."
                 ]
+            },
+            "input_guide": {
+                "L2 / R2": "jump_drift_play_input_l2_r2.mp4",
+                "R2 / ✕": "jump_drift_play_input_r2_cross.mp4"
             },
             "sample":[
                 "jump_drift.mp4"
             ],
+            "hide_sample": true,
             "note_links": [
                 "https://sonic.fandom.com/wiki/Sonic_Racing:_CrossWorlds",
                 "https://w.atwiki.jp/sonicracingcw/pages/82.html"
             ]
         },
         "spin_drift" :{
+            "group": "drift",
             "title": {
                 "en": "Spin Drift",
                 "jp": "スピンドリフト",
@@ -745,6 +774,7 @@
             ]
         },
         "ring_gain_dash":{
+            "group": "boost",
             "title":{
                 "en": "Ring Gain Boost",
                 "jp": "リングゲットダッシュ",
@@ -807,6 +837,7 @@
             ]
         },
         "collision_boost": {
+            "group": "boost",
             "title": {
                 "en": "Collision Boost",
                 "jp": "ぶつかりダッシュ",
@@ -849,6 +880,7 @@
             ]
         },
         "perfect_boost":{
+            "group": "boost",
             "title": {
                 "en": "Perfect Boost",
                 "jp": "ジャストダッシュ",
@@ -913,6 +945,7 @@
             ]
         },
         "spin_dash":{
+            "group": "boost",
             "title": {
                 "en": "Spin Dash",
                 "jp": "スピンダッシュ",
@@ -988,6 +1021,7 @@
         },
        
         "angled_landing":{
+            "group": "air",
             "title":{
                 "en": "Angled Landing",
                 "jp": "斜め着地",
@@ -1032,6 +1066,7 @@
             ]
         },
         "drift_ramp_trick":{
+            "group": "air",
             "title":{
                 "en": "Drift Ramp Trick",
                 "jp": "ドリフトジャンプ台トリック",
@@ -1118,6 +1153,7 @@
             ]
         },
         "hazard_item_throw":{
+            "group": "strategy",
             "title":{
                 "en": "Hazard Item Throw for Attack",
                 "jp": "設置アイテム投擲で攻撃",
@@ -1163,6 +1199,7 @@
     },
     "advanced":{
         "stack_boost" :{
+            "group": "boost",
             "title": {
                 "en": "Boost Stacking",
                 "jp": "ブーストの重複",
@@ -1170,54 +1207,30 @@
             },
             "description": {
                 "en": [
-                    "'Boost Stacking' is a phenomenon where acceleration stacks if you activate another boost while one is still active.",
-                    "This is possible with the item 'Boost', 'Drift Charge Boost', 'Air Trick Boost', 'Dash Panels', 'Dash Gates', 'Collision Boost', 'Hit and Run', 'Duel Boost', and so on.",
-                    "Boosts are added up in stages. +20km/h counts as 1 stage, +25km/h as 2, and +30km/h as 3, and every stage after the first adds +5km/h. For example, an Lv3 Charge Boost (2 stages) plus a Dash Panel (2 stages) is 4 stages, or +35km/h. (theta kappa on YouTube)",
-                    "The cap is 5 stages in total, or +40km/h. (Speed Document by Yoshister) In Sonic Speed, the total speed cap during a boost is 254km/h. If you are already at 4 stages, a 'Boost' only adds the last stage, +5km/h, so keep boosts from running out first and stack them second. (theta kappa on YouTube)",
-                    "Normally, stacking boosts accelerates you back up to top speed, but if a Lv3/Lv4 boost is active, triggering another boost keeps your current speed. As a result, you stay above 230km/h for longer. (Based on the Speed Document by Yoshister)",
-                    "In terms of gears, boosts play two roles: 'Accelerate in High Gear' and 'Prolong High Gear'. The next three lines are a simplified breakdown by Matt Beach.",
-                    "Lv1 Drift Charge Boost and Lv1 Air Trick Boost serve to 'Prolong High Gear'. (Matt Beach)",
-                    "Lv2 Drift Charge Boost, Lv2 Air Trick Boost, Dash Panels, and Lv4 Drift Charge Boost serve to 'Accelerate in High Gear'. (Matt Beach)",
-                    "Lv3 Drift Charge Boost, Special Dash Panels, Lv3 Air Trick Boost, and the 'Boost' item do both. (Matt Beach) In other words, frequently triggering 'Lv3 Charge Boost' is a very important factor for Boost Stacking.",
-                    "Each stacked boost runs on its own timer, and the extra speed only applies while they overlap. (ParTwo)",
-                    "That is why Time Trial records chain as many Lv3 Drift Charge Boosts as possible and often end a chain with Lv1 rather than Lv2, since Lv2 tends to be followed by a downshift. (Matt Beach)",
-                    "It is one of the factors that can help you make a comeback in a race, so it is good to know.",
-                    "The sample image below is a composite of Boost Stacking effects, taken from the video 'Sonic Racing CrossWorlds Has Forever Changed' by 'Matt Beach'."
+                    "'Boost Stacking' means activating another boost while one is still active to build up stages.",
+                    "Each boost runs on its own timer, and its stages drop off when it ends. (ParTwo)",
+                    "With 100 Speed and 100 rings (200km/h), 2 stages give you 225km/h, 4 stages 235km/h, and 5 stages 240km/h. Adding a Slipstream to 5 stages reaches 254km/h, the speed cap during a boost.",
+                    "Keeping your stages from running out comes before stacking them high. The base is the Lv3 Charge Boost, which holds 2 stages for 3.6 seconds. (theta kappa on YouTube)",
+                    "Based on Sonic Speed. In Super Sonic Speed, each stage adds only +3km/h."
                 ],
                 "jp": [
-                    "「ブーストの重複」は、ブーストが残っている間に別のブーストを発動すると、加速が重複する現象です。",
-                    "これはアイテムの「ブースト」や「ドリフトチャージダッシュ」、「エアトリックブースト」、「ダッシュパネル」、「ダッシュゲート」、「ぶつかりダッシュ」、「アタックダッシュ」、「デュエルブースト」など、すべてにおいて可能です。",
-                    "ブーストは段数で合算されます。+20km/hを1段、+25km/hを2段、+30km/hを3段と数え、2段目からは1段増えるごとに+5km/hずつ上がります。例えばLv3チャージダッシュ（2段）にダッシュパネル（2段）を重ねると、4段で+35km/hです。(YouTube · theta kappa)",
-                    "合計5段、+40km/hが上限です。(Speed Document by Yoshister) ソニックスピードでは、ブースト中の全体の速度上限は254km/hです。すでに4段の状態で「ブースト」を使っても、残り1段分の+5km/hしか伸びません。まず切らさないことを優先し、その上で重ねましょう。(YouTube · theta kappa)",
-                    "通常はブーストを重ねると最高速度まで再び加速しますが、Lv3・Lv4のブースト中に別のブーストを発動すると、現在の速度がそのまま維持されます。そのため、230km/h以上の区間により長く留まることができます。（Speed Document by Yoshister 基準）",
-                    "ギアの観点では、ブーストの役割を「高いギアの状態で加速する」と「高いギアの状態を延長する」に分けられます。以下の3行は、Matt Beach氏が単純化した分類です。",
-                    "Lv1ドリフトチャージダッシュ、Lv1エアトリックブーストは「高いギアの状態を延長する」役割をします。(Matt Beach)",
-                    "Lv2ドリフトチャージダッシュ、Lv2エアトリックブースト、ダッシュパネル、Lv4ドリフトチャージダッシュは「高いギアの状態で加速する」役割をします。(Matt Beach)",
-                    "Lv3ドリフトチャージダッシュ、スペシャルダッシュパネル、Lv3エアトリックブースト、「ブースト」アイテムは、両方の役割を果たします。(Matt Beach) つまり、「Lv3チャージダッシュ」を頻繁に発動させることが、ブーストの重複において非常に重要な要素です。",
-                    "重ねたブーストはそれぞれの持続時間が別々に流れ、重なっている間だけ速度が加算されます。(ParTwo)",
-                    "そのため、タイムトライアルの記録ではLv3チャージダッシュをできるだけつなぎ、最後はLv2よりLv1で締めることが多いです。Lv2の後はギアが下がりやすいためです。(Matt Beach)",
-                    "レース中に逆転を狙える要素の一つなので、知っておくと良いでしょう。",
-                    "以下のサンプル画像は、Matt Beach氏の「Sonic Racing CrossWorlds Has Forever Changed」動画から取った、ブーストの重複効果の集合画像です。"
+                    "「ブーストの重複」は、ブーストが残っている間に別のブーストを発動して、段数を積むことです。",
+                    "持続時間はブーストごとに別々に流れ、終わったブーストの段数は抜けます。(ParTwo)",
+                    "スピード100・リング100枚（200km/h）なら、2段で225km/h、4段で235km/h、5段で240km/hです。5段にスリップストリームも加えると、ブースト中の上限である254km/hに届きます。",
+                    "段数を高く積むことよりも、切らさずにつなぐことが先です。基本は、2段が3.6秒続くLv3チャージダッシュです。(YouTube · theta kappa)",
+                    "「ソニックスピード」基準です。スーパーソニックスピードでは1段につき+3km/hしか伸びません。"
                 ],
                 "kr": [
-                    "「부스트 중첩」은 부스트가 남아 있는 동안 다른 부스트를 발동하면 가속이 중첩되는 현상입니다.",
-                    "이는 아이템 「부스트」, 「드리프트 차지 대시」, 「에어 트릭 부스트」, 「대시 패널」, 「대시 게이트」, 「범프 대시」, 「어택 대시」, 「듀얼 부스트」 등 모두에 적용됩니다.",
-                    "부스트는 단계로 합산됩니다. +20km/h는 1단, +25km/h는 2단, +30km/h는 3단으로 세고, 2단부터는 1단 늘 때마다 +5km/h씩 오릅니다. 예를 들어 Lv3 차지 대시(2단)에 대시 패널(2단)을 겹치면 4단으로 +35km/h입니다. (YouTube · theta kappa)",
-                    "합계 5단, +40km/h가 상한입니다. (Speed Document by Yoshister) 소닉 스피드에서 부스트 중 전체 속도 상한은 254km/h입니다. 이미 4단일 때 「부스트」를 써도 남은 1단만큼 +5km/h만 오르므로, 부스트가 끊기지 않게 하는 것이 먼저이고 중첩은 그다음입니다. (YouTube · theta kappa)",
-                    "보통은 부스트를 겹치면 최고 속도까지 다시 가속하지만, Lv3·Lv4 부스트가 진행 중일 때 다른 부스트를 발동하면 지금 속도가 그대로 유지됩니다. 그래서 230km/h 이상 구간에 더 오래 머물 수 있습니다. (스피드 문서 · Speed Document by Yoshister 기준)",
-                    "기어 관점에서 부스트의 역할을 '높은 기어 상태에서 가속'과 '높은 기어 상태 연장'으로 나눌 수 있습니다. 아래 세 줄은 Matt Beach가 단순화한 분류입니다.",
-                    "Lv1 드리프트 차지 대시, Lv1 에어 트릭 부스트는 '높은 기어 상태 연장' 역할을 합니다. (Matt Beach)",
-                    "Lv2 드리프트 차지 대시, Lv2 에어 트릭 부스트, 대시 패널, Lv4 드리프트 차지 대시는 '높은 기어 상태에서 가속' 역할을 합니다. (Matt Beach)",
-                    "Lv3 드리프트 차지 대시, 스페셜 대시 패널, Lv3 에어 트릭 부스트, 「부스트」 아이템은 두 역할을 모두 수행합니다. (Matt Beach) 즉, 'Lv3 차지 대시'를 자주 발동하는 것이 부스트 중첩의 핵심입니다.",
-                    "중첩된 부스트는 각자 지속 시간이 따로 흐르고, 서로 겹쳐 있는 동안에만 속도가 더해집니다. (ParTwo)",
-                    "그래서 타임 트라이얼 기록은 Lv3 차지 대시를 최대한 이어 가고, 마지막은 Lv2보다 Lv1로 끝내는 경우가 많습니다. Lv2 뒤에는 기어가 내려가기 쉽기 때문입니다. (Matt Beach)",
-                    "레이스에서 역전의 발판이 되는 요소 중 하나이므로 알아 두는 것이 좋습니다.",
-                    "아래 예시 사진은 Matt Beach의 「Sonic Racing CrossWorlds Has Forever Changed」 영상에 나온 부스트 중첩 효과 모음입니다."
+                    "「부스트 중첩」은 부스트가 남아 있는 동안 다른 부스트를 발동해 단수를 쌓는 것입니다.",
+                    "지속 시간은 부스트마다 따로 흐르고, 끝난 부스트의 단수는 빠집니다. (ParTwo)",
+                    "스피드 100, 링 100개(200km/h)에서 2단이면 225km/h, 4단이면 235km/h, 5단이면 240km/h입니다. 5단에 슬립스트림까지 더하면 부스트 중 상한인 254km/h에 닿습니다.",
+                    "단수를 높이 쌓는 것보다 끊기지 않게 이어 가는 것이 먼저입니다. 2단이 3.6초 이어지는 Lv3 차지 대시가 기본입니다. (YouTube · theta kappa)",
+                    "소닉 스피드 기준입니다. 슈퍼 소닉 스피드에서는 1단에 +3km/h만 오릅니다."
                 ]
             },
-            "sample":[
-                "boost_stacking.png"
-            ],
+            "line_visuals": {
+                "1": "boostStages"
+            },
             "youtube": [
                 "https://youtu.be/Aga-uTw2P_8?si=oppBLKAAGJ6alkE4&t=320",
                 "https://youtu.be/1c5qaYvknC4?si=2vNCdXYJ7sbGpaCQ&t=340",
@@ -1229,6 +1242,7 @@
             ]
         },
         "charge_round_up": {
+            "group": "drift",
             "title": {
                 "en": "Charge Round-Up",
                 "jp": "チャージ切り上げ",
@@ -1236,35 +1250,39 @@
             },
             "description": {
                 "en": [
-                    "'Charge Round-Up' uses an in-game system that treats the drift charge gauge as full if you Counter Drift or release at around 90%. (theta kappa on YouTube)",
-                    "Normally, a 'Counter Drift' while charging costs about half of the current level's gauge. At around 90%, however, the gauge rounds up instead and moves you into the next level. (theta kappa on YouTube)",
-                    "The same rounding applies when you release the drift. (theta kappa on YouTube)",
+                    "'Charge Round-Up' uses an in-game system that rounds the drift charge gauge up to full once it passes around 90%. (theta kappa on YouTube)",
+                    "If you Counter Drift or release the drift after passing around 90%, you keep the gauge and move straight into the next level. (theta kappa on YouTube)",
+                    "Any earlier and nothing rounds up, and a Counter Drift costs about half of the current level's gauge. The penalty for a mistake is large, so it is a technique for advanced players. (theta kappa on YouTube)",
                     "You no longer have to wait for the last 10% or so of each level, which saves time when you chain Counter Drifts or Charge Boosts.",
-                    "If you do it too early, nothing rounds up and the Counter Drift costs about half the gauge. The penalty for a mistake is large, so it is a risky technique for advanced players. (theta kappa on YouTube)",
-                    "Countering right as the level goes up loses no charge. (theta kappa on YouTube) Start with this until you get used to the timing."
+                    "Countering right as the level goes up also loses no charge. (theta kappa on YouTube) Start with this until you get used to the timing.",
+                    "The 'ShortHop Jump' in Water Form works on the same principle."
                 ],
                 "jp": [
-                    "「チャージ切り上げ」は、ドリフトチャージのゲージが約90%のときに切りかえすか解放すると、溜まりきった扱いになるゲーム内の仕様を利用したテクニックです。(YouTube · theta kappa)",
-                    "本来、チャージ途中で「切りかえしドリフト」をすると、今の段階のゲージを約半分失います。しかし約90%まで溜まっていれば、ロスの代わりに「切り上げ補正」が入り、次の段階に進みます。(YouTube · theta kappa)",
-                    "ドリフトを解放するときも、同じように切り上げられます。(YouTube · theta kappa)",
+                    "「チャージ切り上げ」は、ドリフトチャージのゲージが約90%を超えると、溜まりきった扱いに切り上げられるゲーム内の仕様を利用したテクニックです。(YouTube · theta kappa)",
+                    "約90%を超えてから切りかえすかドリフトを解放すると、ゲージを失わずにそのまま次の段階へ進みます。(YouTube · theta kappa)",
+                    "それより手前だと切り上げは入らず、切りかえしで今の段階のゲージを約半分失います。失敗時のロスが大きい上級者向けのテクニックです。(YouTube · theta kappa)",
                     "段階ごとに最後の約10%を待たずに済むため、左右の切りかえしを繰り返すときや、チャージダッシュを連発するときに時間を節約できます。",
-                    "タイミングが手前すぎると補正は入らず、切りかえしでゲージを約半分失います。失敗時のロスが大きい、ハイリスクな上級者向けのテクニックです。(YouTube · theta kappa)",
-                    "レベルが上がる瞬間に切りかえせば、ゲージのロスはありません。(YouTube · theta kappa) 慣れないうちは、ここから練習するのがおすすめです。"
+                    "レベルが上がる瞬間に切りかえしても、ゲージのロスはありません。(YouTube · theta kappa) 慣れないうちは、ここから練習するのがおすすめです。",
+                    "水上フォームの「ショートホップジャンプ」も同じ原理です。"
                 ],
                 "kr": [
-                    "「빨리 모으기」는 드리프트 차지 게이지가 약 90%일 때 방향 전환하거나 차지를 해제하면, 게이지를 다 모은 것으로 인정하는 게임 내 시스템을 이용한 테크닉입니다. (YouTube · theta kappa)",
-                    "원래 차지 도중에 「방향 전환 드리프트」를 하면 현재 단계의 게이지를 약 절반 잃습니다. 하지만 약 90%까지 찼다면 손실 대신 '올림 보정'이 적용되어 다음 단계로 넘어갑니다. (YouTube · theta kappa)",
-                    "드리프트를 해제할 때도 똑같이 올림됩니다. (YouTube · theta kappa)",
+                    "「빨리 모으기」는 드리프트 차지 게이지가 약 90%를 넘으면 다 모은 것으로 올림해 주는 게임 내 시스템을 이용한 테크닉입니다. (YouTube · theta kappa)",
+                    "약 90%를 넘긴 뒤 방향 전환하거나 드리프트를 해제하면, 게이지를 잃지 않고 바로 다음 단계로 넘어갑니다. (YouTube · theta kappa)",
+                    "그보다 이르면 올림되지 않고, 방향 전환 시 현재 단계의 게이지를 약 절반 잃습니다. 실수했을 때 손해가 큰 상급자용 테크닉입니다. (YouTube · theta kappa)",
                     "단계마다 마지막 약 10%를 기다리지 않아도 되므로, 좌우로 방향 전환을 반복하거나 차지 대시를 연달아 쓸 때 시간을 아낄 수 있습니다.",
-                    "타이밍이 너무 이르면 보정을 받지 못하고, 방향 전환 시 게이지를 약 절반 잃습니다. 실수했을 때 손해가 큰 상급자용 테크닉입니다. (YouTube · theta kappa)",
-                    "단계가 오르는 순간에 전환하면 게이지 손실이 없습니다. (YouTube · theta kappa) 타이밍에 익숙하지 않다면 이것부터 연습하는 것이 좋습니다."
+                    "단계가 오르는 순간에 전환해도 게이지 손실이 없습니다. (YouTube · theta kappa) 타이밍에 익숙하지 않다면 이것부터 연습하는 것이 좋습니다.",
+                    "수상 모드의 「숏 홉 점프」도 같은 원리입니다."
                 ]
             },
+            "sample": [
+                "charge_round_up_v2.mp4"
+            ],
             "note_links": [
                 "https://youtu.be/pXVsFcYPAws?t=360"
             ]
         },
         "short_hop_jump":{
+            "group": "air",
             "title": {
                 "en": "ShortHop Jump",
                 "jp": "ショートホップジャンプ",
@@ -1272,40 +1290,32 @@
             },
             "description": {
                 "en": [
-                    "'ShortHop Jump' is a bug-like technique that 'makes the jump lower' when you trigger a jump with a 'Perfect Charge' in 'Water Form'.",
-                    "This effect activates even without equipping 'Perfect Charge-related gadgets'. (For convenience, the examples were tested with 'Perfect Charge Bounty' / 'Perfect Charge Boost' equipped.)",
-                    "The method is: if you hit the exact frame at the moment the 'charge level' changes (estimated at about 2-3 frames), you jump only as high as before the 'charge level' changed.",
-                    "A commonly used example is when you trigger an 'Lv3 Charge Jump' at the 'perfect timing' (frame), you jump only as high as an 'Lv2 Charge Jump'. You still get the Lv3 boost.",
-                    "The significance of 'making the jump lower' is that you reach the ground faster, allowing you to trigger boosts more frequently. Charge Jumps have long air time, so the difference is significant.",
-                    "It is important to trigger this effect by hitting the exact frame at the moment the charge level changes. In other words, even if you trigger a 'Perfect Charge' effect, there is no guarantee that this effect will activate.",
-                    "It is important to accurately grasp the timing when the charge level changes, such as 'Lv1 / Lv2, Lv2 / Lv3, etc.'",
-                    "The ShortHop timing also counts as a 'Perfect Charge', so you get the 'Perfect Charge Bounty' rings as well.",
-                    "It works in every Water Form section, such as 'Water Palace' and 'Aqua Forest'."
+                    "'ShortHop Jump' is a bug-like technique in 'Water Form' that lowers your Charge Jump while keeping its full boost.",
+                    "It works on the same principle as 'Charge Round-Up'. If you release once the gauge passes around 90%, the boost rounds up to the next level, but the jump height is set by the level before rounding.",
+                    "For example, releasing just before the Lv3 gauge fills gives you an Lv3 boost with only an Lv2 jump. Releasing after the number changes to 3 gives you a regular Lv3 Charge Jump.",
+                    "A lower jump gets you back on the water sooner, so you can start the next charge earlier and trigger boosts more often.",
+                    "No gadgets are required. The ShortHop timing also counts as a 'Perfect Charge', so you get the 'Perfect Charge Bounty' rings as well, but a 'Perfect Charge' does not always lower the jump.",
+                    "It works in every Water Form section, such as 'Water Palace' and 'Aqua Forest'. (The gameplay examples were recorded with 'Perfect Charge Bounty' / 'Perfect Charge Boost' equipped.)"
                 ],
                 "jp": [
-                    "「ショートホップジャンプ」は、「水上フォーム」で「ジャストチャージ」によってジャンプを発動した際に『ジャンプを低くする』バグ性のテクニックです。",
-                    "「ジャストチャージ関連ガジェット」を装着していなくても発動する効果です。（例は便宜上、「ジャストチャージボーナス」／「ジャストチャージダッシュ」を装着して実験しています。）",
-                    "やり方は、「チャージレベル」が切り替わるまさにその瞬間のフレームに正確に合わせると（約2〜3フレームと推測）、「チャージレベル」が切り替わる前の高さ分だけジャンプする、というものです。",
-                    "よく使われる例は、「Lv3チャージジャンプ」を「完璧なタイミングで発動」した際に、「Lv2チャージジャンプ」の高さ分だけジャンプすることです。ブーストはLv3のまま受けられます。",
-                    "「ジャンプを低くする」ことの意義は、地面により早く接地することで、ブーストをより頻繁に発動できるという点にあります。チャージジャンプは滞空時間が長いため、差はかなり大きいです。",
-                    "この効果は、チャージレベルが切り替わる瞬間のフレームに正確に合わせて発動することが重要です。つまり、「ジャストチャージ」効果を発動させても、この効果が発動する保証はありません。",
-                    "「Lv1 / Lv2、Lv2 / Lv3など」チャージレベルが正確に切り替わるタイミングを把握することが重要です。",
-                    "ショートホップのタイミングは「ジャストチャージ」としても判定されるため、「ジャストチャージボーナス」のリングも一緒に受け取れます。",
-                    "「ウォーターパレス」や「アクアフォレスト」など、すべての水上エリアで使えます。"
+                    "「ショートホップジャンプ」は、「水上フォーム」でチャージジャンプのブーストはそのまま受けながら、ジャンプだけを低くするバグ性のテクニックです。",
+                    "原理は「チャージ切り上げ」と同じです。ゲージが約90%を超えたところで離すと、ブーストは次のレベルに切り上げられますが、ジャンプの高さは切り上げ前のレベルで決まります。",
+                    "例えば、Lv3のゲージが溜まりきる直前に離すと、ブーストはLv3、ジャンプはLv2の高さになります。数字が3に変わってから離すと、通常のLv3チャージジャンプになります。",
+                    "ジャンプを低くすると水面に早く戻れるため、次のチャージを早く始められ、その分ブーストを頻繁に発動できます。",
+                    "ガジェットなしでも使えます。ショートホップのタイミングは「ジャストチャージ」としても判定され、「ジャストチャージボーナス」のリングも一緒に受け取れますが、「ジャストチャージ」が発動してもジャンプが低くならないことがあります。",
+                    "「ウォーターパレス」や「アクアフォレスト」など、すべての水上エリアで使えます。（プレイ映像は「ジャストチャージボーナス」／「ジャストチャージダッシュ」を装着して撮影しています。）"
                 ],
                 "kr": [
-                    "「숏 홉 점프」는 「수상 모드」에서 「저스트 차지」로 점프를 발동했을 때 점프를 낮게 하는 버그성 테크닉입니다.",
-                    "'저스트 차지 관련 가젯'을 장착하지 않아도 발동하는 효과입니다. (예시는 편의를 위해 「저스트 차지 보너스」 / 「저스트 차지 대시」를 장착하고 실험했습니다.)",
-                    "방법은 차지 레벨이 바뀌는 바로 그 순간의 프레임(약 2~3프레임 추정)에 정확히 맞추는 것입니다. 이렇게 하면 차지 레벨이 바뀌기 전의 높이만큼만 점프합니다.",
-                    "자주 쓰이는 예시는 Lv3 차지 점프를 정확한 타이밍에 발동해 Lv2 차지 점프 높이만큼만 뛰는 것입니다. 부스트는 Lv3 그대로 받습니다.",
-                    "점프를 낮추면 수면에 더 빨리 닿아 부스트를 자주 발동할 수 있습니다. 차지 점프는 체공 시간이 길어서 차이가 꽤 큽니다.",
-                    "차지 레벨이 바뀌는 순간의 프레임에 정확히 맞춰 발동하는 것이 중요합니다. 즉, 「저스트 차지」가 발동하더라도 이 효과가 반드시 발동한다는 보장은 없습니다.",
-                    "'Lv1 / Lv2, Lv2 / Lv3 등' 차지 레벨이 정확히 바뀌는 타이밍을 잘 파악하는 것이 중요합니다.",
-                    "숏 홉 타이밍은 「저스트 차지」로도 인정되어, 「저스트 차지 보너스」 링도 함께 받을 수 있습니다.",
-                    "「워터 팰리스」, 「아쿠아 포레스트」 등 모든 수상 구간에서 쓸 수 있습니다."
+                    "「숏 홉 점프」는 「수상 모드」에서 차지 점프의 부스트는 그대로 받으면서 점프만 낮추는 버그성 테크닉입니다.",
+                    "원리는 「빨리 모으기」와 같습니다. 게이지가 약 90%를 넘었을 때 떼면 부스트는 다음 레벨로 올림되지만, 점프 높이는 올림되기 전 레벨로 정해집니다.",
+                    "예를 들어 Lv3 게이지가 다 차기 직전에 떼면, 부스트는 Lv3로 받고 점프는 Lv2 높이만큼만 뜁니다. 숫자가 3으로 바뀐 뒤에 떼면 평범한 Lv3 차지 점프가 됩니다.",
+                    "점프를 낮추면 수면에 더 빨리 닿아 다음 차지를 일찍 시작할 수 있고, 그만큼 부스트를 자주 발동할 수 있습니다.",
+                    "가젯 없이도 쓸 수 있습니다. 숏 홉 타이밍은 「저스트 차지」로도 인정되어 「저스트 차지 보너스」 링도 함께 받을 수 있지만, 「저스트 차지」가 발동해도 점프가 낮아지지 않을 때가 있습니다.",
+                    "「워터 팰리스」, 「아쿠아 포레스트」 등 모든 수상 구간에서 쓸 수 있습니다. (예시 영상은 「저스트 차지 보너스」 / 「저스트 차지 대시」를 장착하고 찍었습니다.)"
                 ]
             },
             "sample":[
+                "short_hop_jump_gauge_v2.mp4",
                 "short_hop_jump_no.jpg",
                 "short_hop_jump_yes.jpg",
                 "short_hop_jump_no.mp4",
@@ -1317,6 +1327,7 @@
             ]
         },
         "ryu_turn":{
+            "group": "air",
             "title": {
                 "en": "OverSteer Drift",
                 "jp": "オーバーステアドリフト",
@@ -1326,47 +1337,52 @@
                 "en": [
                     "'Oversteer Drift' is an application of the 'Jump Drift' and a bug-like technique. (The name is tentative.)",
                     "It is also called 'Ryu-Turn', named after the person who introduced it. (A pun on U-Turn.)",
-                    "The execution is to 'Start a Jump Drift the moment your Car Form machine launches into the air, and maintain the drift until you land'.",
-                    "This will cause the machine to suddenly curve in the direction of the drift when it lands.",
-                    "Tilt the stick toward the drift direction as you land and the machine turns that way all at once. Starting the drift before the jump gives a similar result, but starting it right at takeoff gives the biggest angle.",
+                    "The moment your Car Form machine leaves the ground, press the drift key and tilt the stick, then hold both until you land. As soon as you land, the machine snaps in the direction of the drift.",
+                    "Starting the drift before the jump gives a similar result, but starting it right at takeoff gives the biggest angle. The video below has a left-turn example and a right-turn example, and both start the drift right at takeoff.",
                     "Your charge keeps building in the air at about the same rate as a normal drift.",
                     "During the sharp turn, the machine barely loses its posture even when bumped a little, so it holds up well at crowded shortcut entrances.",
                     "The sharp cornering can tighten your line, but as of September 2026 it has not been found in any fastest Time Trial route. (atwiki)",
                     "However, since it can sometimes happen unintentionally, you must keep in mind that this phenomenon exists.",
                     "The sections where you can use this technique are after a jump, such as in 'Sky Road' or 'Ocean View'.",
-                    "It is also used toward the mid-course shortcut on 'Ocean View' (for non-Handling machines) and to link into the late shortcut on 'Donpa Factory'."
+                    "It is also used toward the mid-course shortcut on 'Ocean View' (for non-Handling machines) and to link into the late shortcut on 'Donpa Factory'.",
+                    "The input guide videos pair real gameplay footage with AI-made input displays synced to it, based on a PS5 controller. The 'L2 / R2' tab uses 'L2 Drift / R2 Accelerate', and the 'R2 / ✕' tab uses 'R2 Drift / ✕ Accelerate'."
                 ],
                 "jp": [
                     "「オーバーステアドリフト」は、「ジャンプドリフト」の応用技であり、バグ性のテクニックです。（名前は仮称です。）",
                     "紹介者の名前を取って「Ryu-Turn」という名称も使用されています。（Uターンのダジャレです。）",
-                    "やり方は、「地上フォームで宙に浮いた瞬間に『ジャンプドリフト』を開始し、着地するまでドリフトを維持する」というものです。",
-                    "そうすることで、着地した瞬間に「ドリフトをした方向へマシンが急激に曲がる現象」が発生します。",
-                    "着地の瞬間にドリフト方向へスティックを倒すと、その方向へ一気に曲がります。ジャンプ前からドリフトしても似た動きになりますが、宙に浮いた瞬間に始めたほうが角度が大きくなります。",
+                    "地上フォームで宙に浮いた瞬間にドリフトキーを押しながらスティックを倒し、着地するまでそのまま維持します。着地した瞬間、ドリフトした方向へマシンが一気に曲がります。",
+                    "ジャンプ前からドリフトしても似た動きになりますが、宙に浮いた瞬間に始めたほうが角度が大きくなります。下の映像は左と右に曲がる例で、どちらも浮いた瞬間にドリフトを始めています。",
                     "空中にいる間も、チャージは通常のドリフトとほぼ同じ速さで溜まります。",
                     "急旋回中は他のマシンに多少押されても姿勢が崩れないため、混みやすいショートカット入口でも使えます。",
                     "急激なコーナリングでラインを詰められますが、2026年9月時点でタイムトライアルの最速ルートに使われた例はまだありません。(atwiki)",
                     "ただし、意図せず発生してしまう場合もあるため、このような現象があることを必ず覚えておきましょう。",
                     "主に活用できるのは、「スカイロード」や「オーシャンビュー」などの、ジャンプ後にターンが続く区間です。",
-                    "「オーシャンビュー」中盤のショートカット（ハンドリングタイプ以外）や、「ドンパファクトリー」終盤のショートカットへのつなぎにも使われます。"
+                    "「オーシャンビュー」中盤のショートカット（ハンドリングタイプ以外）や、「ドンパファクトリー」終盤のショートカットへのつなぎにも使われます。",
+                    "操作ガイド映像は、実際のプレイ映像にAIで作成した入力表示を合わせたもので、PS5コントローラー基準です。「L2 / R2」タブは「L2 ドリフト / R2 アクセル」、「R2 / ✕」タブは「R2 ドリフト / ✕ アクセル」の配置です。"
                 ],
                 "kr": [
                     "「오버스티어 드리프트」는 「점프 드리프트」의 응용기이자 버그성 테크닉입니다. (이름은 가칭입니다.)",
                     "소개한 사람의 이름을 따서 「Ryu-Turn」이라는 명칭을 사용합니다. (유턴(U-Turn)의 말장난입니다.)",
-                    "방법은 지상 모드에서 공중으로 떠오르자마자 「점프 드리프트」를 시작해 착지할 때까지 드리프트를 유지하는 것입니다.",
-                    "이렇게 하면 착지하자마자 드리프트한 방향으로 머신이 확 꺾이는 현상이 발생합니다.",
-                    "착지 순간 드리프트 방향으로 스틱을 꺾으면 그쪽으로 한 번에 꺾입니다. 점프 전부터 드리프트해도 비슷하게 꺾이지만, 뜨는 순간에 시작해야 각도가 가장 큽니다.",
+                    "지상 모드에서 공중으로 뜨는 순간 드리프트 키를 누르면서 스틱을 꺾고, 착지할 때까지 그대로 유지하면 됩니다. 착지하자마자 드리프트한 방향으로 머신이 확 꺾입니다.",
+                    "점프 전부터 드리프트해도 비슷하게 꺾이지만, 뜨는 순간에 시작해야 각도가 가장 큽니다. 아래 영상은 왼쪽과 오른쪽으로 꺾는 예이며, 둘 다 뜨는 순간에 드리프트를 시작했습니다.",
                     "공중에 있는 동안에도 차지는 일반 드리프트와 비슷한 속도로 쌓입니다.",
                     "급선회 중에는 다른 머신에 조금 밀려도 자세가 무너지지 않아, 혼잡한 숏컷 입구에서도 쓸 만합니다.",
                     "급격한 코너링으로 라인을 줄일 수 있지만, 2026년 9월 기준 타임 트라이얼 최속 루트에 쓰인 사례는 아직 없습니다. (atwiki)",
                     "다만 의도치 않게 일어날 수도 있으므로, 이런 현상이 있다는 점을 기억해 두어야 합니다.",
                     "주로 「스카이 로드」나 「오션 뷰」처럼 점프 직후 커브가 이어지는 구간에서 활용할 수 있습니다.",
-                    "「오션 뷰」 중반 숏컷(핸들링 타입 외)이나 「돈파 팩토리」 후반 숏컷 연결에도 쓰입니다."
+                    "「오션 뷰」 중반 숏컷(핸들링 타입 외)이나 「돈파 팩토리」 후반 숏컷 연결에도 쓰입니다.",
+                    "조작법 가이드 영상은 실제 플레이 영상에 AI로 만든 입력 표시를 맞춘 것이며, PS5 컨트롤러 기준입니다. 「L2 / R2」 탭은 'L2 드리프트 / R2 액셀', 「R2 / ✕」 탭은 'R2 드리프트 / ✕ 액셀' 배치입니다."
                 ]
+            },
+            "input_guide": {
+                "L2 / R2": "oversteer_drift_play_input_l2_r2.mp4",
+                "R2 / ✕": "oversteer_drift_play_input_r2_cross.mp4"
             },
             "sample":[
                 "oversteer_drift_1.mp4",
                 "oversteer_drift_2.mp4"
             ],
+            "hide_sample": true,
             "twitter":[
                 "https://x.com/Ryuukunn_CA/status/2047498082838004223"
             ],
@@ -1375,6 +1391,7 @@
             ]
         },
         "drif_landing":{
+            "group": "air",
             "title": {
                 "en": "Drift Landing",
                 "jp": "ドリフト着地",
@@ -1421,6 +1438,7 @@
             ]
         },
         "snap_drift" : {
+            "group": "drift",
             "title": {
                 "en": "Snap Drift",
                 "jp": "スナップドリフト",
@@ -1516,6 +1534,7 @@
             ]
         },
         "counter_snake":{
+            "group": "drift",
             "title": {
                 "en": "Counter Snake",
                 "jp": "カウンタースネーク",
@@ -1596,6 +1615,7 @@
             ]
         },
         "race_strategy":{
+            "group": "strategy",
             "title": {
                 "en": "Race Strategy",
                 "jp": "戦略を立てる",
